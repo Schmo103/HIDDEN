@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/listener_mesh.res" id="1_nk5dx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bpvud"]
+size = Vector3(1.4554265, 3.3604603, 1.8271028)
+
+[node name="Listener" type="Node3D" unique_id=1172808719]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2145163233]
+mesh = ExtResource("1_nk5dx")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=2065353320]
+
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1375153055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008692443, 1.7606847, -0.056997836)
+shape = SubResource("BoxShape3D_bpvud")
+
+[node name="ChestGlow" type="OmniLight3D" parent="." unique_id=1416695963 groups=["lamps"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.75)
+light_color = Color(1, 0.25, 0.06, 1)
+light_energy = 0.3
+omni_range = 3.0
+
+[node name="HeadGlow" type="OmniLight3D" parent="." unique_id=1675945483 groups=["lamps"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.95, 0.85)
+light_color = Color(1, 0.25, 0.06, 1)
+light_energy = 0.22
+omni_range = 3.0

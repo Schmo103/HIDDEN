@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://samples/materials/painted.gdshader" id="1_0iyah"]
+[ext_resource type="Texture2D" path="res://samples/materials/textures/concrete_albedo.png" id="2_rc2kg"]
+[ext_resource type="Texture2D" path="res://samples/materials/textures/concrete_normal.png" id="3_jodcm"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_0iyah")
+shader_parameter/albedo_texture = ExtResource("2_rc2kg")
+shader_parameter/tint = Color(0.8, 0.8, 0.86, 1)
+shader_parameter/normal_texture = ExtResource("3_jodcm")
+shader_parameter/normal_strength = 0.5
+shader_parameter/uv_scale = Vector2(0.125, 0.125)
+shader_parameter/world_mapping = true
+shader_parameter/glow_strength = 0.0
+shader_parameter/step_softness = 0.05
+shader_parameter/middle_tone = 0.55
+shader_parameter/highlight = 0.0

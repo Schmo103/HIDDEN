@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/vending_machine/vending_machine_mesh.res" id="1_hyk47"]
+[ext_resource type="ArrayMesh" path="res://samples/props/vending_machine/vending_machine_glass.res" id="2_1idjr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lk5hr"]
+size = Vector3(1.0152617, 1.8330001, 0.769)
+
+[node name="VendingMachine" type="Node3D" unique_id=769484838]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1442674169]
+mesh = ExtResource("1_hyk47")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=1232653940]
+mesh = ExtResource("2_1idjr")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=1729745537]
+
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=804282357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0068308115, 0.9135, 0.014499992)
+shape = SubResource("BoxShape3D_lk5hr")
+
+[node name="Glow" type="OmniLight3D" parent="." unique_id=1496161639 groups=["lamps"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 1)
+light_color = Color(0.75, 1, 0.95, 1)
+light_energy = 0.9

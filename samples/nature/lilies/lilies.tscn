@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/nature/lilies/lilies_leaves.res" id="1_fggsj"]
+
+[node name="Lilies" type="Node3D" unique_id=357717509]
+
+[node name="Leaves" type="MeshInstance3D" parent="." unique_id=1363715555]
+cast_shadow = 0
+mesh = ExtResource("1_fggsj")

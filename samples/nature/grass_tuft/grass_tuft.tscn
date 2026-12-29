@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/nature/grass_tuft/grass_tuft_mesh.res" id="1_lmewl"]
+
+[node name="GrassTuft" type="Node3D" unique_id=334108286]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=959641841]
+cast_shadow = 0
+mesh = ExtResource("1_lmewl")

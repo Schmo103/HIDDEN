@@ -1,0 +1,6 @@
+[gd_resource type="PanoramaSkyMaterial" format=3]
+
+[ext_resource type="Texture2D" path="res://samples/materials/textures/sky_night.png" id="1_twcad"]
+
+[resource]
+panorama = ExtResource("1_twcad")

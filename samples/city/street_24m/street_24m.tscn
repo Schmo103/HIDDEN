@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/street_24m/street_24m_mesh.res" id="1_cvw2b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gjnwh"]
+size = Vector3(15, 1.055, 24)
+
+[node name="Street24m" type="Node3D" unique_id=510483989]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1036350141]
+mesh = ExtResource("1_cvw2b")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=1191048663]
+
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1507541706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42749998, -12)
+shape = SubResource("BoxShape3D_gjnwh")

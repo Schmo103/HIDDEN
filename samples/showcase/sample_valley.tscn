@@ -1,0 +1,1478 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://samples/showcase/lighting_rig.gd" id="1_3okjb"]
+[ext_resource type="Resource" path="res://samples/showcase/day.tres" id="2_8nbea"]
+[ext_resource type="Material" path="res://samples/materials/sky_day.tres" id="3_6sdnc"]
+[ext_resource type="ArrayMesh" path="res://samples/showcase/ground_mesh.res" id="4_7bcwh"]
+[ext_resource type="Material" path="res://samples/materials/paving.tres" id="5_7p2iw"]
+[ext_resource type="PackedScene" path="res://samples/city/street_24m/street_24m.tscn" id="6_j02vs"]
+[ext_resource type="PackedScene" path="res://samples/city/power_pole/power_pole.tscn" id="7_4gm5m"]
+[ext_resource type="ArrayMesh" path="res://samples/showcase/wires_mesh.res" id="8_ogavh"]
+[ext_resource type="PackedScene" path="res://samples/props/vending_machine/vending_machine.tscn" id="9_6at6v"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/apartment_block.tscn" id="10_txclq"]
+[ext_resource type="PackedScene" path="res://samples/city/tower_retract/tower_retract.tscn" id="11_u4tn0"]
+[ext_resource type="PackedScene" path="res://samples/city/water_tower/water_tower.tscn" id="12_xny40"]
+[ext_resource type="PackedScene" path="res://samples/nature/broadleaf/broadleaf.tscn" id="13_t23cl"]
+[ext_resource type="PackedScene" path="res://samples/nature/rock_a/rock_a.tscn" id="14_1jrqx"]
+[ext_resource type="PackedScene" path="res://samples/nature/rock_b/rock_b.tscn" id="15_j16fi"]
+[ext_resource type="PackedScene" path="res://samples/props/field_radio/field_radio.tscn" id="16_ajekn"]
+[ext_resource type="PackedScene" path="res://samples/aliens/listener/listener.tscn" id="17_15w4u"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_1_1.res" id="18_06lxh"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_1_1.res" id="19_hc8lw"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_0_0.res" id="20_7jfi7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_0_0.res" id="21_ojgh2"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_1_-1.res" id="22_747rw"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_1_-1.res" id="23_34sne"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-2_0.res" id="24_uqeer"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-2_0.res" id="25_qcxc7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_2_-2.res" id="26_a1l67"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_2_-2.res" id="27_lm4y5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-2_-1.res" id="28_timma"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-2_-1.res" id="29_dqjdy"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-1_0.res" id="30_4vg2n"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-1_0.res" id="31_cu150"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-1_1.res" id="32_yseka"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-1_1.res" id="33_uycfs"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_0_-2.res" id="34_msjnu"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_0_-2.res" id="35_mjyoe"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-1_-1.res" id="36_oiv2v"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-1_-1.res" id="37_eect6"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-2_1.res" id="38_h425g"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-2_1.res" id="39_15cfr"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_0_-3.res" id="40_lb8wt"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_0_-3.res" id="41_wnwj3"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-2_-2.res" id="42_5hf60"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-2_-2.res" id="43_onepk"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_1_0.res" id="44_ujheu"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_1_0.res" id="45_xbaye"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_1_-2.res" id="46_syh83"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_1_-2.res" id="47_qr4da"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-1_-3.res" id="48_05x1n"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-1_-3.res" id="49_egq1g"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_1_-3.res" id="50_schrv"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_1_-3.res" id="51_eg376"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-1_-2.res" id="52_evomk"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-1_-2.res" id="53_04lp3"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-2_-3.res" id="54_4dooe"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-2_-3.res" id="55_oqs6l"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_2_0.res" id="56_sb4e5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_2_0.res" id="57_5dvda"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_0_-1.res" id="58_rdoal"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_0_-1.res" id="59_n4vrr"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_2_-1.res" id="60_31x54"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_2_-1.res" id="61_lhohe"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_2_-3.res" id="62_jyh47"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_2_-3.res" id="63_0geaj"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_0_1.res" id="64_yu01s"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_0_1.res" id="65_cuu74"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_2_1.res" id="66_7cu54"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_2_1.res" id="67_p0bnh"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-3_0.res" id="68_kqadx"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-3_0.res" id="69_t1ai1"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-3_-3.res" id="70_4wxy7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-3_-3.res" id="71_6kpeb"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-3_-1.res" id="72_68u6s"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-3_-1.res" id="73_p6pcr"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-3_-2.res" id="74_awj2t"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-3_-2.res" id="75_jqfu1"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_mesh_-3_1.res" id="76_njoa8"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_a_leaves_-3_1.res" id="77_an6lo"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_2_-1.res" id="78_ppbt4"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_2_-1.res" id="79_cmjdn"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_1_-3.res" id="80_c7bt5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_1_-3.res" id="81_e6sj7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_0_0.res" id="82_d00st"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_0_0.res" id="83_cd0lj"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-1_-1.res" id="84_sgex7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-1_-1.res" id="85_imv6m"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-2_-2.res" id="86_ucot0"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-2_-2.res" id="87_hf8cy"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-2_-1.res" id="88_wm221"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-2_-1.res" id="89_pdjf0"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-3_-1.res" id="90_gxux1"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-3_-1.res" id="91_mfh4j"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-1_-2.res" id="92_5883j"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-1_-2.res" id="93_4fcv0"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_0_-3.res" id="94_2qvbj"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_0_-3.res" id="95_p8xk6"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_0_-1.res" id="96_o31er"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_0_-1.res" id="97_emrxm"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-2_-3.res" id="98_pi25x"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-2_-3.res" id="99_vvas1"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-2_0.res" id="100_s15jt"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-2_0.res" id="101_piad2"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_2_-2.res" id="102_ln7hu"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_2_-2.res" id="103_gu4y1"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-1_0.res" id="104_qv5ee"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-1_0.res" id="105_gs46m"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_1_0.res" id="106_xlm1v"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_1_0.res" id="107_2ptx1"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_1_-1.res" id="108_ggu8i"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_1_-1.res" id="109_rkwh0"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_0_-2.res" id="110_0e00i"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_0_-2.res" id="111_sll2r"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_1_-2.res" id="112_t7os7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_1_-2.res" id="113_a5oqj"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_0_1.res" id="114_ovul2"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_0_1.res" id="115_o2o1b"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_2_-3.res" id="116_twu7h"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_2_-3.res" id="117_rbwqg"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-2_1.res" id="118_t1bfu"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-2_1.res" id="119_x557f"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-1_1.res" id="120_k3ao7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-1_1.res" id="121_2d7vb"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_1_1.res" id="122_wxb8r"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_1_1.res" id="123_hrsl6"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-3_0.res" id="124_sbts5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-3_0.res" id="125_sh2k6"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-1_-3.res" id="126_dsalf"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-1_-3.res" id="127_avgd5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_2_0.res" id="128_xvu6s"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_2_0.res" id="129_wbrud"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_2_1.res" id="130_qqq4w"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_2_1.res" id="131_onbq6"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-3_-2.res" id="132_diitw"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-3_-2.res" id="133_e4gfe"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-3_-3.res" id="134_u7vsq"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-3_-3.res" id="135_cgiet"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_mesh_-3_1.res" id="136_udnjq"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/conifer_b_leaves_-3_1.res" id="137_sbcpm"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_mesh_-1_0.res" id="138_8n7o0"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_leaves_-1_0.res" id="139_hctix"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_mesh_-1_-1.res" id="140_uqm8y"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_leaves_-1_-1.res" id="141_t7kgv"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_mesh_0_0.res" id="142_ro4m4"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_leaves_0_0.res" id="143_lpnjs"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_mesh_0_-1.res" id="144_lw6j1"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/broadleaf_leaves_0_-1.res" id="145_7up4y"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_2_-2.res" id="146_qn3iu"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_2_3.res" id="147_ttc5g"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_1_3.res" id="148_5j7c2"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_4_-2.res" id="149_48t2d"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_4_4.res" id="150_gosju"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_3_0.res" id="151_qbhxi"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_4_1.res" id="152_6fe5g"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_3_2.res" id="153_i8oy5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_0_0.res" id="154_m1evb"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_4_2.res" id="155_xqov4"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_3_3.res" id="156_1w0vj"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_2_1.res" id="157_340ci"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_4_-1.res" id="158_0dneh"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_1_4.res" id="159_uren6"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_4_3.res" id="160_dhrbp"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_3_1.res" id="161_odys6"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_1_-1.res" id="162_t73qn"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_1_2.res" id="163_4ih5n"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_0_1.res" id="164_xcgy7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_3_4.res" id="165_sngfh"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_0_4.res" id="166_ynneh"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_0_-2.res" id="167_m3dj5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_4_0.res" id="168_imw7o"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_2_4.res" id="169_vqtba"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_1_1.res" id="170_ieygf"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_1_0.res" id="171_x7p1l"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_3_-2.res" id="172_v35kv"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_2_-1.res" id="173_j5vc2"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_2_2.res" id="174_dhrye"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_3_-1.res" id="175_x4ihu"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_0_2.res" id="176_t87lw"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_1_-2.res" id="177_gjeic"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_0_3.res" id="178_o2aao"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_2_0.res" id="179_yax5n"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/grass_tuft_mesh_0_-1.res" id="180_dcyn5"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_0_2.res" id="181_cretd"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_2_-1.res" id="182_03foa"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_2_-2.res" id="183_m1oan"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_1_1.res" id="184_kuypx"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_1_0.res" id="185_4c3mn"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_1_2.res" id="186_q6ar3"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_2_0.res" id="187_m71jk"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_1_-1.res" id="188_g1h35"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_0_1.res" id="189_2yltw"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_0_0.res" id="190_x7x5b"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_2_2.res" id="191_cfbqm"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_2_1.res" id="192_af5n7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_3_0.res" id="193_j3jbb"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_3_1.res" id="194_jgl0w"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_0_-1.res" id="195_1rhis"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_3_2.res" id="196_absdb"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_1_3.res" id="197_hos2h"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_3_-2.res" id="198_k7rdu"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_3_-1.res" id="199_ejh8q"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_0_-2.res" id="200_vqw7m"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_2_3.res" id="201_pddp7"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_0_3.res" id="202_ij0qq"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/meadow_flowers_leaves_1_-2.res" id="203_jrsyo"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_2_2.res" id="204_f6pxm"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_1_1.res" id="205_bgman"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_0_3.res" id="206_urd0h"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_0_2.res" id="207_io5x4"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_2_0.res" id="208_yvelj"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_2_-1.res" id="209_3kcq2"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_1_0.res" id="210_vwi7h"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_1_2.res" id="211_35x8c"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_2_1.res" id="212_j2aep"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_3_1.res" id="213_4wk6s"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_3_-1.res" id="214_gecmk"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_0_-1.res" id="215_xad7n"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_0_1.res" id="216_4o0eh"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_3_0.res" id="217_3n5sf"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_0_0.res" id="218_byh68"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_1_-1.res" id="219_xp375"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_3_2.res" id="220_2f38j"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_3_3.res" id="221_u6y5y"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_0_-2.res" id="222_k1rye"]
+[ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_2_3.res" id="223_8ymls"]
+[ext_resource type="Script" path="res://samples/showcase/viewer.gd" id="224_skkyk"]
+[ext_resource type="Resource" path="res://samples/showcase/night.tres" id="225_8pkdm"]
+[ext_resource type="Material" path="res://samples/materials/ink_lines.tres" id="226_iej5m"]
+
+[sub_resource type="Sky" id="Sky_sppbs"]
+sky_material = ExtResource("3_6sdnc")
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_1eo6w"]
+background_mode = 2
+sky = SubResource("Sky_sppbs")
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.6, 0.86, 1)
+ambient_light_energy = 0.7
+ssao_enabled = true
+ssao_radius = 1.4
+ssao_intensity = 1.6
+glow_enabled = true
+glow_intensity = 0.7
+glow_hdr_threshold = 1.05
+fog_enabled = true
+fog_light_color = Color(0.66, 0.74, 0.82, 1)
+fog_density = 0.0022
+fog_sky_affect = 0.0
+volumetric_fog_density = 0.0
+volumetric_fog_albedo = Color(0.75, 0.72, 0.95, 1)
+volumetric_fog_length = 90.0
+volumetric_fog_ambient_inject = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_10wks"]
+material = ExtResource("5_7p2iw")
+size = Vector3(26, 1, 96)
+
+[sub_resource type="BoxMesh" id="BoxMesh_f1oi6"]
+material = ExtResource("5_7p2iw")
+size = Vector3(26, 1, 74)
+
+[sub_resource type="QuadMesh" id="QuadMesh_nrx10"]
+material = ExtResource("226_iej5m")
+size = Vector2(2, 2)
+
+[node name="SampleValley" type="Node3D" unique_id=2030520349]
+
+[node name="Lighting" type="Node3D" parent="." unique_id=2040511925]
+script = ExtResource("1_3okjb")
+preset = ExtResource("2_8nbea")
+
+[node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=206211062]
+transform = Transform3D(0.37460664, -0.42093265, 0.8261269, 0, 0.8910065, 0.4539905, -0.92718387, -0.17006785, 0.33377695, 0, 0, 0)
+light_color = Color(1, 0.83, 0.6, 1)
+light_energy = 1.25
+shadow_enabled = true
+shadow_normal_bias = 1.5
+shadow_blur = 0.6
+directional_shadow_max_distance = 140.0
+
+[node name="World" type="WorldEnvironment" parent="Lighting" unique_id=265539828]
+environment = SubResource("Environment_1eo6w")
+
+[node name="Land" type="Node3D" parent="." unique_id=1499012114]
+
+[node name="Ground" type="MeshInstance3D" parent="Land" unique_id=1383790259]
+mesh = ExtResource("4_7bcwh")
+
+[node name="PavingWest" type="MeshInstance3D" parent="Land" unique_id=362923175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.5, -0.35, -48)
+mesh = SubResource("BoxMesh_10wks")
+
+[node name="PavingEast" type="MeshInstance3D" parent="Land" unique_id=1778482885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.5, -0.35, -63)
+mesh = SubResource("BoxMesh_f1oi6")
+
+[node name="Street" type="Node3D" parent="." unique_id=279250737]
+
+[node name="Street1" type="Node3D" parent="Street" unique_id=510483989 instance=ExtResource("6_j02vs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 24)
+
+[node name="Street2" type="Node3D" parent="Street" unique_id=469825651 instance=ExtResource("6_j02vs")]
+
+[node name="Street3" type="Node3D" parent="Street" unique_id=317752554 instance=ExtResource("6_j02vs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -24)
+
+[node name="Street4" type="Node3D" parent="Street" unique_id=371976121 instance=ExtResource("6_j02vs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -48)
+
+[node name="Street5" type="Node3D" parent="Street" unique_id=207687881 instance=ExtResource("6_j02vs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -72)
+
+[node name="PowerPole1" type="Node3D" parent="Street" unique_id=768449421 instance=ExtResource("7_4gm5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0.1, 20)
+
+[node name="PowerPole2" type="Node3D" parent="Street" unique_id=1160170077 instance=ExtResource("7_4gm5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0.1, -4)
+
+[node name="PowerPole3" type="Node3D" parent="Street" unique_id=196142350 instance=ExtResource("7_4gm5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0.1, -28)
+
+[node name="PowerPole4" type="Node3D" parent="Street" unique_id=1836812460 instance=ExtResource("7_4gm5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0.1, -52)
+
+[node name="PowerPole5" type="Node3D" parent="Street" unique_id=1538378166 instance=ExtResource("7_4gm5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0.1, -76)
+
+[node name="Wires" type="MeshInstance3D" parent="Street" unique_id=484733431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0, 0)
+mesh = ExtResource("8_ogavh")
+
+[node name="VendingMachine1" type="Node3D" parent="Street" unique_id=769484838 instance=ExtResource("9_6at6v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.05, 0.15, -10.5)
+
+[node name="VendingMachine2" type="Node3D" parent="Street" unique_id=1689428577 instance=ExtResource("9_6at6v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.05, 0.15, -11.62)
+
+[node name="Buildings" type="Node3D" parent="." unique_id=739889702]
+
+[node name="Apartment1" type="Node3D" parent="Buildings" unique_id=784533991 instance=ExtResource("10_txclq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.4, 0.12, -10)
+
+[node name="Apartment2" type="Node3D" parent="Buildings" unique_id=1692015351 instance=ExtResource("10_txclq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.4, 0.12, -27.5)
+
+[node name="Apartment3" type="Node3D" parent="Buildings" unique_id=2063255686 instance=ExtResource("10_txclq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.4, 0.12, -78)
+
+[node name="Apartment4" type="Node3D" parent="Buildings" unique_id=1635418058 instance=ExtResource("10_txclq")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12.6, 0.12, -78)
+
+[node name="Tower1" type="Node3D" parent="Buildings" unique_id=1952119361 instance=ExtResource("11_u4tn0")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -17.8, 0.12, -53)
+
+[node name="Tower2" type="Node3D" parent="Buildings" unique_id=1326661506 instance=ExtResource("11_u4tn0")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 18.2, 0.12, -46)
+
+[node name="Tower3" type="Node3D" parent="Buildings" unique_id=737917051 instance=ExtResource("11_u4tn0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 1.5738549, -100)
+
+[node name="Tower4" type="Node3D" parent="Buildings" unique_id=538272422 instance=ExtResource("11_u4tn0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.43, -108)
+
+[node name="Tower5" type="Node3D" parent="Buildings" unique_id=466763883 instance=ExtResource("11_u4tn0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.0052218, -126)
+
+[node name="Tower6" type="Node3D" parent="Buildings" unique_id=1984291604 instance=ExtResource("11_u4tn0")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 22, 9.554985, -150)
+
+[node name="Tower7" type="Node3D" parent="Buildings" unique_id=1930486562 instance=ExtResource("11_u4tn0")]
+transform = Transform3D(0.9659258, 0, -0.25881904, 0, 1, 0, 0.25881904, 0, 0.9659258, -34, 15.499326, -165)
+
+[node name="WaterTower" type="Node3D" parent="Buildings" unique_id=802939838 instance=ExtResource("12_xny40")]
+transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 43, -0.3883672, -13)
+
+[node name="Meadow" type="Node3D" parent="." unique_id=1353737140]
+
+[node name="Tree1" type="Node3D" parent="Meadow" unique_id=331763940 instance=ExtResource("13_t23cl")]
+transform = Transform3D(-1.0806465, 0, 0.39332306, 0, 1.15, 0, -0.39332306, 0, -1.0806465, 40, 0.01105572, 14)
+
+[node name="Tree2" type="Node3D" parent="Meadow" unique_id=1411632671 instance=ExtResource("13_t23cl")]
+transform = Transform3D(-0.5742518, 0, -0.6266857, 0, 0.85, 0, 0.6266857, 0, -0.5742518, 17.5, -0.03849935, 2)
+
+[node name="Tree3" type="Node3D" parent="Meadow" unique_id=1399894581 instance=ExtResource("13_t23cl")]
+transform = Transform3D(-0.20336492, 0, 1.2839948, 0, 1.3, 0, -1.2839948, 0, -0.20336492, 63, 0.16009575, 12)
+
+[node name="Tree4" type="Node3D" parent="Meadow" unique_id=817971605 instance=ExtResource("13_t23cl")]
+transform = Transform3D(-0.9848078, 0, -0.17364787, 0, 1, 0, 0.17364787, 0, -0.9848078, 70, 0.030963559, 2)
+
+[node name="Tree5" type="Node3D" parent="Meadow" unique_id=1746187289 instance=ExtResource("13_t23cl")]
+transform = Transform3D(0.30320093, 0, -1.057388, 0, 1.1, 0, 1.057388, 0, 0.30320093, 22, 0.5573746, 46)
+
+[node name="Rock1" type="Node3D" parent="Meadow" unique_id=1013015039 instance=ExtResource("14_1jrqx")]
+transform = Transform3D(1.0336618, 0, 0.37622213, 0, 1.1, 0, -0.37622213, 0, 1.0336618, 32.6, 0.85581297, 16)
+
+[node name="Rock2" type="Node3D" parent="Meadow" unique_id=747956285 instance=ExtResource("15_j16fi")]
+transform = Transform3D(0.19101305, 0, 1.0832886, 0, 1.1, 0, -1.0832886, 0, 0.19101305, 34.4, 0.56908804, 14.6)
+
+[node name="Rock3" type="Node3D" parent="Meadow" unique_id=492429400 instance=ExtResource("14_1jrqx")]
+transform = Transform3D(-0.6128356, 0, 0.51423013, 0, 0.8, 0, -0.51423013, 0, -0.6128356, 24, 0.44875047, 22)
+
+[node name="Rock4" type="Node3D" parent="Meadow" unique_id=676584009 instance=ExtResource("15_j16fi")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, 47.5, 1.5666444, 30)
+
+[node name="Rock5" type="Node3D" parent="Meadow" unique_id=1287080120 instance=ExtResource("14_1jrqx")]
+transform = Transform3D(-1.5974774, 0, -0.58143425, 0, 1.7, 0, 0.58143425, 0, -1.5974774, 53, 0.31733194, -4)
+
+[node name="FieldRadio" type="Node3D" parent="Meadow" unique_id=1688672239 instance=ExtResource("16_ajekn")]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, 32.75, 1.5858129, 16.05)
+
+[node name="Aliens" type="Node3D" parent="." unique_id=1100705385]
+
+[node name="ListenerInMeadow" type="Node3D" parent="Aliens" unique_id=1172808719 instance=ExtResource("17_15w4u")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 30.5, -0.05904837, 4)
+
+[node name="ListenerInStreet" type="Node3D" parent="Aliens" unique_id=1258665206 instance=ExtResource("17_15w4u")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -1.4, 0, -34)
+
+[node name="ConiferA" type="Node3D" parent="." unique_id=67698881]
+
+[node name="Mesh_1_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1867970024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 240)
+multimesh = ExtResource("18_06lxh")
+
+[node name="Leaves_1_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1041903530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 240)
+multimesh = ExtResource("19_hc8lw")
+
+[node name="Mesh_0_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=678560007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 80)
+multimesh = ExtResource("20_7jfi7")
+
+[node name="Leaves_0_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1211186748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 80)
+multimesh = ExtResource("21_ojgh2")
+
+[node name="Mesh_1_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1586214442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -80)
+multimesh = ExtResource("22_747rw")
+
+[node name="Leaves_1_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=160984953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -80)
+multimesh = ExtResource("23_34sne")
+
+[node name="Mesh_-2_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=627661881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 80)
+multimesh = ExtResource("24_uqeer")
+
+[node name="Leaves_-2_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1371312924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 80)
+multimesh = ExtResource("25_qcxc7")
+
+[node name="Mesh_2_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=445432438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -240)
+multimesh = ExtResource("26_a1l67")
+
+[node name="Leaves_2_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1604408925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -240)
+multimesh = ExtResource("27_lm4y5")
+
+[node name="Mesh_-2_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=651869263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -80)
+multimesh = ExtResource("28_timma")
+
+[node name="Leaves_-2_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1445042675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -80)
+multimesh = ExtResource("29_dqjdy")
+
+[node name="Mesh_-1_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1540775834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 80)
+multimesh = ExtResource("30_4vg2n")
+
+[node name="Leaves_-1_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=129269297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 80)
+multimesh = ExtResource("31_cu150")
+
+[node name="Mesh_-1_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=324856257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 240)
+multimesh = ExtResource("32_yseka")
+
+[node name="Leaves_-1_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1807608391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 240)
+multimesh = ExtResource("33_uycfs")
+
+[node name="Mesh_0_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=909255028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -240)
+multimesh = ExtResource("34_msjnu")
+
+[node name="Leaves_0_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=678202352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -240)
+multimesh = ExtResource("35_mjyoe")
+
+[node name="Mesh_-1_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1465992659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -80)
+multimesh = ExtResource("36_oiv2v")
+
+[node name="Leaves_-1_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1449959911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -80)
+multimesh = ExtResource("37_eect6")
+
+[node name="Mesh_-2_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=625597611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 240)
+multimesh = ExtResource("38_h425g")
+
+[node name="Leaves_-2_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=985557750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 240)
+multimesh = ExtResource("39_15cfr")
+
+[node name="Mesh_0_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=676951660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -400)
+multimesh = ExtResource("40_lb8wt")
+
+[node name="Leaves_0_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=62494747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -400)
+multimesh = ExtResource("41_wnwj3")
+
+[node name="Mesh_-2_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1736933491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -240)
+multimesh = ExtResource("42_5hf60")
+
+[node name="Leaves_-2_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=775959992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -240)
+multimesh = ExtResource("43_onepk")
+
+[node name="Mesh_1_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=489223210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 80)
+multimesh = ExtResource("44_ujheu")
+
+[node name="Leaves_1_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1486955933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 80)
+multimesh = ExtResource("45_xbaye")
+
+[node name="Mesh_1_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=268945523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -240)
+multimesh = ExtResource("46_syh83")
+
+[node name="Leaves_1_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1711347484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -240)
+multimesh = ExtResource("47_qr4da")
+
+[node name="Mesh_-1_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1528652914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -400)
+multimesh = ExtResource("48_05x1n")
+
+[node name="Leaves_-1_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1766325844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -400)
+multimesh = ExtResource("49_egq1g")
+
+[node name="Mesh_1_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=367648348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -400)
+multimesh = ExtResource("50_schrv")
+
+[node name="Leaves_1_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=2081786554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -400)
+multimesh = ExtResource("51_eg376")
+
+[node name="Mesh_-1_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=675374527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -240)
+multimesh = ExtResource("52_evomk")
+
+[node name="Leaves_-1_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=516177055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -240)
+multimesh = ExtResource("53_04lp3")
+
+[node name="Mesh_-2_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=2056968172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -400)
+multimesh = ExtResource("54_4dooe")
+
+[node name="Leaves_-2_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1512106043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -400)
+multimesh = ExtResource("55_oqs6l")
+
+[node name="Mesh_2_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1054193729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 80)
+multimesh = ExtResource("56_sb4e5")
+
+[node name="Leaves_2_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1933246141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 80)
+multimesh = ExtResource("57_5dvda")
+
+[node name="Mesh_0_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1931408812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -80)
+multimesh = ExtResource("58_rdoal")
+
+[node name="Leaves_0_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1601256377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -80)
+multimesh = ExtResource("59_n4vrr")
+
+[node name="Mesh_2_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1321314727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -80)
+multimesh = ExtResource("60_31x54")
+
+[node name="Leaves_2_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1093183386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -80)
+multimesh = ExtResource("61_lhohe")
+
+[node name="Mesh_2_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=868948263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -400)
+multimesh = ExtResource("62_jyh47")
+
+[node name="Leaves_2_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1353556949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -400)
+multimesh = ExtResource("63_0geaj")
+
+[node name="Mesh_0_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1474483584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 240)
+multimesh = ExtResource("64_yu01s")
+
+[node name="Leaves_0_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=718531198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 240)
+multimesh = ExtResource("65_cuu74")
+
+[node name="Mesh_2_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1727882940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 240)
+multimesh = ExtResource("66_7cu54")
+
+[node name="Leaves_2_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=986594391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 240)
+multimesh = ExtResource("67_p0bnh")
+
+[node name="Mesh_-3_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=202879867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 80)
+multimesh = ExtResource("68_kqadx")
+
+[node name="Leaves_-3_0" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1960763223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 80)
+multimesh = ExtResource("69_t1ai1")
+
+[node name="Mesh_-3_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1578125024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -400)
+multimesh = ExtResource("70_4wxy7")
+
+[node name="Leaves_-3_-3" type="MultiMeshInstance3D" parent="ConiferA" unique_id=398540807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -400)
+multimesh = ExtResource("71_6kpeb")
+
+[node name="Mesh_-3_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=167379897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -80)
+multimesh = ExtResource("72_68u6s")
+
+[node name="Leaves_-3_-1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1781813273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -80)
+multimesh = ExtResource("73_p6pcr")
+
+[node name="Mesh_-3_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1517182427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -240)
+multimesh = ExtResource("74_awj2t")
+
+[node name="Leaves_-3_-2" type="MultiMeshInstance3D" parent="ConiferA" unique_id=608527525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -240)
+multimesh = ExtResource("75_jqfu1")
+
+[node name="Mesh_-3_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=1831216275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 240)
+multimesh = ExtResource("76_njoa8")
+
+[node name="Leaves_-3_1" type="MultiMeshInstance3D" parent="ConiferA" unique_id=695898990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 240)
+multimesh = ExtResource("77_an6lo")
+
+[node name="ConiferB" type="Node3D" parent="." unique_id=1652089356]
+
+[node name="Mesh_2_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=435900931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -80)
+multimesh = ExtResource("78_ppbt4")
+
+[node name="Leaves_2_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1228493716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -80)
+multimesh = ExtResource("79_cmjdn")
+
+[node name="Mesh_1_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1656230292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -400)
+multimesh = ExtResource("80_c7bt5")
+
+[node name="Leaves_1_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=672476070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -400)
+multimesh = ExtResource("81_e6sj7")
+
+[node name="Mesh_0_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1601623259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 80)
+multimesh = ExtResource("82_d00st")
+
+[node name="Leaves_0_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=884112868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 80)
+multimesh = ExtResource("83_cd0lj")
+
+[node name="Mesh_-1_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1705496432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -80)
+multimesh = ExtResource("84_sgex7")
+
+[node name="Leaves_-1_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=342605618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -80)
+multimesh = ExtResource("85_imv6m")
+
+[node name="Mesh_-2_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1423903550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -240)
+multimesh = ExtResource("86_ucot0")
+
+[node name="Leaves_-2_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1260742332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -240)
+multimesh = ExtResource("87_hf8cy")
+
+[node name="Mesh_-2_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=932768477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -80)
+multimesh = ExtResource("88_wm221")
+
+[node name="Leaves_-2_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=645101473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -80)
+multimesh = ExtResource("89_pdjf0")
+
+[node name="Mesh_-3_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1357803833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -80)
+multimesh = ExtResource("90_gxux1")
+
+[node name="Leaves_-3_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=46116261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -80)
+multimesh = ExtResource("91_mfh4j")
+
+[node name="Mesh_-1_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=45124861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -240)
+multimesh = ExtResource("92_5883j")
+
+[node name="Leaves_-1_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=765119265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -240)
+multimesh = ExtResource("93_4fcv0")
+
+[node name="Mesh_0_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=479956634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -400)
+multimesh = ExtResource("94_2qvbj")
+
+[node name="Leaves_0_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1267196851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -400)
+multimesh = ExtResource("95_p8xk6")
+
+[node name="Mesh_0_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1237339661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -80)
+multimesh = ExtResource("96_o31er")
+
+[node name="Leaves_0_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=158092423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -80)
+multimesh = ExtResource("97_emrxm")
+
+[node name="Mesh_-2_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1952332591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -400)
+multimesh = ExtResource("98_pi25x")
+
+[node name="Leaves_-2_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1395742830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, -400)
+multimesh = ExtResource("99_vvas1")
+
+[node name="Mesh_-2_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1804677416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 80)
+multimesh = ExtResource("100_s15jt")
+
+[node name="Leaves_-2_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=2138924880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 80)
+multimesh = ExtResource("101_piad2")
+
+[node name="Mesh_2_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=60159457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -240)
+multimesh = ExtResource("102_ln7hu")
+
+[node name="Leaves_2_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=87457673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -240)
+multimesh = ExtResource("103_gu4y1")
+
+[node name="Mesh_-1_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1503077703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 80)
+multimesh = ExtResource("104_qv5ee")
+
+[node name="Leaves_-1_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1855137979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 80)
+multimesh = ExtResource("105_gs46m")
+
+[node name="Mesh_1_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=637192116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 80)
+multimesh = ExtResource("106_xlm1v")
+
+[node name="Leaves_1_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1541967231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 80)
+multimesh = ExtResource("107_2ptx1")
+
+[node name="Mesh_1_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=565520209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -80)
+multimesh = ExtResource("108_ggu8i")
+
+[node name="Leaves_1_-1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=2014872581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -80)
+multimesh = ExtResource("109_rkwh0")
+
+[node name="Mesh_0_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=804150275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -240)
+multimesh = ExtResource("110_0e00i")
+
+[node name="Leaves_0_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1733252864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -240)
+multimesh = ExtResource("111_sll2r")
+
+[node name="Mesh_1_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=2022159415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -240)
+multimesh = ExtResource("112_t7os7")
+
+[node name="Leaves_1_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=752381437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, -240)
+multimesh = ExtResource("113_a5oqj")
+
+[node name="Mesh_0_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=473482966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 240)
+multimesh = ExtResource("114_ovul2")
+
+[node name="Leaves_0_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1142493507]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 240)
+multimesh = ExtResource("115_o2o1b")
+
+[node name="Mesh_2_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=817309979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -400)
+multimesh = ExtResource("116_twu7h")
+
+[node name="Leaves_2_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=797974196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, -400)
+multimesh = ExtResource("117_rbwqg")
+
+[node name="Mesh_-2_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1826203330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 240)
+multimesh = ExtResource("118_t1bfu")
+
+[node name="Leaves_-2_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=260820369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -240, 0, 240)
+multimesh = ExtResource("119_x557f")
+
+[node name="Mesh_-1_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=309120846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 240)
+multimesh = ExtResource("120_k3ao7")
+
+[node name="Leaves_-1_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1038571637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 240)
+multimesh = ExtResource("121_2d7vb")
+
+[node name="Mesh_1_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=908448519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 240)
+multimesh = ExtResource("122_wxb8r")
+
+[node name="Leaves_1_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=260418117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 240)
+multimesh = ExtResource("123_hrsl6")
+
+[node name="Mesh_-3_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1425237150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 80)
+multimesh = ExtResource("124_sbts5")
+
+[node name="Leaves_-3_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1498511383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 80)
+multimesh = ExtResource("125_sh2k6")
+
+[node name="Mesh_-1_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=570609611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -400)
+multimesh = ExtResource("126_dsalf")
+
+[node name="Leaves_-1_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=2073703066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -400)
+multimesh = ExtResource("127_avgd5")
+
+[node name="Mesh_2_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1446278557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 80)
+multimesh = ExtResource("128_xvu6s")
+
+[node name="Leaves_2_0" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1318473954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 80)
+multimesh = ExtResource("129_wbrud")
+
+[node name="Mesh_2_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1605971207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 240)
+multimesh = ExtResource("130_qqq4w")
+
+[node name="Leaves_2_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1662960700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 240)
+multimesh = ExtResource("131_onbq6")
+
+[node name="Mesh_-3_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1563310656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -240)
+multimesh = ExtResource("132_diitw")
+
+[node name="Leaves_-3_-2" type="MultiMeshInstance3D" parent="ConiferB" unique_id=529870783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -240)
+multimesh = ExtResource("133_e4gfe")
+
+[node name="Mesh_-3_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1685075617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -400)
+multimesh = ExtResource("134_u7vsq")
+
+[node name="Leaves_-3_-3" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1324726047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, -400)
+multimesh = ExtResource("135_cgiet")
+
+[node name="Mesh_-3_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=1418442113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 240)
+multimesh = ExtResource("136_udnjq")
+
+[node name="Leaves_-3_1" type="MultiMeshInstance3D" parent="ConiferB" unique_id=997899525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 0, 240)
+multimesh = ExtResource("137_sbcpm")
+
+[node name="Broadleaf" type="Node3D" parent="." unique_id=2074834247]
+
+[node name="Mesh_-1_0" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=927639640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 80)
+multimesh = ExtResource("138_8n7o0")
+
+[node name="Leaves_-1_0" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=628543841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 80)
+multimesh = ExtResource("139_hctix")
+
+[node name="Mesh_-1_-1" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=670898482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -80)
+multimesh = ExtResource("140_uqm8y")
+
+[node name="Leaves_-1_-1" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=742638175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, -80)
+multimesh = ExtResource("141_t7kgv")
+
+[node name="Mesh_0_0" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=230126128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 80)
+multimesh = ExtResource("142_ro4m4")
+
+[node name="Leaves_0_0" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=925928413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 80)
+multimesh = ExtResource("143_lpnjs")
+
+[node name="Mesh_0_-1" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=963124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -80)
+multimesh = ExtResource("144_lw6j1")
+
+[node name="Leaves_0_-1" type="MultiMeshInstance3D" parent="Broadleaf" unique_id=757612101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, -80)
+multimesh = ExtResource("145_7up4y")
+
+[node name="GrassTuft" type="Node3D" parent="." unique_id=1349251043]
+
+[node name="Mesh_2_-2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=533859722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("146_qn3iu")
+
+[node name="Mesh_2_3" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=765824865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 56)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("147_ttc5g")
+
+[node name="Mesh_1_3" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1861485546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 56)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("148_5j7c2")
+
+[node name="Mesh_4_-2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=964972352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, -24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("149_48t2d")
+
+[node name="Mesh_4_4" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=172616200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, 72)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("150_gosju")
+
+[node name="Mesh_3_0" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=192487848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, 8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("151_qbhxi")
+
+[node name="Mesh_4_1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1044952326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, 24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("152_6fe5g")
+
+[node name="Mesh_3_2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1112684936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, 40)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("153_i8oy5")
+
+[node name="Mesh_0_0" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1677499746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("154_m1evb")
+
+[node name="Mesh_4_2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=2093766875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, 40)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("155_xqov4")
+
+[node name="Mesh_3_3" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1470147972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, 56)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("156_1w0vj")
+
+[node name="Mesh_2_1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=119761269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("157_340ci")
+
+[node name="Mesh_4_-1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=569443598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, -8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("158_0dneh")
+
+[node name="Mesh_1_4" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1602241138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 72)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("159_uren6")
+
+[node name="Mesh_4_3" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1929822799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, 56)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("160_dhrbp")
+
+[node name="Mesh_3_1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=392569408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, 24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("161_odys6")
+
+[node name="Mesh_1_-1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=703311566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, -8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("162_t73qn")
+
+[node name="Mesh_1_2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1474905152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 40)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("163_4ih5n")
+
+[node name="Mesh_0_1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1135113922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("164_xcgy7")
+
+[node name="Mesh_3_4" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=2113519662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, 72)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("165_sngfh")
+
+[node name="Mesh_0_4" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=230890321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 72)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("166_ynneh")
+
+[node name="Mesh_0_-2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=520757027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("167_m3dj5")
+
+[node name="Mesh_4_0" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1281211203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, 8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("168_imw7o")
+
+[node name="Mesh_2_4" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=915377552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 72)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("169_vqtba")
+
+[node name="Mesh_1_1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1768075034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("170_ieygf")
+
+[node name="Mesh_1_0" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=265792641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("171_x7p1l")
+
+[node name="Mesh_3_-2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=2116413695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, -24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("172_v35kv")
+
+[node name="Mesh_2_-1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=2098850203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("173_j5vc2")
+
+[node name="Mesh_2_2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1490726289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 40)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("174_dhrye")
+
+[node name="Mesh_3_-1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=442717247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, -8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("175_x4ihu")
+
+[node name="Mesh_0_2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=650557898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 40)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("176_t87lw")
+
+[node name="Mesh_1_-2" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=735770235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, -24)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("177_gjeic")
+
+[node name="Mesh_0_3" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1092274214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 56)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("178_o2aao")
+
+[node name="Mesh_2_0" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=1551000886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("179_yax5n")
+
+[node name="Mesh_0_-1" type="MultiMeshInstance3D" parent="GrassTuft" unique_id=2081128740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -8)
+cast_shadow = 0
+visibility_range_end = 62.0
+multimesh = ExtResource("180_dcyn5")
+
+[node name="MeadowFlowers" type="Node3D" parent="." unique_id=555792067]
+
+[node name="Leaves_0_2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1032848314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("181_cretd")
+
+[node name="Leaves_2_-1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=643374957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("182_03foa")
+
+[node name="Leaves_2_-2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1289810213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, -36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("183_m1oan")
+
+[node name="Leaves_1_1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=426918704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("184_kuypx")
+
+[node name="Leaves_1_0" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1656249018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("185_4c3mn")
+
+[node name="Leaves_1_2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=273665873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("186_q6ar3")
+
+[node name="Leaves_2_0" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1415205846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("187_m71jk")
+
+[node name="Leaves_1_-1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1307859148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("188_g1h35")
+
+[node name="Leaves_0_1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=2026778656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("189_2yltw")
+
+[node name="Leaves_0_0" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1051170897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("190_x7x5b")
+
+[node name="Leaves_2_2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=630696220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("191_cfbqm")
+
+[node name="Leaves_2_1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=42507928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("192_af5n7")
+
+[node name="Leaves_3_0" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=975359815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("193_j3jbb")
+
+[node name="Leaves_3_1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1717453601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("194_jgl0w")
+
+[node name="Leaves_0_-1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=349992763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("195_1rhis")
+
+[node name="Leaves_3_2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=318567956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("196_absdb")
+
+[node name="Leaves_1_3" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=719150242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 84)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("197_hos2h")
+
+[node name="Leaves_3_-2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1749281759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, -36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("198_k7rdu")
+
+[node name="Leaves_3_-1" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=40099331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("199_ejh8q")
+
+[node name="Leaves_0_-2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1212978590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("200_vqw7m")
+
+[node name="Leaves_2_3" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=1662116324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 84)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("201_pddp7")
+
+[node name="Leaves_0_3" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=54380823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 84)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("202_ij0qq")
+
+[node name="Leaves_1_-2" type="MultiMeshInstance3D" parent="MeadowFlowers" unique_id=248899528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, -36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("203_jrsyo")
+
+[node name="Lilies" type="Node3D" parent="." unique_id=148345938]
+
+[node name="Leaves_2_2" type="MultiMeshInstance3D" parent="Lilies" unique_id=1458750726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("204_f6pxm")
+
+[node name="Leaves_1_1" type="MultiMeshInstance3D" parent="Lilies" unique_id=41719184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("205_bgman")
+
+[node name="Leaves_0_3" type="MultiMeshInstance3D" parent="Lilies" unique_id=76476932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 84)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("206_urd0h")
+
+[node name="Leaves_0_2" type="MultiMeshInstance3D" parent="Lilies" unique_id=2107332018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("207_io5x4")
+
+[node name="Leaves_2_0" type="MultiMeshInstance3D" parent="Lilies" unique_id=1932630035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("208_yvelj")
+
+[node name="Leaves_2_-1" type="MultiMeshInstance3D" parent="Lilies" unique_id=144765535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("209_3kcq2")
+
+[node name="Leaves_1_0" type="MultiMeshInstance3D" parent="Lilies" unique_id=592929776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("210_vwi7h")
+
+[node name="Leaves_1_2" type="MultiMeshInstance3D" parent="Lilies" unique_id=1891188059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("211_35x8c")
+
+[node name="Leaves_2_1" type="MultiMeshInstance3D" parent="Lilies" unique_id=1074623130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("212_j2aep")
+
+[node name="Leaves_3_1" type="MultiMeshInstance3D" parent="Lilies" unique_id=168794647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("213_4wk6s")
+
+[node name="Leaves_3_-1" type="MultiMeshInstance3D" parent="Lilies" unique_id=310509510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("214_gecmk")
+
+[node name="Leaves_0_-1" type="MultiMeshInstance3D" parent="Lilies" unique_id=611776047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("215_xad7n")
+
+[node name="Leaves_0_1" type="MultiMeshInstance3D" parent="Lilies" unique_id=660227387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("216_4o0eh")
+
+[node name="Leaves_3_0" type="MultiMeshInstance3D" parent="Lilies" unique_id=1276569039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("217_3n5sf")
+
+[node name="Leaves_0_0" type="MultiMeshInstance3D" parent="Lilies" unique_id=1499125173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("218_byh68")
+
+[node name="Leaves_1_-1" type="MultiMeshInstance3D" parent="Lilies" unique_id=815954160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, -12)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("219_xp375")
+
+[node name="Leaves_3_2" type="MultiMeshInstance3D" parent="Lilies" unique_id=808239237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, 60)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("220_2f38j")
+
+[node name="Leaves_3_3" type="MultiMeshInstance3D" parent="Lilies" unique_id=753015348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84, 0, 84)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("221_u6y5y")
+
+[node name="Leaves_0_-2" type="MultiMeshInstance3D" parent="Lilies" unique_id=950561862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -36)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("222_k1rye")
+
+[node name="Leaves_2_3" type="MultiMeshInstance3D" parent="Lilies" unique_id=672233975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 84)
+cast_shadow = 0
+visibility_range_end = 75.0
+multimesh = ExtResource("223_8ymls")
+
+[node name="Views" type="Node3D" parent="." unique_id=1206208571]
+
+[node name="Street" type="Camera3D" parent="Views" unique_id=750596204]
+transform = Transform3D(0.99564654, 0.009623568, 0.092711315, 0, 0.9946558, -0.1032467, -0.093209445, 0.10279722, 0.99032557, 2.6, 1.7, 9)
+current = true
+fov = 62.0
+far = 900.0
+
+[node name="Meadow" type="Camera3D" parent="Views" unique_id=1043663564]
+transform = Transform3D(0.88571197, 0.029028852, 0.46332672, 0, 0.99804306, -0.06253048, -0.46423522, 0.055383995, 0.88397866, 58, 4.371528, 42.5)
+fov = 58.0
+far = 900.0
+
+[node name="VendingMachines" type="Camera3D" parent="Views" unique_id=451569696]
+transform = Transform3D(0.5999999, -0.069733575, 0.79695505, 0, 0.9961937, 0.08716696, -0.8000001, -0.052300166, 0.59771615, -3.7, 1.5, -8.3)
+fov = 50.0
+far = 900.0
+
+[node name="Listener" type="Camera3D" parent="Views" unique_id=1156661302]
+transform = Transform3D(0.9272418, -0.033923633, -0.3729233, 0, 0.99588805, -0.09059273, 0.37446308, 0.08400136, 0.923429, 28.3, 1.3808073, 9.2)
+fov = 50.0
+far = 900.0
+
+[node name="ListenerClose" type="Camera3D" parent="Views" unique_id=555452280]
+transform = Transform3D(0.9073996, -0.030029789, -0.41919464, 0, 0.9974439, -0.07145375, 0.4202689, 0.064837106, 0.9050802, 29.6, 2.3909516, 6.1)
+fov = 48.0
+far = 900.0
+
+[node name="Radio" type="Camera3D" parent="Views" unique_id=139360532]
+transform = Transform3D(0.8363146, -0.095322005, 0.53989965, 0, 0.98476934, 0.173866, -0.54824984, -0.14540668, 0.823577, 33.35, 1.895813, 16.95)
+fov = 34.0
+far = 900.0
+
+[node name="Skyline" type="Camera3D" parent="Views" unique_id=2035827620]
+transform = Transform3D(0.76193935, 0.0020207833, 0.64764524, 0, 0.9999951, -0.0031201856, -0.6476484, 0.0023773923, 0.76193565, 74, 14.672394, 34)
+fov = 46.0
+far = 900.0
+
+[node name="TowerBase" type="Camera3D" parent="Views" unique_id=2105182899]
+transform = Transform3D(0.7592566, -0.34511027, -0.5517502, 0, 0.84781426, -0.5302933, 0.65079135, 0.4026287, 0.6437086, -3, 1.7, -24)
+fov = 72.0
+far = 900.0
+
+[node name="Viewer" type="Camera3D" parent="." unique_id=1162941084 node_paths=PackedStringArray("views", "lighting", "stats")]
+far = 900.0
+script = ExtResource("224_skkyk")
+views = NodePath("../Views")
+lighting = NodePath("../Lighting")
+day = ExtResource("2_8nbea")
+night = ExtResource("225_8pkdm")
+stats = NodePath("../Interface/Stats")
+
+[node name="InkLines" type="MeshInstance3D" parent="Viewer" unique_id=1697503418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+cast_shadow = 0
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_nrx10")
+
+[node name="Interface" type="CanvasLayer" parent="." unique_id=212775145]
+
+[node name="Stats" type="Label" parent="Interface" unique_id=1232084283]
+offset_left = 20.0
+offset_top = 16.0
+offset_right = 20.0
+offset_bottom = 16.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6

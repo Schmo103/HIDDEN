@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://samples/materials/ink_lines.gdshader" id="1_nyxuc"]
+
+[resource]
+render_priority = 100
+shader = ExtResource("1_nyxuc")
+shader_parameter/ink_colour = Color(0.05, 0.04, 0.09, 1)
+shader_parameter/ink_strength = 0.95
+shader_parameter/line_width = 1.25
+shader_parameter/depth_sensitivity = 0.65
+shader_parameter/crease_sensitivity = 0.5
+shader_parameter/foliage_ink = 0.18
+shader_parameter/fade_distance = 260.0

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="LightingPreset" format=3]
+
+[ext_resource type="Script" path="res://samples/showcase/lighting_preset.gd" id="1_j58fx"]
+[ext_resource type="Material" path="res://samples/materials/sky_night.tres" id="2_mh2v8"]
+
+[resource]
+script = ExtResource("1_j58fx")
+sky = ExtResource("2_mh2v8")
+sun_rotation = Vector3(-38, 75, 0)
+sun_colour = Color(0.55, 0.6, 1, 1)
+sun_energy = 0.42
+shadow_colour = Color(0.24, 0.22, 0.45, 1)
+shadow_light = 0.44
+fog_colour = Color(0.1, 0.08, 0.17, 1)
+fog_density = 0.012
+mist_density = 0.016
+lamps_on = true
+exposure = 1.25

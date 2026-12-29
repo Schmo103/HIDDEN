@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://samples/materials/painted.gdshader" id="1_7a3p0"]
+[ext_resource type="Texture2D" path="res://samples/nature/rock_b/rock_b_albedo.png" id="2_31khh"]
+[ext_resource type="Texture2D" path="res://samples/nature/rock_b/rock_b_normal.png" id="3_ko14w"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7a3p0")
+shader_parameter/albedo_texture = ExtResource("2_31khh")
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/normal_texture = ExtResource("3_ko14w")
+shader_parameter/normal_strength = 0.7
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/world_mapping = false
+shader_parameter/glow_strength = 0.0
+shader_parameter/step_softness = 0.05
+shader_parameter/middle_tone = 0.55
+shader_parameter/highlight = 0.0
