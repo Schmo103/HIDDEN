@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqvpoqoo1fng4"
-path.s3tc="res://.godot/imported/listener_albedo.png-c10d2a5d91cee5a505ad74d316866d71.s3tc.ctex"
+uid="uid://dfjihkyhpvhwq"
+path.bptc="res://.godot/imported/listener_albedo.png-c10d2a5d91cee5a505ad74d316866d71.bptc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -12,12 +12,12 @@ metadata={
 [deps]
 
 source_file="res://samples/aliens/listener/listener_albedo.png"
-dest_files=["res://.godot/imported/listener_albedo.png-c10d2a5d91cee5a505ad74d316866d71.s3tc.ctex"]
+dest_files=["res://.godot/imported/listener_albedo.png-c10d2a5d91cee5a505ad74d316866d71.bptc.ctex"]
 
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
