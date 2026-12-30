@@ -81,7 +81,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_tile_3m_vent_c.tscn" id="x_wall_tile_3m_vent_c"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_rose_3m_door_vent.tscn" id="x_wall_rose_3m_door_vent"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_rose_6m_door_vent.tscn" id="x_wall_rose_6m_door_vent"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/flat_vents.tscn" id="x_flat_vents"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_vents.tscn" id="x_flat_vents"]
 
 [node name="FlatMoving" type="Node3D" unique_id=1877249487]
 script = ExtResource("900_indoor")

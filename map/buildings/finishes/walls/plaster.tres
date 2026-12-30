@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Finish" format=3]
+
+[ext_resource type="Material" path="res://samples/materials/interior/wall_plaster.tres" id="1_hcko3"]
+[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_f8m51"]
+
+[resource]
+script = ExtResource("2_f8m51")
+label = "Plaster"
+material = ExtResource("1_hcko3")
+tile_size = Vector2(4, 3.2)
+fits_wall_height = true

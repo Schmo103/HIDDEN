@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="PlantKind" format=3]
+
+[ext_resource type="PackedScene" path="res://samples/nature/lilies/lilies.tscn" id="1_qx6db"]
+[ext_resource type="Script" path="res://map/plants/plant_kind.gd" id="2_wxf2k"]
+
+[resource]
+script = ExtResource("2_wxf2k")
+label = "Lilies"
+scene = ExtResource("1_qx6db")
+spacing = 2.4
+largest = 1.2
+view_distance = 55.0
+casts_shadows = false
+steepest_slope = 25.0
+patchiness = 0.95
+patch_size = 25.0

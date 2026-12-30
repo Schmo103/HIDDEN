@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/map_editor/dock/new_map_dialog.gd" id="1"]
+
+[node name="NewMap" type="ConfirmationDialog"]
+title = "New map"
+size = Vector2i(380, 260)
+ok_button_text = "Make map"
+script = ExtResource("1")
+
+[node name="Form" type="GridContainer" parent="."]
+columns = 2
+
+[node name="NameLabel" type="Label" parent="Form"]
+layout_mode = 2
+text = "Name"
+
+[node name="Name" type="LineEdit" parent="Form"]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "First Valley"
+
+[node name="SizeLabel" type="Label" parent="Form"]
+layout_mode = 2
+text = "Size"
+
+[node name="Size" type="OptionButton" parent="Form"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ShapeLabel" type="Label" parent="Form"]
+layout_mode = 2
+text = "Shape"
+
+[node name="Shape" type="OptionButton" parent="Form"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SeedLabel" type="Label" parent="Form"]
+layout_mode = 2
+text = "Seed"
+
+[node name="Seed" type="SpinBox" parent="Form"]
+layout_mode = 2
+size_flags_horizontal = 3
+tooltip_text = "The same number always makes the same land"
+min_value = 1.0
+max_value = 9999.0
+
+[node name="Spare" type="Control" parent="Form"]
+layout_mode = 2
+
+[node name="Problem" type="Label" parent="Form"]
+layout_mode = 2

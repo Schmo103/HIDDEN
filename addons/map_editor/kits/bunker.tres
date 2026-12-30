@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PieceKit" format=3]
+
+[ext_resource type="Script" path="res://addons/map_editor/core/piece_kit.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+label = "Bunker"
+folder = "res://samples/city/bunker"
+depth = 15.5
+is_underground = true

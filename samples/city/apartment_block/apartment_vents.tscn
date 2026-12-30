@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" path="res://optimization/indoor_group.gd" id="1_5uylb"]
 [ext_resource type="PackedScene" path="res://samples/city/apartment_block/fan_room.tscn" id="2_mbxtl"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_step_right.tscn" id="3_62rls"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_step_left.tscn" id="4_2vo0e"]
+[ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_step_right.tscn" id="3_62rls"]
+[ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_step_left.tscn" id="4_2vo0e"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_1m.tscn" id="5_1tvyb"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_bottom_right.tscn" id="6_13frd"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame.tscn" id="7_ic8j7"]

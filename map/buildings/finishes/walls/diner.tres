@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Finish" format=3]
+
+[ext_resource type="Material" path="res://samples/materials/interior/wall_diner.tres" id="1_oer01"]
+[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_h38xa"]
+
+[resource]
+script = ExtResource("2_h38xa")
+label = "Diner panels"
+material = ExtResource("1_oer01")
+tile_size = Vector2(4, 3.6)
+fits_wall_height = true

@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vent_fittings/meshes/vent_cupboard.res" id="1_4hvvp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gqmlf"]
+size = Vector3(0.100000024, 2.165, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fcev8"]
+size = Vector3(0.100000024, 2.165, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7lg1q"]
+size = Vector3(0.9, 0.08, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sr4uh"]
+size = Vector3(0.9, 1.185, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y5vc7"]
+size = Vector3(0.02000004, 2.165, 1.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rsnk1"]
+size = Vector3(0.02000004, 2.165, 1.04)
+
+[node name="VentCupboard" type="StaticBody3D" unique_id=1282210987]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=573337747]
+visibility_range_end = 60.0
+mesh = ExtResource("1_4hvvp")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=308879100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.0825, 0.53999996)
+shape = SubResource("BoxShape3D_gqmlf")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1047934709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.0825, 0.53999996)
+shape = SubResource("BoxShape3D_fcev8")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=247199557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0.53999996)
+shape = SubResource("BoxShape3D_7lg1q")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1107645551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5725, 0.53999996)
+shape = SubResource("BoxShape3D_sr4uh")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1732088618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.53999996, 1.0825, 0)
+shape = SubResource("BoxShape3D_y5vc7")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=1528252104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.53999996, 1.0825, 0)
+shape = SubResource("BoxShape3D_rsnk1")

@@ -74,7 +74,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_tile_8m_door_vent.tscn" id="x_wall_tile_8m_door_vent"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_teal_4m_b_vent.tscn" id="x_wall_teal_4m_b_vent"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_sleeve.tscn" id="x_vent_sleeve"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/floor_vents.tscn" id="x_floor_vents"]
+[ext_resource type="PackedScene" path="res://samples/city/tower_retract/floors/floor_vents.tscn" id="x_floor_vents"]
 
 [node name="FloorOfficeTeal" type="Node3D" unique_id=744772189]
 script = ExtResource("900_indoor")

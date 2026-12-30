@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_half.tscn" id="6_s6vya"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_top_right.tscn" id="7_4gsdx"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_tee_left.tscn" id="7_s6vya"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_step_right.tscn" id="8_4gsdx"]
+[ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_step_right.tscn" id="8_4gsdx"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_half.tscn" id="8_5lpdu"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_34cm.tscn" id="9_5lpdu"]
 

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Finish" format=3]
+
+[ext_resource type="Material" path="res://samples/materials/interior/check_floor.tres" id="1_gw1os"]
+[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_m0p0n"]
+
+[resource]
+script = ExtResource("2_m0p0n")
+label = "Checkered vinyl"
+material = ExtResource("1_gw1os")
+tile_size = Vector2(2, 2)

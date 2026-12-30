@@ -60,7 +60,7 @@
 [ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_12p5m_door_b_vent.tscn" id="x_wall_office_12p5m_door_b_vent"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_tile_8m_door_vent.tscn" id="x_wall_tile_8m_door_vent"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/floor_vents.tscn" id="x_floor_vents"]
+[ext_resource type="PackedScene" path="res://samples/city/tower_retract/floors/floor_vents.tscn" id="x_floor_vents"]
 
 [node name="FloorControl" type="Node3D" unique_id=225842561]
 script = ExtResource("900_indoor")

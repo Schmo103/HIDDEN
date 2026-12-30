@@ -1,0 +1,524 @@
+[gd_scene format=3 uid="uid://enc1kqu31vq3"]
+
+[ext_resource type="Script" uid="uid://ccld06vah6lmo" path="res://map/game_map.gd" id="1_c4jpt"]
+[ext_resource type="Script" uid="uid://b5b2s4s14nqm0" path="res://samples/showcase/lighting_rig.gd" id="2_8gajt"]
+[ext_resource type="Resource" path="res://samples/showcase/day.tres" id="3_qmjki"]
+[ext_resource type="Material" path="res://samples/materials/sky_day.tres" id="4_den2j"]
+[ext_resource type="Terrain3DMaterial" uid="uid://d2iwgwpe43urt" path="res://map/land/land_material.tres" id="5_43jyr"]
+[ext_resource type="Terrain3DAssets" uid="uid://7ubasle35xtv" path="res://map/land/surfaces.tres" id="6_jld5n"]
+[ext_resource type="Script" uid="uid://c8r1h8algon2o" path="res://map/plants/plant_layer.gd" id="7_kdjrh"]
+[ext_resource type="Script" uid="uid://c7474whgfoeuu" path="res://map/player_start.gd" id="7_whbnr"]
+[ext_resource type="PackedScene" path="res://samples/player/player.tscn" id="8_6iumd"]
+[ext_resource type="Resource" path="res://map/plants/kinds/broadleaf.tres" id="8_wr351"]
+[ext_resource type="Resource" uid="uid://ck6x7b4iv3qi8" path="res://maps/first_valley/plants/broadleaf_tree.res" id="9_ja1pf"]
+[ext_resource type="Resource" path="res://map/plants/kinds/conifer_a.tres" id="10_e7vyd"]
+[ext_resource type="Resource" uid="uid://udkv68seqc6r" path="res://maps/first_valley/plants/tall_conifer.res" id="11_nwoja"]
+[ext_resource type="Resource" path="res://map/plants/kinds/conifer_b.tres" id="12_ic4fx"]
+[ext_resource type="Resource" uid="uid://da185hr125xws" path="res://maps/first_valley/plants/slim_conifer.res" id="13_3mp8g"]
+[ext_resource type="Resource" path="res://map/plants/kinds/fern.tres" id="14_06wjg"]
+[ext_resource type="Resource" uid="uid://cker25wau2b6s" path="res://maps/first_valley/plants/fern.res" id="15_rx1ia"]
+[ext_resource type="Resource" path="res://map/plants/kinds/grass_tuft.tres" id="16_acwtn"]
+[ext_resource type="Resource" uid="uid://bdbcrija67g70" path="res://maps/first_valley/plants/grass.res" id="17_8mast"]
+[ext_resource type="Resource" path="res://map/plants/kinds/lilies.tres" id="18_uelo5"]
+[ext_resource type="Resource" uid="uid://bpqj451hws70b" path="res://maps/first_valley/plants/lilies.res" id="19_no7fq"]
+[ext_resource type="Resource" path="res://map/plants/kinds/meadow_flowers.tres" id="20_br6f6"]
+[ext_resource type="Resource" uid="uid://dm4g2qasrhd7u" path="res://maps/first_valley/plants/wildflowers.res" id="21_2guwf"]
+[ext_resource type="Resource" path="res://map/plants/kinds/rock_a.tres" id="22_puan1"]
+[ext_resource type="Resource" uid="uid://d3r6o1na3cvpk" path="res://maps/first_valley/plants/rock.res" id="23_k1iib"]
+[ext_resource type="Resource" path="res://map/plants/kinds/rock_b.tres" id="24_yje1w"]
+[ext_resource type="Resource" uid="uid://ca63tin34ue2x" path="res://maps/first_valley/plants/flat_rock.res" id="25_ck216"]
+[ext_resource type="Script" uid="uid://daoykvkgf0owh" path="res://map/roads/map_road.gd" id="26_bdfer"]
+[ext_resource type="Resource" uid="uid://cso7laapk4o21" path="res://map/roads/styles/city_street.tres" id="27_yok2e"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/apartment_block.tscn" id="28_xbqe7"]
+[ext_resource type="PackedScene" path="res://samples/city/water_tower/water_tower.tscn" id="31_u7qrg"]
+[ext_resource type="Script" uid="uid://ds6f4srek0q4w" path="res://map/buildings/map_building.gd" id="32_3s2ve"]
+[ext_resource type="Script" uid="uid://cfdi3m4objsko" path="res://map/buildings/map_floor.gd" id="33_b0o2g"]
+[ext_resource type="Script" uid="uid://beumdtvjajqd0" path="res://map/buildings/map_slab.gd" id="34_mut8r"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/floors/floorboards.tres" id="35_qu7st"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/floors/ceiling_plaster.tres" id="36_yx35e"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/walls/concrete.tres" id="37_jed3v"]
+[ext_resource type="Script" uid="uid://bp35iwycwsm3g" path="res://map/buildings/map_wall.gd" id="38_fuj7d"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/walls/plaster.tres" id="39_3d83s"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_160x110.tscn" id="40_4q4ay"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_front.tscn" id="41_20tfj"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_200x130.tscn" id="43_lx1g4"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_inner.tscn" id="44_67mha"]
+[ext_resource type="Script" uid="uid://cwj86buyyedt" path="res://map/buildings/map_stairs.gd" id="45_m2edp"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/floors/concrete.tres" id="46_r7yr4"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/walls/shutter.tres" id="47_xx7tv"]
+[ext_resource type="Script" uid="uid://d27j888tjkfr3" path="res://optimization/indoor_group.gd" id="48_v3f1n"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/walls/paper_warm.tres" id="49_dlvpa"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/walls/brick.tres" id="50_n0c1c"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/floors/roof.tres" id="51_unotv"]
+[ext_resource type="Script" uid="uid://csnkqmq3ocujf" path="res://map/tunnels/tunnel_route.gd" id="52_0tkq5"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_tee.tscn" id="53_nxhg3"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_straight_8m.tscn" id="54_muwn3"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_manhole_4m.tscn" id="55_qbqfj"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_shaft_2m.tscn" id="56_x0dt1"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/manhole.tscn" id="57_iq215"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_end.tscn" id="58_hwrl0"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_straight_4m.tscn" id="59_mxvwd"]
+
+[sub_resource type="Sky" id="Sky_pcktp"]
+sky_material = ExtResource("4_den2j")
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_8mhip"]
+background_mode = 2
+sky = SubResource("Sky_pcktp")
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.6, 0.86, 1)
+ambient_light_energy = 0.7
+ssao_enabled = true
+ssao_radius = 1.4
+ssao_intensity = 1.6
+glow_enabled = true
+glow_intensity = 0.7
+glow_hdr_threshold = 1.05
+fog_enabled = true
+fog_light_color = Color(0.66, 0.74, 0.82, 1)
+fog_density = 0.0022
+fog_sky_affect = 0.0
+volumetric_fog_density = 0.0
+volumetric_fog_albedo = Color(0.75, 0.72, 0.95, 1)
+volumetric_fog_length = 90.0
+volumetric_fog_ambient_inject = 0.6
+
+[sub_resource type="Curve3D" id="Curve3D_38wfl"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 12.900001, -3.240332e-05, -3, -88, 0.05010801, 18.1, -13.079757, 1.6054073e-05, 2.0808704, 13.384903, -1.642861e-05, -2.1294165, -45, 0.05, 8.1, -13.553229, 0, 0, 13.553229, 0, 0, 0, 0.05, 4.1, -13.466559, 0, 1.5302908, 13.479749, 0, -1.5317898, 45, 0.05, 8.1, -12.900001, 0, 4.2000003, 0, 0, 0, 88, 0.05, -5.9),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[node name="FirstValley" type="Node3D" unique_id=1419521045]
+script = ExtResource("1_c4jpt")
+
+[node name="Lighting" type="Node3D" parent="." unique_id=1052123033]
+script = ExtResource("2_8gajt")
+preset = ExtResource("3_qmjki")
+
+[node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=1137424049]
+transform = Transform3D(0.37460664, -0.42093265, 0.8261269, 0, 0.8910065, 0.4539905, -0.92718387, -0.17006785, 0.33377695, 0, 0, 0)
+light_color = Color(1, 0.83, 0.6, 1)
+light_energy = 1.25
+light_cull_mask = 4294967291
+shadow_enabled = true
+shadow_normal_bias = 1.5
+shadow_blur = 0.6
+shadow_caster_mask = 4294967289
+directional_shadow_max_distance = 140.0
+
+[node name="World" type="WorldEnvironment" parent="Lighting" unique_id=55662613]
+environment = SubResource("Environment_8mhip")
+
+[node name="Land" type="Terrain3D" parent="." unique_id=221114446]
+data_directory = "res://maps/first_valley/land"
+material = ExtResource("5_43jyr")
+assets = ExtResource("6_jld5n")
+displacement_sharpness = 0.5
+top_level = true
+metadata/_edit_lock_ = true
+
+[node name="Plants" type="Node3D" parent="." unique_id=348863817]
+
+[node name="BroadleafTree" type="Node3D" parent="Plants" unique_id=1351122406]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("8_wr351")
+placements = ExtResource("9_ja1pf")
+random_seed = 7
+density = 0.4
+
+[node name="TallConifer" type="Node3D" parent="Plants" unique_id=665426775]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("10_e7vyd")
+placements = ExtResource("11_nwoja")
+random_seed = 7
+density = 0.4
+
+[node name="SlimConifer" type="Node3D" parent="Plants" unique_id=2051136785]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("12_ic4fx")
+placements = ExtResource("13_3mp8g")
+random_seed = 7
+density = 0.4
+
+[node name="Fern" type="Node3D" parent="Plants" unique_id=803817209]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("14_06wjg")
+placements = ExtResource("15_rx1ia")
+random_seed = 7
+density = 0.4
+
+[node name="Grass" type="Node3D" parent="Plants" unique_id=1688900793]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("16_acwtn")
+placements = ExtResource("17_8mast")
+random_seed = 7
+density = 0.4
+
+[node name="Lilies" type="Node3D" parent="Plants" unique_id=474468415]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("18_uelo5")
+placements = ExtResource("19_no7fq")
+random_seed = 7
+density = 0.4
+
+[node name="Wildflowers" type="Node3D" parent="Plants" unique_id=485694848]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("20_br6f6")
+placements = ExtResource("21_2guwf")
+random_seed = 7
+density = 0.4
+
+[node name="Rock" type="Node3D" parent="Plants" unique_id=1471115463]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("22_puan1")
+placements = ExtResource("23_k1iib")
+random_seed = 7
+density = 0.4
+
+[node name="FlatRock" type="Node3D" parent="Plants" unique_id=2064390225]
+script = ExtResource("7_kdjrh")
+kind = ExtResource("24_yje1w")
+placements = ExtResource("25_ck216")
+random_seed = 7
+density = 0.4
+
+[node name="Roads" type="Node3D" parent="." unique_id=1487904760]
+
+[node name="CityStreet" type="Path3D" parent="Roads" unique_id=452231295]
+curve = SubResource("Curve3D_38wfl")
+script = ExtResource("26_bdfer")
+style = ExtResource("27_yok2e")
+
+[node name="Buildings" type="Node3D" parent="." unique_id=1274231284]
+
+[node name="ApartmentBlock" parent="Buildings" unique_id=1329687730 instance=ExtResource("28_xbqe7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 0, -18.9)
+
+[node name="WaterTower" parent="Buildings" unique_id=1678651931 instance=ExtResource("31_u7qrg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62, 0, -39.9)
+
+[node name="Building" type="Node3D" parent="Buildings" unique_id=595875008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.08, -26)
+script = ExtResource("32_3s2ve")
+
+[node name="Ground" type="Node3D" parent="Buildings/Building" unique_id=1307536720]
+script = ExtResource("33_b0o2g")
+
+[node name="Slabs" type="Node3D" parent="Buildings/Building/Ground" unique_id=717530023]
+
+[node name="Slab" type="StaticBody3D" parent="Buildings/Building/Ground/Slabs" unique_id=1595489559]
+script = ExtResource("34_mut8r")
+size = Vector2(10, 8)
+top = ExtResource("35_qu7st")
+ceiling = ExtResource("36_yx35e")
+edge = ExtResource("37_jed3v")
+rims = Array[Rect2]([Rect2(-0.075, -0.075, 0.075, 8.15), Rect2(0, -0.075, 10, 0.075), Rect2(0, 8, 10, 0.07499981), Rect2(10, -0.075, 0.07499981, 2.075), Rect2(10, 8, 0.07499981, 0.07499981)])
+
+[node name="Slab2" type="StaticBody3D" parent="Buildings/Building/Ground/Slabs" unique_id=1162635872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+script = ExtResource("34_mut8r")
+size = Vector2(6, 6)
+top = ExtResource("35_qu7st")
+ceiling = ExtResource("36_yx35e")
+edge = ExtResource("37_jed3v")
+rims = Array[Rect2]([Rect2(-0.07499981, 6, 0.07499981, 0.07499981), Rect2(0, -0.07500005, 6, 0.07500005), Rect2(0, 6, 6, 0.07499981), Rect2(6, -0.07500005, 0.07500076, 6.1499996)])
+
+[node name="Walls" type="Node3D" parent="Buildings/Building/Ground" unique_id=977008725]
+
+[node name="Wall" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=1489158888]
+script = ExtResource("38_fuj7d")
+length = 10.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("37_jed3v")
+start_reach = 0.075
+end_reach = 0.075
+
+[node name="Window160x110" parent="Buildings/Building/Ground/Walls/Wall" unique_id=996965860 instance=ExtResource("40_4q4ay")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.9, -0.07500076)
+
+[node name="Wall3" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=1574785790]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 10, 0, 8)
+script = ExtResource("38_fuj7d")
+length = 10.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("37_jed3v")
+end_reach = 0.075
+
+[node name="Door" parent="Buildings/Building/Ground/Walls/Wall3" unique_id=198619251 instance=ExtResource("41_20tfj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+
+[node name="Window200x130" parent="Buildings/Building/Ground/Walls/Wall3" unique_id=1318054772 instance=ExtResource("43_lx1g4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.9, -0.074998856)
+
+[node name="Wall4" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=342668368]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 8)
+script = ExtResource("38_fuj7d")
+length = 8.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("37_jed3v")
+start_reach = -0.075
+end_reach = -0.075
+
+[node name="Window160x110" parent="Buildings/Building/Ground/Walls/Wall4" unique_id=262742054 instance=ExtResource("40_4q4ay")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.9, -0.07499981)
+
+[node name="Wall5" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=898583867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+script = ExtResource("38_fuj7d")
+length = 6.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("37_jed3v")
+start_reach = -0.075
+end_reach = 0.075
+
+[node name="Wall6" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=1946201232]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 16, 0, 2)
+script = ExtResource("38_fuj7d")
+length = 6.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("37_jed3v")
+start_reach = -0.075
+end_reach = 0.075
+
+[node name="Wall7" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=47310766]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 16, 0, 8)
+script = ExtResource("38_fuj7d")
+length = 6.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("37_jed3v")
+start_reach = -0.075
+
+[node name="Window200x130" parent="Buildings/Building/Ground/Walls/Wall7" unique_id=121129980 instance=ExtResource("43_lx1g4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.9, -0.074998856)
+
+[node name="Wall2" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=2099421681]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, 0, 0)
+script = ExtResource("38_fuj7d")
+length = 2.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("37_jed3v")
+start_reach = -0.075
+
+[node name="Wall8" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=1585259469]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, 0, 2)
+script = ExtResource("38_fuj7d")
+length = 6.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("39_3d83s")
+end_reach = -0.075
+
+[node name="Door" parent="Buildings/Building/Ground/Walls/Wall8" unique_id=1555006898 instance=ExtResource("44_67mha")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1.9073486e-06)
+
+[node name="Wall9" type="StaticBody3D" parent="Buildings/Building/Ground/Walls" unique_id=1497216965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+script = ExtResource("38_fuj7d")
+length = 5.0
+inside = ExtResource("39_3d83s")
+outside = ExtResource("39_3d83s")
+start_reach = -0.075
+
+[node name="Stairs" type="Node3D" parent="Buildings/Building/Ground" unique_id=461220326]
+
+[node name="Stairs" type="StaticBody3D" parent="Buildings/Building/Ground/Stairs" unique_id=1086670288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 6.5)
+script = ExtResource("45_m2edp")
+finish = ExtResource("46_r7yr4")
+rail = ExtResource("47_xx7tv")
+
+[node name="Inside" type="Node3D" parent="Buildings/Building/Ground" unique_id=1818406628]
+script = ExtResource("48_v3f1n")
+
+[node name="Floor1" type="Node3D" parent="Buildings/Building" unique_id=1201682353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+script = ExtResource("33_b0o2g")
+
+[node name="Slabs" type="Node3D" parent="Buildings/Building/Floor1" unique_id=980880591]
+
+[node name="Slab" type="StaticBody3D" parent="Buildings/Building/Floor1/Slabs" unique_id=1082041673]
+script = ExtResource("34_mut8r")
+size = Vector2(10, 8)
+top = ExtResource("35_qu7st")
+ceiling = ExtResource("36_yx35e")
+edge = ExtResource("37_jed3v")
+holes = Array[Rect2]([Rect2(7.8, 1.3699999, 1.3999996, 5.13)])
+rims = Array[Rect2]([Rect2(-0.075, -0.075, 0.075, 8.15), Rect2(0, -0.075, 10, 0.075), Rect2(0, 8, 10, 0.07499981), Rect2(10, -0.075, 0.07499981, 2.075), Rect2(10, 8, 0.07499981, 0.07499981)])
+
+[node name="Slab2" type="StaticBody3D" parent="Buildings/Building/Floor1/Slabs" unique_id=1333194836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+script = ExtResource("34_mut8r")
+size = Vector2(6, 6)
+top = ExtResource("35_qu7st")
+ceiling = ExtResource("36_yx35e")
+edge = ExtResource("37_jed3v")
+rims = Array[Rect2]([Rect2(-0.07499981, 6, 0.07499981, 0.07499981), Rect2(0, -0.07500005, 6, 0.07500005), Rect2(0, 6, 6, 0.07499981), Rect2(6, -0.07500005, 0.07500076, 6.1499996)])
+
+[node name="Walls" type="Node3D" parent="Buildings/Building/Floor1" unique_id=1340843846]
+
+[node name="Wall" type="StaticBody3D" parent="Buildings/Building/Floor1/Walls" unique_id=858784257]
+script = ExtResource("38_fuj7d")
+length = 10.0
+inside = ExtResource("49_dlvpa")
+outside = ExtResource("50_n0c1c")
+start_reach = 0.075
+end_reach = 0.075
+
+[node name="Window160x110" parent="Buildings/Building/Floor1/Walls/Wall" unique_id=114598770 instance=ExtResource("40_4q4ay")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.9000001, -0.07500076)
+
+[node name="Wall2" type="StaticBody3D" parent="Buildings/Building/Floor1/Walls" unique_id=677191535]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, 0, 0)
+script = ExtResource("38_fuj7d")
+length = 8.0
+inside = ExtResource("49_dlvpa")
+outside = ExtResource("50_n0c1c")
+start_reach = -0.075
+end_reach = 0.075
+
+[node name="Wall3" type="StaticBody3D" parent="Buildings/Building/Floor1/Walls" unique_id=1451570007]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 10, 0, 8)
+script = ExtResource("38_fuj7d")
+length = 10.0
+inside = ExtResource("49_dlvpa")
+outside = ExtResource("50_n0c1c")
+start_reach = -0.075
+end_reach = 0.075
+
+[node name="Window200x130" parent="Buildings/Building/Floor1/Walls/Wall3" unique_id=2077376593 instance=ExtResource("43_lx1g4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0.9000001, -0.074998856)
+
+[node name="Window200x131" parent="Buildings/Building/Floor1/Walls/Wall3" unique_id=762381681 instance=ExtResource("43_lx1g4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.9000001, -0.074998856)
+
+[node name="Wall4" type="StaticBody3D" parent="Buildings/Building/Floor1/Walls" unique_id=873429158]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 8)
+script = ExtResource("38_fuj7d")
+length = 8.0
+inside = ExtResource("49_dlvpa")
+outside = ExtResource("50_n0c1c")
+start_reach = -0.075
+end_reach = -0.075
+
+[node name="Stairs" type="Node3D" parent="Buildings/Building/Floor1" unique_id=439153667]
+
+[node name="Inside" type="Node3D" parent="Buildings/Building/Floor1" unique_id=1201314869]
+script = ExtResource("48_v3f1n")
+
+[node name="Roof" type="Node3D" parent="Buildings/Building" unique_id=1104373026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7, 0)
+script = ExtResource("33_b0o2g")
+height = 1.0
+
+[node name="Slabs" type="Node3D" parent="Buildings/Building/Roof" unique_id=249618765]
+
+[node name="Slab" type="StaticBody3D" parent="Buildings/Building/Roof/Slabs" unique_id=1288342462]
+script = ExtResource("34_mut8r")
+size = Vector2(10, 8)
+top = ExtResource("51_unotv")
+ceiling = ExtResource("36_yx35e")
+edge = ExtResource("37_jed3v")
+rims = Array[Rect2]([Rect2(-0.075, -0.075, 0.075, 8.15), Rect2(0, -0.075, 10, 0.075), Rect2(0, 8, 10, 0.07499981), Rect2(10, -0.075, 0.07499981, 8.15)])
+
+[node name="Walls" type="Node3D" parent="Buildings/Building/Roof" unique_id=1025696948]
+
+[node name="Wall" type="StaticBody3D" parent="Buildings/Building/Roof/Walls" unique_id=2040868055]
+script = ExtResource("38_fuj7d")
+length = 10.0
+height = 1.0
+inside = ExtResource("50_n0c1c")
+outside = ExtResource("50_n0c1c")
+start_reach = 0.075
+end_reach = 0.075
+
+[node name="Wall2" type="StaticBody3D" parent="Buildings/Building/Roof/Walls" unique_id=261023524]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, 0, 0)
+script = ExtResource("38_fuj7d")
+length = 8.0
+height = 1.0
+inside = ExtResource("50_n0c1c")
+outside = ExtResource("50_n0c1c")
+start_reach = -0.075
+end_reach = 0.075
+
+[node name="Wall3" type="StaticBody3D" parent="Buildings/Building/Roof/Walls" unique_id=202966852]
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 10, 0, 8)
+script = ExtResource("38_fuj7d")
+length = 10.0
+height = 1.0
+inside = ExtResource("50_n0c1c")
+outside = ExtResource("50_n0c1c")
+start_reach = -0.075
+end_reach = 0.075
+
+[node name="Wall4" type="StaticBody3D" parent="Buildings/Building/Roof/Walls" unique_id=1050846478]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 8)
+script = ExtResource("38_fuj7d")
+length = 8.0
+height = 1.0
+inside = ExtResource("50_n0c1c")
+outside = ExtResource("50_n0c1c")
+start_reach = -0.075
+end_reach = -0.075
+
+[node name="Stairs" type="Node3D" parent="Buildings/Building/Roof" unique_id=1752550157]
+
+[node name="Inside" type="Node3D" parent="Buildings/Building/Roof" unique_id=545161042]
+script = ExtResource("48_v3f1n")
+
+[node name="Tunnels" type="Node3D" parent="." unique_id=1321760008]
+
+[node name="Sewer" type="Node3D" parent="Tunnels" unique_id=98558459]
+script = ExtResource("52_0tkq5")
+
+[node name="SewerTee" parent="Tunnels/Sewer" unique_id=1256756997 instance=ExtResource("53_nxhg3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -6.5, -6)
+
+[node name="SewerStraight8m" parent="Tunnels/Sewer" unique_id=1332161959 instance=ExtResource("54_muwn3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, -6.5, -6.0000005)
+
+[node name="SewerManhole4m" parent="Tunnels/Sewer" unique_id=1192712039 instance=ExtResource("55_qbqfj")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, -6.5, -6.0000005)
+
+[node name="SewerShaft2m" parent="Tunnels/Sewer" unique_id=1191648927 instance=ExtResource("56_x0dt1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14, -3, -7.6500006)
+
+[node name="Manhole" parent="Tunnels/Sewer" unique_id=1476585292 instance=ExtResource("57_iq215")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14, 0, -7.6500006)
+
+[node name="SewerStraight8m2" parent="Tunnels/Sewer" unique_id=878662729 instance=ExtResource("54_muwn3")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, -6.5, -6.000001)
+
+[node name="SewerEnd" parent="Tunnels/Sewer" unique_id=1209642316 instance=ExtResource("58_hwrl0")]
+transform = Transform3D(7.54979e-08, 0, -1, 0, 1, 0, 1, 0, 7.54979e-08, 24, -6.5, -6.000001)
+
+[node name="SewerStraight8m3" parent="Tunnels/Sewer" unique_id=25102462 instance=ExtResource("54_muwn3")]
+transform = Transform3D(7.54979e-08, 0, -1, 0, 1, 0, 1, 0, 7.54979e-08, -12, -6.5, -5.9999995)
+
+[node name="SewerEnd2" parent="Tunnels/Sewer" unique_id=156135379 instance=ExtResource("58_hwrl0")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12, -6.5, -5.9999995)
+
+[node name="SewerStraight4m" parent="Tunnels/Sewer" unique_id=1234794980 instance=ExtResource("59_mxvwd")]
+transform = Transform3D(1, 0, 4.371139e-08, 0, 1, 0, -4.371139e-08, 0, 1, 3.496911e-07, -6.5, 2)
+
+[node name="SewerEnd3" parent="Tunnels/Sewer" unique_id=1941166494 instance=ExtResource("58_hwrl0")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 3.496911e-07, -6.5, 2)
+
+[node name="ManholeCollar" type="StaticBody3D" parent="Tunnels" unique_id=306619149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.75, 0.02566514, -9.25)
+script = ExtResource("34_mut8r")
+size = Vector2(4.5, 3.5)
+thickness = 0.3
+top = ExtResource("46_r7yr4")
+ceiling = ExtResource("46_r7yr4")
+edge = ExtResource("46_r7yr4")
+holes = Array[Rect2]([Rect2(1.71, 1.0599995, 1.0799999, 1.0799999)])
+
+[node name="Props" type="Node3D" parent="." unique_id=1119488799]
+
+[node name="PlayerStart" type="Marker3D" parent="." unique_id=1025938323]
+transform = Transform3D(0.62161, 0, 0.7833269, 0, 1, 0, -0.7833269, 0, 0.62161, 24, 0.3, 2)
+script = ExtResource("7_whbnr")
+player_scene = ExtResource("8_6iumd")

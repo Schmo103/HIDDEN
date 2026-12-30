@@ -1,0 +1,122 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://addons/map_editor/icons/land.svg" id="1"]
+[ext_resource type="Texture2D" path="res://addons/map_editor/icons/plants.svg" id="2"]
+[ext_resource type="Texture2D" path="res://addons/map_editor/icons/place.svg" id="3"]
+[ext_resource type="Texture2D" path="res://addons/map_editor/icons/build.svg" id="4"]
+[ext_resource type="Texture2D" path="res://addons/map_editor/icons/roads.svg" id="5"]
+[ext_resource type="Texture2D" path="res://addons/map_editor/icons/tunnels.svg" id="6"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/controls/mode_bar.gd" id="7"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/pages/land_page.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/pages/plant_page.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/pages/place_page.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/pages/build_page.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/pages/road_page.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/pages/tunnel_page.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/new_map_dialog.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/thumbnails.tscn" id="15"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/map_dock.gd" id="16"]
+
+[node name="Map" type="VBoxContainer"]
+custom_minimum_size = Vector2(290, 0)
+script = ExtResource("16")
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"HeaderSmall"
+text = "No map open"
+clip_text = true
+
+[node name="New" type="Button" parent="Header"]
+layout_mode = 2
+tooltip_text = "New map"
+flat = true
+
+[node name="Open" type="Button" parent="Header"]
+layout_mode = 2
+tooltip_text = "Open a map"
+flat = true
+
+[node name="Save" type="Button" parent="Header"]
+layout_mode = 2
+tooltip_text = "Save the map"
+flat = true
+
+[node name="Tools" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 3
+script = ExtResource("7")
+labels = PackedStringArray("Land", "Plants", "Place", "Build", "Roads", "Tunnels")
+tooltips = PackedStringArray("Shape and paint the land", "Grow and clear plants", "Place buildings, furniture and everything else", "Draw your own buildings", "Draw roads", "Build sewers, bunkers and vents")
+icons = Array[Texture2D]([ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6")])
+
+[node name="Pages" type="ScrollContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Holder" type="VBoxContainer" parent="Pages"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Start" type="VBoxContainer" parent="Pages/Holder"]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="New" type="Button" parent="Pages/Holder/Start"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "New map"
+
+[node name="Open" type="Button" parent="Pages/Holder/Start"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Open a map"
+
+[node name="LandPage" parent="Pages/Holder" instance=ExtResource("8")]
+layout_mode = 2
+visible = false
+
+[node name="PlantPage" parent="Pages/Holder" instance=ExtResource("9")]
+layout_mode = 2
+visible = false
+
+[node name="PlacePage" parent="Pages/Holder" instance=ExtResource("10")]
+layout_mode = 2
+visible = false
+
+[node name="BuildPage" parent="Pages/Holder" instance=ExtResource("11")]
+layout_mode = 2
+visible = false
+
+[node name="RoadPage" parent="Pages/Holder" instance=ExtResource("12")]
+layout_mode = 2
+visible = false
+
+[node name="TunnelPage" parent="Pages/Holder" instance=ExtResource("13")]
+layout_mode = 2
+visible = false
+
+[node name="Hint" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="Text" type="Label" parent="Hint"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+autowrap_mode = 3
+
+[node name="NewMap" parent="." instance=ExtResource("14")]
+
+[node name="OpenMap" type="EditorFileDialog" parent="."]
+title = "Open a map"
+file_mode = 0
+filters = PackedStringArray("*.tscn;Maps")
+
+[node name="Thumbnails" parent="." instance=ExtResource("15")]
+

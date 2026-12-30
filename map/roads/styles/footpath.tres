@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="RoadStyle" format=3]
+
+[ext_resource type="Script" path="res://map/roads/road_style.gd" id="1_spm4n"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/floors/concrete.tres" id="2_bluka"]
+
+[resource]
+script = ExtResource("1_spm4n")
+label = "Footpath"
+width = 2.4
+pavement_width = 0.0
+kerb_height = 0.0
+surface = ExtResource("2_bluka")

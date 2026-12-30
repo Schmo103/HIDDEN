@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Finish" format=3]
+
+[ext_resource type="Material" path="res://samples/materials/interior/ceiling_panel.tres" id="1_asukf"]
+[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_2i6ks"]
+
+[resource]
+script = ExtResource("2_2i6ks")
+label = "Ceiling panels"
+material = ExtResource("1_asukf")
+tile_size = Vector2(2, 2)

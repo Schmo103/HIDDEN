@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/pipes/meshes/sewer_drain.res" id="1_8qa4c"]
+[ext_resource type="ArrayMesh" path="res://samples/city/pipes/meshes/sewer_drain.res" id="2_ljg4k"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fitht"]
+size = Vector3(0.27999997, 0.59999996, 0.6)
+
+[node name="SewerDrain" type="StaticBody3D" unique_id=28376666]
+
+[node name="Water" type="MeshInstance3D" parent="." unique_id=1596477055]
+layers = 4
+cast_shadow = 0
+mesh = ExtResource("1_8qa4c")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2046427191]
+layers = 4
+mesh = ExtResource("2_ljg4k")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1373773734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3600001, 1, 0)
+shape = SubResource("BoxShape3D_fitht")
