@@ -7,10 +7,13 @@ extends RefCounted
 ## Kits follow one rule: a piece has its origin on its middle line, either at one end or in the
 ## centre of a junction.
 
-const SAMPLE_STEP := 0.15
+const SAMPLE_STEP := 0.1
 const THIN := 0.6
 const EDGE := 0.02
-const LEAST_SAMPLES := 6
+## An opening smaller than this many samples is only a gap in the model. A manhole is the smallest
+## way up, and a vent the smallest way along.
+const LEAST_SAMPLES_UP := 45
+const LEAST_SAMPLES_ALONG := 60
 
 static var _known: Dictionary[String, Array] = {}
 
@@ -52,6 +55,9 @@ static func _find(piece: Node3D) -> Array[Transform3D]:
 		var opening: Variant = _opening(direction, middle, box, walls)
 		if opening != null:
 			ends.append(_end(opening, direction))
+	# Something open only from below is no tunnel but a slab, such as a bridge.
+	if ends.size() == 1 and ends[0].basis.z.y > 0.9:
+		ends.clear()
 	return ends
 
 
@@ -62,10 +68,8 @@ static func _opening(direction: Vector3, middle: Vector3, box: AABB, walls: Arra
 	var side_b := (axis + 2) % 3
 	var free := Vector3.ZERO
 	var count := 0
-	var a := box.position[side_a] + SAMPLE_STEP
-	while a < box.end[side_a]:
-		var b := box.position[side_b] + SAMPLE_STEP
-		while b < box.end[side_b]:
+	for a in _samples(box.position[side_a], box.end[side_a]):
+		for b in _samples(box.position[side_b], box.end[side_b]):
 			var start := middle
 			start[side_a] = a
 			start[side_b] = b
@@ -73,9 +77,7 @@ static func _opening(direction: Vector3, middle: Vector3, box: AABB, walls: Arra
 			if not _is_blocked(middle, start, walls) and not _is_blocked(start, start + direction * 100.0, walls):
 				free += start
 				count += 1
-			b += SAMPLE_STEP
-		a += SAMPLE_STEP
-	if count < LEAST_SAMPLES:
+	if count < (LEAST_SAMPLES_UP if axis == 1 else LEAST_SAMPLES_ALONG):
 		return null
 	var at := free / count
 	at[axis] = box.end[axis] if direction[axis] > 0.0 else box.position[axis]
@@ -88,6 +90,16 @@ static func _opening(direction: Vector3, middle: Vector3, box: AABB, walls: Arra
 	return at
 
 
+## Evenly spread around the middle, so that the middle of a round hole comes out right.
+static func _samples(from: float, to: float) -> Array[float]:
+	var count := floori((to - from) / SAMPLE_STEP)
+	var first := (from + to - (count - 1) * SAMPLE_STEP) / 2.0
+	var samples: Array[float] = []
+	for i in count:
+		samples.append(first + i * SAMPLE_STEP)
+	return samples
+
+
 static func _is_blocked(from: Vector3, to: Vector3, walls: Array[Dictionary]) -> bool:
 	for wall in walls:
 		var to_wall: Transform3D = wall.to_wall
@@ -96,10 +108,10 @@ static func _is_blocked(from: Vector3, to: Vector3, walls: Array[Dictionary]) ->
 	return false
 
 
-## Gathers the fixed meshes of a piece. Doors, ladders and water do not close an opening.
+## Gathers the fixed meshes of a piece. Doors do not close an opening.
 static func _collect(node: Node, place: Transform3D, walls: Array[Dictionary]) -> AABB:
 	var box := AABB()
-	if node is AnimatableBody3D or node.name == &"Water":
+	if node is AnimatableBody3D:
 		return box
 	if node is MeshInstance3D and node.mesh:
 		walls.append({triangles = node.mesh.generate_triangle_mesh(), to_wall = place.affine_inverse()})

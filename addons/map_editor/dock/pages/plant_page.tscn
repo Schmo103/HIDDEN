@@ -1,0 +1,66 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/palette.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/slider_row.tscn" id="2"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/pages/plant_page.gd" id="3"]
+
+[node name="Plants" type="VBoxContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("3")
+
+[node name="Palette" parent="." instance=ExtResource("1")]
+layout_mode = 2
+picks_several = true
+has_search = false
+
+[node name="Size" parent="." instance=ExtResource("2")]
+layout_mode = 2
+label = "Brush"
+smallest = 2
+largest = 200
+step = 1
+suffix = "m"
+is_exponential = true
+
+[node name="Density" parent="." instance=ExtResource("2")]
+layout_mode = 2
+label = "Density"
+smallest = 1
+largest = 100
+step = 1
+suffix = "%"
+
+[node name="ClearsAll" type="CheckBox" parent="."]
+layout_mode = 2
+text = "Ctrl+drag clears every kind"
+tooltip_text = "Off: it clears only the chosen kinds"
+
+[node name="Line" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="RulesTitle" type="Label" parent="."]
+layout_mode = 2
+theme_type_variation = &"HeaderSmall"
+text = "Whole map"
+
+[node name="Rules" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Grow" type="Button" parent="Rules"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Grow by rules"
+tooltip_text = "Covers the whole map with the chosen plants, by the rules saved in each kind"
+
+[node name="Seed" type="SpinBox" parent="Rules"]
+layout_mode = 2
+tooltip_text = "Seed: the same number always grows the same forest"
+min_value = 1.0
+max_value = 9999.0
+prefix = "Seed"
+
+[node name="RemoveAll" type="Button" parent="Rules"]
+layout_mode = 2
+text = "Remove all"
+tooltip_text = "Removes all plants of the chosen kinds"

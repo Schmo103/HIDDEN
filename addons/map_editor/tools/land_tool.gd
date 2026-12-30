@@ -9,7 +9,11 @@ const AUTOMATIC := -1
 const SECONDS_BETWEEN_STROKES := 1.0 / 30.0
 const RAMP_STEP := 0.25
 
-var mode := Mode.RAISE
+var mode := Mode.RAISE:
+	set(value):
+		if session.tool == self and session.map and _is_about_squares(value) != _is_about_squares(mode):
+			session.land_editor.show_squares(_is_about_squares(value))
+		mode = value
 var size := 20.0
 var strength := 30.0
 var brush := LandEditor.Brush.SOFT
@@ -39,11 +43,16 @@ func hint() -> String:
 	return "Drag over the land. [ and ] change the brush size."
 
 
+func enter() -> void:
+	if session.map and _is_about_squares(mode):
+		session.land_editor.show_squares(true)
+
+
 func moved(pointer: MapPointer) -> void:
 	var preview := session.preview
 	preview.begin()
 	if session.map:
-		if mode in [Mode.ADD_LAND, Mode.REMOVE_LAND]:
+		if _is_about_squares(mode):
 			_show_square(pointer)
 		elif pointer.has_hit:
 			preview.ring(pointer.position, size / 2.0, session.land(), _colour(pointer))
@@ -56,7 +65,7 @@ func moved(pointer: MapPointer) -> void:
 func pressed(pointer: MapPointer) -> void:
 	if session.map == null:
 		return
-	if mode in [Mode.ADD_LAND, Mode.REMOVE_LAND]:
+	if _is_about_squares(mode):
 		_change_square(pointer)
 		return
 	if not pointer.has_hit:
@@ -100,7 +109,10 @@ func released(_pointer: MapPointer) -> void:
 
 
 func exit() -> void:
-	session.land_editor.stop()
+	if session.map:
+		session.land_editor.stop()
+		if _is_about_squares(mode):
+			session.land_editor.show_squares(false)
 	_ramp_start = null
 
 
@@ -120,6 +132,10 @@ func cancel() -> bool:
 	_ramp_start = null
 	session.update_hint()
 	return was_busy
+
+
+static func _is_about_squares(some_mode: Mode) -> bool:
+	return some_mode in [Mode.ADD_LAND, Mode.REMOVE_LAND]
 
 
 func _colour(pointer: MapPointer) -> Color:

@@ -30,7 +30,8 @@ func moved(pointer: MapPointer) -> void:
 	if session.map and pointer.has_hit and style:
 		var at := _joined(pointer.position)
 		preview.ring(at, style.width / 2.0 + style.pavement_width, session.land())
-		var points := _points + [at]
+		var points := _points.duplicate()
+		points.append(at)
 		if points.size() > 1:
 			_show_road(points)
 	preview.finish()

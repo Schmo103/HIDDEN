@@ -153,7 +153,9 @@ func commit() -> void:
 ## Adds a node as part of the current action. `place` is where it goes, in world space.
 func add_node(parent: Node, node: Node, place: Variant = null) -> void:
 	if place != null and node is Node3D:
-		node.transform = (parent as Node3D).global_transform.affine_inverse() * (place as Transform3D)
+		# A parent that is new itself lies at the origin of its layer.
+		var parent_place := (parent as Node3D).global_transform if parent.is_inside_tree() else Transform3D.IDENTITY
+		node.transform = parent_place.affine_inverse() * (place as Transform3D)
 	undo.add_do_method(parent, &"add_child", node, true)
 	undo.add_do_method(self, &"own", node)
 	undo.add_do_reference(node)
@@ -259,8 +261,8 @@ func clear_plants_under_box(box: AABB, place: Transform3D) -> void:
 
 func clear_plants_under_road(road: MapRoad) -> void:
 	var points := PackedVector3Array()
-	for section in road.cross_sections():
-		points.append(road.global_transform * section.origin)
+	for section in road.placed_sections():
+		points.append(section.origin)
 	var area := AABB(points[0], Vector3.ZERO)
 	for point in points:
 		area = area.expand(point)
@@ -289,9 +291,8 @@ func built_places() -> Array[AABB]:
 		places.append(part.global_transform * MeshBounds.of(part))
 	for road: MapRoad in map.roads.find_children("*", "MapRoad", true, false):
 		# One box around a bend would keep half the forest away, so roads count piece by piece.
-		for section in road.cross_sections():
-			var at := road.global_transform * section.origin
-			places.append(AABB(at, Vector3.ZERO).grow(road.reach()))
+		for section in road.placed_sections():
+			places.append(AABB(section.origin, Vector3.ZERO).grow(road.reach()))
 	return places
 
 

@@ -36,6 +36,15 @@ func queue_rebuild() -> void:
 	rebuild.call_deferred()
 
 
+## The cross-sections in the space of the map. Works before the road is part of the scene as well.
+func placed_sections() -> Array[Transform3D]:
+	var place := global_transform if is_inside_tree() else transform
+	var placed: Array[Transform3D] = []
+	for section in cross_sections():
+		placed.append(place * section)
+	return placed
+
+
 ## Half the width of the whole road, pavements included.
 func reach() -> float:
 	return style.width / 2.0 + style.pavement_width

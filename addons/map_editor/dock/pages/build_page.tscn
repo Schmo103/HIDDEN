@@ -1,0 +1,163 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/map_editor/dock/controls/mode_bar.gd" id="1"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/controls/finish_picker.gd" id="2"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/slider_row.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/palette.tscn" id="4"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/pages/build_page.gd" id="5"]
+
+[node name="Build" type="VBoxContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("5")
+
+[node name="Building" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Building"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"HeaderSmall"
+text = "New building"
+clip_text = true
+
+[node name="Done" type="Button" parent="Building"]
+layout_mode = 2
+text = "Done"
+tooltip_text = "Stop working on this building"
+
+[node name="Floors" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Level" type="HBoxContainer" parent="Floors"]
+layout_mode = 2
+
+[node name="Choice" type="OptionButton" parent="Floors/Level"]
+layout_mode = 2
+size_flags_horizontal = 3
+tooltip_text = "The floor to work on. Page Up and Page Down change it too."
+
+[node name="Height" type="SpinBox" parent="Floors/Level"]
+layout_mode = 2
+tooltip_text = "Height of this floor"
+min_value = 1.0
+max_value = 20.0
+step = 0.1
+value = 3.5
+suffix = "m"
+
+[node name="Buttons" type="HBoxContainer" parent="Floors"]
+layout_mode = 2
+
+[node name="Add" type="Button" parent="Floors/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Add floor"
+tooltip_text = "A new floor above this one"
+
+[node name="Copy" type="Button" parent="Floors/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Copy up"
+tooltip_text = "A copy of this floor above it, furniture included"
+
+[node name="Roof" type="Button" parent="Floors/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Roof"
+tooltip_text = "A flat roof with a low wall"
+
+[node name="Remove" type="Button" parent="Floors/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Remove"
+tooltip_text = "Removes this floor"
+
+[node name="Line" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Modes" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 3
+script = ExtResource("1")
+labels = PackedStringArray("Room", "Wall", "Floor", "Stairs", "Openings", "Hole", "Paint", "Erase")
+tooltips = PackedStringArray("Draw rooms with floor and walls", "Draw single walls", "Draw floor without walls, such as a balcony", "Place stairs to the next floor", "Put doors, windows and vents into walls", "Cut a hole into the floor", "Change walls, floors and ceilings", "Remove parts")
+
+[node name="Finishes" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Inside" type="HBoxContainer" parent="Finishes"]
+layout_mode = 2
+script = ExtResource("2")
+label = "Inside"
+folder = "res://map/buildings/finishes/walls"
+first_choice = "plaster"
+
+[node name="Outside" type="HBoxContainer" parent="Finishes"]
+layout_mode = 2
+script = ExtResource("2")
+label = "Outside"
+folder = "res://map/buildings/finishes/walls"
+first_choice = "concrete"
+
+[node name="Floor" type="HBoxContainer" parent="Finishes"]
+layout_mode = 2
+script = ExtResource("2")
+label = "Floor"
+folder = "res://map/buildings/finishes/floors"
+first_choice = "floorboards"
+
+[node name="Ceiling" type="HBoxContainer" parent="Finishes"]
+layout_mode = 2
+script = ExtResource("2")
+label = "Ceiling"
+folder = "res://map/buildings/finishes/floors"
+first_choice = "ceiling_plaster"
+
+[node name="LevelsLand" type="CheckBox" parent="."]
+layout_mode = 2
+text = "Level the land under the ground floor"
+button_pressed = true
+
+[node name="Stairs" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Width" parent="Stairs" instance=ExtResource("3")]
+layout_mode = 2
+label = "Width"
+smallest = 0.8
+largest = 4
+step = 0.1
+suffix = "m"
+value = 1.4
+
+[node name="Finish" type="HBoxContainer" parent="Stairs"]
+layout_mode = 2
+script = ExtResource("2")
+label = "Finish"
+folder = "res://map/buildings/finishes/floors"
+first_choice = "concrete"
+
+[node name="TurnBack" type="CheckBox" parent="Stairs"]
+layout_mode = 2
+text = "Turn back halfway"
+
+[node name="Openings" parent="." instance=ExtResource("4")]
+layout_mode = 2
+
+[node name="SpareRoom" type="Control" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Library" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Name" type="LineEdit" parent="Library"]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Name"
+
+[node name="Save" type="Button" parent="Library"]
+layout_mode = 2
+text = "Save to library"
+tooltip_text = "Saves the building so that the Place tool can put it anywhere"

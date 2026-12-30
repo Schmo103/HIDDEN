@@ -35,5 +35,10 @@ func _exit_tree() -> void:
 	_editor_dock.queue_free()
 
 
+## Before the scene is saved: nothing that a tool hides may stay hidden in the file.
+func _apply_changes() -> void:
+	_session.show_hidden()
+
+
 func _forward_3d_gui_input(camera: Camera3D, event: InputEvent) -> int:
 	return AFTER_GUI_INPUT_STOP if _session.handle_input(camera, event) else AFTER_GUI_INPUT_PASS

@@ -17,16 +17,21 @@ const OWN_BUILDINGS := "res://map/buildings/library"
 const SCENE_FOLDERS: Array[String] = [OWN_BUILDINGS, "res://samples"]
 const LEFT_OUT: Array[String] = ["showcase", "player", "materials", "sewer", "bunker", "vents", "meshes"]
 ## Halves of other scenes.
-const LEFT_OUT_NAMES: Array[String] = ["door_leaf"]
+const LEFT_OUT_NAMES: Array[String] = ["door_leaf", "tower_far"]
 const BUILDINGS := "Buildings"
 
 
 static func scenes() -> Array[LibraryItem]:
 	var items: Array[LibraryItem] = []
 	for folder in SCENE_FOLDERS:
-		_scan(folder, items)
+		if DirAccess.dir_exists_absolute(folder):
+			_scan(folder, items)
 	items.sort_custom(func(a: LibraryItem, b: LibraryItem) -> bool:
-		return a.label < b.label if a.category == b.category else a.category < b.category)
+		if a.category == b.category:
+			return a.label.naturalnocasecmp_to(b.label) < 0
+		if BUILDINGS in [a.category, b.category]:
+			return a.category == BUILDINGS
+		return a.category < b.category)
 	return items
 
 
@@ -45,7 +50,10 @@ static func pieces(kit: PieceKit) -> Array[LibraryItem]:
 	var items: Array[LibraryItem] = []
 	for file in DirAccess.get_files_at(kit.folder):
 		if file.ends_with(".tscn"):
-			items.append(_item(kit.folder.path_join(file)))
+			var item := _item(kit.folder.path_join(file))
+			# Every piece starts with the name of its kit, which the panel shows already.
+			item.label = item.label.trim_prefix(kit.label.trim_suffix("s") + " ")
+			items.append(item)
 	return items
 
 
@@ -72,8 +80,8 @@ static func _item(path: String) -> LibraryItem:
 	item.path = path
 	item.label = path.get_file().get_basename().capitalize()
 	var folder := path.get_base_dir()
-	# A scene in a folder of its own counts as part of the folder above.
-	if folder.get_file() == path.get_file().get_basename():
+	# A folder made for one scene and its parts counts as part of the folder above.
+	if FileAccess.file_exists(folder.path_join(folder.get_file() + ".tscn")):
 		folder = folder.get_base_dir()
 	var folder_name := folder.get_file()
 	item.is_building = folder == OWN_BUILDINGS or folder_name in ["city", "routes"]

@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/palette.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/slider_row.tscn" id="2"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/pages/road_page.gd" id="3"]
+
+[node name="Roads" type="VBoxContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("3")
+
+[node name="Palette" parent="." instance=ExtResource("1")]
+layout_mode = 2
+has_search = false
+
+[node name="Curved" type="CheckBox" parent="."]
+layout_mode = 2
+text = "Smooth bends"
+button_pressed = true
+
+[node name="Levels" type="CheckBox" parent="."]
+layout_mode = 2
+text = "Level the land under the road"
+button_pressed = true
+
+[node name="Border" parent="." instance=ExtResource("2")]
+layout_mode = 2
+label = "Slope beside"
+smallest = 2
+largest = 40
+step = 1
+suffix = "m"
+
+[node name="LevelSelected" type="Button" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level land under selected road"
+tooltip_text = "For roads that you moved by hand"

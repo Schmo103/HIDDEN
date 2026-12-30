@@ -90,6 +90,9 @@ func holes() -> Array[Rect2]:
 	var found: Array[Rect2] = []
 	for opening in openings():
 		var hole := hole_for(opening)
+		if opening.basis.x.x < 0.0:
+			# Turned around, so that it opens to the other side.
+			hole.position.x = -hole.end.x
 		hole.position += Vector2(opening.position.x, opening.position.y)
 		# A doorway goes all the way down, so no sliver of wall is left under it.
 		if hole.position.y < 0.1:

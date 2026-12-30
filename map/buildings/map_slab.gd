@@ -32,23 +32,39 @@ extends Solid
 			queue_rebuild()
 
 
+## Strips that carry the floor on under the outer half of the walls. MapFloor fills this in too.
+@export_storage var rims: Array[Rect2] = []:
+	set(value):
+		if value != rims:
+			rims = value
+			queue_rebuild()
+
+
 func area() -> Rect2:
 	return Rect2(position.x, position.z, size.x, size.y)
 
 
 func _build(builder: SolidBuilder) -> void:
 	var whole := Rect2(Vector2.ZERO, size)
-	var right := Vector3.RIGHT
-	var back := Vector3.BACK
 	for part in SolidBuilder.cut(whole, holes):
-		var corner := Vector3(part.position.x, 0.0, part.position.y)
-		var place := part.position + Vector2(position.x, position.z)
-		builder.add_face(top, corner + back * part.size.y, right * part.size.x, -back * part.size.y, place)
-		builder.add_face(ceiling, corner + Vector3.DOWN * thickness, right * part.size.x, back * part.size.y, place)
-		add_solid_box(AABB(corner + Vector3.DOWN * thickness, Vector3(part.size.x, thickness, part.size.y)))
+		_build_plate(builder, part)
+		add_solid_box(AABB(
+			Vector3(part.position.x, -thickness, part.position.y), Vector3(part.size.x, thickness, part.size.y)))
+	for rim in rims:
+		_build_plate(builder, rim)
+		_build_sides(builder, rim, false)
 	_build_sides(builder, whole, false)
 	for hole in holes:
 		_build_sides(builder, hole.intersection(whole), true)
+
+
+func _build_plate(builder: SolidBuilder, part: Rect2) -> void:
+	var corner := Vector3(part.position.x, 0.0, part.position.y)
+	var place := part.position + Vector2(position.x, position.z)
+	var right := Vector3.RIGHT * part.size.x
+	var back := Vector3.BACK * part.size.y
+	builder.add_face(top, corner + back, right, -back, place)
+	builder.add_face(ceiling, corner + Vector3.DOWN * thickness, right, back, place)
 
 
 func _build_sides(builder: SolidBuilder, around: Rect2, faces_in: bool) -> void:

@@ -30,6 +30,11 @@ func arrange() -> void:
 		y += storey.height
 
 
+## Arranges at the end of the frame, after everything else has been added or removed.
+func queue_arrange() -> void:
+	arrange.call_deferred()
+
+
 ## The height of a floor's walls: up to the underside of the floor above it.
 func wall_height(storey: MapFloor) -> float:
 	return storey.height - storey.slab_thickness()

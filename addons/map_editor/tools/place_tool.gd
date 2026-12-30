@@ -30,7 +30,7 @@ var _target: Node3D
 
 func hint() -> String:
 	if item == null:
-		return "Choose something below, then click where it should go.\nX removes what is under the mouse."
+		return "Choose something in the panel, then click where it should go.\nX removes what is under the mouse."
 	return "Click to place. R and Shift+R turn, Q and E lower and lift.\nX removes what is under the mouse. Esc puts it away."
 
 

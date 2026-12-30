@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/palette.tscn" id="1"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/pages/place_page.gd" id="2"]
+
+[node name="Place" type="VBoxContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("2")
+
+[node name="Palette" parent="." instance=ExtResource("1")]
+layout_mode = 2
+
+[node name="Snapping" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Grid" type="OptionButton" parent="Snapping"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Turn" type="OptionButton" parent="Snapping"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Options" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 2
+
+[node name="Neighbours" type="CheckBox" parent="Options"]
+layout_mode = 2
+text = "Snap to neighbours"
+button_pressed = true
+
+[node name="Levels" type="CheckBox" parent="Options"]
+layout_mode = 2
+text = "Level land"
+button_pressed = true
+tooltip_text = "Levels the land under buildings"
+
+[node name="Random" type="CheckBox" parent="Options"]
+layout_mode = 2
+text = "Turn randomly"
+
+[node name="Leans" type="CheckBox" parent="Options"]
+layout_mode = 2
+text = "Lean with slope"

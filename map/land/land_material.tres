@@ -1,6 +1,6 @@
-[gd_resource type="Terrain3DMaterial" format=3]
+[gd_resource type="Terrain3DMaterial" format=3 uid="uid://d2iwgwpe43urt"]
 
-[ext_resource type="Shader" path="res://map/land/land.gdshader" id="1_int0v"]
+[ext_resource type="Shader" uid="uid://cajb8isad8kk2" path="res://map/land/land.gdshader" id="1_int0v"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_3aafu"]
 fractal_octaves = 3
@@ -24,7 +24,6 @@ _shader_parameters = {
 &"distant_normal_scale": null,
 &"flat_terrain_normals": null,
 &"general_uniforms": null,
-&"ground_level": null,
 &"highlight": null,
 &"lamp_softness": null,
 &"light_steps": null,
@@ -41,7 +40,6 @@ _shader_parameters = {
 &"noise2_scale": null,
 &"noise_texture": SubResource("NoiseTexture2D_0nyps"),
 &"private": null,
-&"region_blend": null,
 &"step_softness": null
 }
 world_background = 0

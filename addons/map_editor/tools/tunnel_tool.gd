@@ -7,7 +7,9 @@ const JOINED := 0.06
 ## How close to an open end the mouse must be on the screen, as an angle.
 const REACH := 0.05
 const GRID := 0.5
-const COLLAR := 3.0
+## How far around the middle of a manhole the land is opened at least.
+const HOLE_REACH := 0.2
+const COLLAR_BORDER := 0.25
 const COLLAR_THICKNESS := 0.3
 
 var kit: PieceKit:
@@ -40,7 +42,7 @@ var _target: Node3D
 
 func hint() -> String:
 	if piece_path.is_empty():
-		return "Choose a piece below. X removes the piece under the mouse."
+		return "Choose a piece in the panel. X removes the piece under the mouse."
 	if _snapped.is_empty():
 		return "Click to start a new tunnel, or point at a glowing open end to go on from there.\nR turns the piece. X removes a piece."
 	return "Click to join the piece here. R joins it by another end.\nX removes the piece under the mouse."
@@ -86,7 +88,7 @@ func pressed(_pointer: MapPointer) -> void:
 	session.begin("Place " + piece.name)
 	if parent.get_parent() == null:
 		session.add_node(session.layer("Tunnels"), parent)
-	session.add_node(parent, piece, parent.global_transform.affine_inverse() * place if parent.is_inside_tree() else place)
+	session.add_node(parent, piece, place)
 	_open_land(piece, place)
 	session.commit()
 	_find_open_ends()
@@ -243,21 +245,21 @@ func _open_land(piece: Node3D, place: Transform3D) -> void:
 	var height := session.map.land_height(middle)
 	if box.end.y < height - 0.2 or box.position.y > height + 0.5:
 		return
-	session.land_editor.cut_hole(AABB(Vector3(middle.x, 0.0, middle.z), Vector3.ZERO).grow(0.6))
+	var open := session.land_editor.cut_hole(Rect2(middle.x, middle.z, 0.0, 0.0).grow(HOLE_REACH))
 	if _stands_on_something(middle, height):
 		return
+	open = open.grow(COLLAR_BORDER)
 	var collar := MapSlab.new()
 	collar.name = piece.name + "Collar"
-	collar.size = Vector2.ONE * COLLAR
+	collar.size = open.size
 	collar.thickness = COLLAR_THICKNESS
 	var concrete: Finish = load(MapLibrary.FLOOR_FINISHES.path_join("concrete.tres"))
 	collar.top = concrete
 	collar.edge = concrete
 	collar.ceiling = concrete
-	collar.holes = [Rect2(
-		Vector2.ONE * COLLAR / 2.0 - Vector2(box.size.x, box.size.z) / 2.0, Vector2(box.size.x, box.size.z))]
+	collar.holes = [Rect2(box.position.x - open.position.x, box.position.z - open.position.y, box.size.x, box.size.z)]
 	session.add_node(session.layer("Tunnels"), collar, Transform3D(Basis.IDENTITY,
-		Vector3(middle.x - COLLAR / 2.0, maxf(height + 0.03, box.end.y - 0.01), middle.z - COLLAR / 2.0)))
+		Vector3(open.position.x, maxf(height + 0.03, box.end.y - 0.01), open.position.y)))
 
 
 ## A manhole in a road or a floor needs no concrete of its own.

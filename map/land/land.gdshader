@@ -50,6 +50,10 @@ uniform float _vertex_spacing = 1.0;
 uniform float _vertex_density = 1.0; // = 1./_vertex_spacing
 uniform float _region_size = 1024.0;
 uniform float _region_texel_size = 0.0009765625; // = 1./region_size
+// Changed from the original: reads nothing outside the land. Graphics cards are free to do anything
+// when a shader reads past the end of a texture, and some drivers crash.
+#define FETCH(maps, at) ((at).z < 0 ? vec4(0.0) : texelFetch(maps, ivec3((at).xy, max((at).z, 0)), 0))
+
 uniform int _region_map_size = 32;
 uniform int _region_map[1024];
 uniform vec2 _region_locations[1024];
@@ -135,7 +139,7 @@ ivec3 get_index_coord(const vec2 uv) {
 	vec2 r_uv = round(uv);
 	ivec2 pos = ivec2(floor(r_uv * _region_texel_size)) + (_region_map_size / 2);
 	int bounds = int(uint(pos.x | pos.y) < uint(_region_map_size));
-	int map_val = _region_map[pos.y * _region_map_size + pos.x];
+	int map_val = _region_map[clamp(pos.y * _region_map_size + pos.x, 0, 1023)];
 	int raw_index = map_val - 1;
 	// Real regions limited by max_regions
 	int is_region = bounds * int(raw_index >= 0) * int(raw_index < MAX_REGIONS);
@@ -153,7 +157,7 @@ ivec3 get_index_coord(const vec2 uv) {
 vec3 get_index_uv(const vec2 uv2) {
 	ivec2 pos = ivec2(floor(uv2)) + (_region_map_size / 2);
 	int bounds = int(uint(pos.x | pos.y) < uint(_region_map_size));
-	int map_val = _region_map[pos.y * _region_map_size + pos.x];
+	int map_val = _region_map[clamp(pos.y * _region_map_size + pos.x, 0, 1023)];
 	int raw_index = map_val - 1;
 	int is_region = bounds * int(raw_index >= 0) * int(raw_index < MAX_REGIONS);
 	int is_dummy = bounds * int(map_val < 0);
@@ -171,10 +175,10 @@ float interpolated_height(vec2 pos) {
 	index[1] = get_index_coord(index_id + offsets.yy);
 	index[2] = get_index_coord(index_id + offsets.yx);
 	index[3] = get_index_coord(index_id + offsets.xx);
-	float h0 = texelFetch(_height_maps, index[0], 0).r;
-	float h1 = texelFetch(_height_maps, index[1], 0).r;
-	float h2 = texelFetch(_height_maps, index[2], 0).r;
-	float h3 = texelFetch(_height_maps, index[3], 0).r;
+	float h0 = FETCH(_height_maps, index[0]).r;
+	float h1 = FETCH(_height_maps, index[1]).r;
+	float h2 = FETCH(_height_maps, index[2]).r;
+	float h3 = FETCH(_height_maps, index[3]).r;
 	vec2 f = fract(pos);
 	vec2 i = 1.0 - f;
 	vec4 w = vec4(i.x * f.y, f.x * f.y, f.x * i.y, i.x * i.y);
@@ -229,7 +233,7 @@ void vertex() {
 
 	// Discard vertices for Holes. 1 lookup
 	ivec3 v_region = get_index_coord(start_pos);
-	uint control = floatBitsToUint(texelFetch(_control_maps, v_region, 0)).r;
+	uint control = floatBitsToUint(FETCH(_control_maps, v_region)).r;
 	bool hole = DECODE_HOLE(control);
 
 	vec3 displacement = vec3(0.);
@@ -248,7 +252,7 @@ void vertex() {
 		} else {
 			ivec3 coord_a = get_index_coord(start_pos);
 			ivec3 coord_b = get_index_coord(end_pos);
-			h = mix(texelFetch(_height_maps, coord_a, 0).r, texelFetch(_height_maps, coord_b, 0).r, vertex_lerp);
+			h = mix(FETCH(_height_maps, coord_a).r, FETCH(_height_maps, coord_b).r, vertex_lerp);
 		}
 
 		v_vertex.y = h;
@@ -420,7 +424,7 @@ void accumulate_material(vec3 base_ddx, vec3 base_ddy, const mat3 TNB, const flo
 // Height from a provided index avoids repeating the region map lookup.
 // index_id & offset are still required for the world-background blend path.
 float get_height(const ivec3 index, const vec2 index_id, const vec2 offset) {
-	float height = texelFetch(_height_maps, index, 0).r;
+	float height = FETCH(_height_maps, index).r;
 	return height;
 }
 
@@ -503,11 +507,11 @@ void fragment() {
 	if (bilerp) {
 		// 4 lookups if linear filtering, else 1 lookup.
 		vec4 col_map[4];
-		col_map[3] = index[3].z > -1 ? texelFetch(_color_maps, index[3], 0) : COLOR_MAP_DEF;
+		col_map[3] = index[3].z > -1 ? FETCH(_color_maps, index[3]) : COLOR_MAP_DEF;
 		#ifdef FILTER_LINEAR
-		col_map[0] = index[0].z > -1 ? texelFetch(_color_maps, index[0], 0) : COLOR_MAP_DEF;
-		col_map[1] = index[1].z > -1 ? texelFetch(_color_maps, index[1], 0) : COLOR_MAP_DEF;
-		col_map[2] = index[2].z > -1 ? texelFetch(_color_maps, index[2], 0) : COLOR_MAP_DEF;
+		col_map[0] = index[0].z > -1 ? FETCH(_color_maps, index[0]) : COLOR_MAP_DEF;
+		col_map[1] = index[1].z > -1 ? FETCH(_color_maps, index[1]) : COLOR_MAP_DEF;
+		col_map[2] = index[2].z > -1 ? FETCH(_color_maps, index[2]) : COLOR_MAP_DEF;
 
 		color_map =
 			col_map[0] * weights[0] +
@@ -572,12 +576,12 @@ void fragment() {
 
 	// Get index control data
 	// 1 - 4 lookups
-	uvec4 control = uvec4(floatBitsToUint(texelFetch(_control_maps, index[3], 0).r));
+	uvec4 control = uvec4(floatBitsToUint(FETCH(_control_maps, index[3]).r));
 	if (bilerp) {
 		control = uvec4(
-		floatBitsToUint(texelFetch(_control_maps, index[0], 0).r),
-		floatBitsToUint(texelFetch(_control_maps, index[1], 0).r),
-		floatBitsToUint(texelFetch(_control_maps, index[2], 0).r),
+		floatBitsToUint(FETCH(_control_maps, index[0]).r),
+		floatBitsToUint(FETCH(_control_maps, index[1]).r),
+		floatBitsToUint(FETCH(_control_maps, index[2]).r),
 		control[3]);
 	}
 

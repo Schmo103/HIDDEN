@@ -6,6 +6,7 @@ extends Node3D
 
 const JOIN_DISTANCE := 0.03
 const DEFAULT_HEIGHT := 3.5
+const SLAB_THICKNESS := 0.2
 
 @export_range(1.0, 20.0, 0.05, "or_greater", "suffix:m") var height := DEFAULT_HEIGHT:
 	set(value):
@@ -27,7 +28,7 @@ func refresh(openings: Array[Rect2] = []) -> void:
 		return
 	_join_walls()
 	_open_slabs(openings)
-	for flight: MapStairs in stairs.find_children("*", "MapStairs", false, false):
+	for flight in stair_nodes():
 		flight.rise = height
 
 
@@ -43,17 +44,28 @@ func slab_nodes() -> Array[MapSlab]:
 	return found
 
 
+func stair_nodes() -> Array[MapStairs]:
+	var found: Array[MapStairs] = []
+	found.assign(stairs.find_children("*", "MapStairs", false, false))
+	return found
+
+
 ## The holes this floor's stairs need in the floor above.
 func stair_openings() -> Array[Rect2]:
 	var found: Array[Rect2] = []
-	for flight: MapStairs in stairs.find_children("*", "MapStairs", false, false):
+	for flight in stair_nodes():
 		found.append(flight.area())
 	return found
 
 
+## True when a point, seen from above, lies on this floor.
+func has_floor_at(point: Vector2) -> bool:
+	return slab_nodes().any(func(slab: MapSlab) -> bool: return slab.area().has_point(point))
+
+
 func slab_thickness() -> float:
 	var found := slab_nodes()
-	return found[0].thickness if not found.is_empty() else 0.2
+	return found[0].thickness if not found.is_empty() else SLAB_THICKNESS
 
 
 static func start_of(wall: MapWall) -> Vector2:
@@ -124,3 +136,22 @@ func _open_slabs(openings: Array[Rect2]) -> void:
 			if slab.area().intersects(opening):
 				own.append(Rect2(opening.position - slab.area().position, opening.size))
 		slab.holes = own
+		slab.rims = _rims(slab)
+
+
+## The floor goes on under the outer half of the walls, except where another slab already lies.
+func _rims(slab: MapSlab) -> Array[Rect2]:
+	var area := slab.area()
+	var wide := area.grow(_wall_thickness() / 2.0)
+	var taken: Array[Rect2] = []
+	for other in slab_nodes():
+		taken.append(other.area())
+	var found: Array[Rect2] = []
+	for strip in SolidBuilder.cut(wide, taken):
+		found.append(Rect2(strip.position - area.position, strip.size))
+	return found
+
+
+func _wall_thickness() -> float:
+	var all := wall_nodes()
+	return all[0].thickness if not all.is_empty() else 0.15

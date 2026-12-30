@@ -22,7 +22,7 @@ func hint() -> String:
 	if session.map == null:
 		return "This scene has no land. Open or make a map first."
 	if kinds.is_empty():
-		return "Choose one or more plants below. Ctrl+click picks several."
+		return "Choose one or more plants in the panel. Ctrl+click picks several."
 	return "Drag to plant. Ctrl+drag clears.\n[ and ] change the brush size."
 
 

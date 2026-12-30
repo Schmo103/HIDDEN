@@ -28,9 +28,17 @@ func _notification(what: int) -> void:
 
 func connect_land(land: Terrain3D) -> void:
 	_land = land
+	_engine.set_tool(Terrain3DEditor.SCULPT)
 	land.set_plugin(self)
 	land.set_editor(_engine)
 	_engine.set_terrain(land)
+
+
+## Draws lines around the squares of the land. Terrain3D does that by itself while its engine holds
+## the tool for squares.
+func show_squares(is_on: bool) -> void:
+	_engine.set_tool(Terrain3DEditor.REGION if is_on else Terrain3DEditor.SCULPT)
+	_land.material.update(Terrain3DMaterial.FULL_REBUILD)
 
 
 ## Starts a stroke. `settings` adds to or replaces the usual brush settings of Terrain3D.
@@ -78,11 +86,11 @@ func fit_under_box(box: AABB, place: Transform3D, border: float) -> void:
 
 ## Levels the land under a road.
 func fit_under_road(road: MapRoad, border: float) -> void:
-	var sections := road.cross_sections()
+	var sections := road.placed_sections()
 	var points := PackedVector3Array()
-	var area := AABB(road.global_transform * sections[0].origin, Vector3.ZERO)
+	var area := AABB(sections[0].origin, Vector3.ZERO)
 	for section in sections:
-		points.append(road.global_transform * section.origin)
+		points.append(section.origin)
 		area = area.expand(points[-1])
 	var reach := road.reach()
 	_fit(area.grow(reach), border, func(at: Vector3, current: float) -> float:
@@ -91,11 +99,17 @@ func fit_under_road(road: MapRoad, border: float) -> void:
 		return lerpf(nearest.y - FIT_GAP, current, smoothstep(0.0, border, distance - 0.5)))
 
 
-## Opens or closes the land inside a box, for a manhole or a cellar.
-func cut_hole(box: AABB, is_open := true) -> void:
-	_edit_pixels(Terrain3DEditor.HOLES, box, func(at: Vector3) -> void:
-		_land.data.set_control_hole(at, is_open))
+## Opens the land above a manhole or a cellar. Returns the place that lies open, seen from above:
+## the land goes missing up to the next point of its grid.
+func cut_hole(area: Rect2) -> Rect2:
+	var spacing := _land.vertex_spacing
+	var first := (area.position / spacing).floor() * spacing
+	var last := (area.end / spacing).ceil() * spacing
+	_edit_pixels(Terrain3DEditor.HOLES, AABB(
+		Vector3(first.x, 0.0, first.y), Vector3(last.x - first.x, 0.0, last.y - first.y)), func(at: Vector3) -> void:
+			_land.data.set_control_hole(at, true))
 	_land.data.update_maps(Terrain3DRegion.TYPE_CONTROL, true, false)
+	return Rect2(first, last - first).grow(spacing)
 
 
 func _fit(area: AABB, border: float, new_height: Callable) -> void:
@@ -110,8 +124,8 @@ func _edit_pixels(tool: Terrain3DEditor.Tool, area: AABB, edit: Callable) -> voi
 	var spacing := _land.vertex_spacing
 	start(tool, Terrain3DEditor.ADD, area.get_center(), 2.0, 1.0, Brush.SOFT)
 	var known: Dictionary[Vector2i, bool] = {}
-	for x in range(floori(area.position.x / spacing), ceili(area.end.x / spacing) + 1):
-		for z in range(floori(area.position.z / spacing), ceili(area.end.z / spacing) + 1):
+	for x in range(floori(area.position.x / spacing + 0.001), ceili(area.end.x / spacing - 0.001) + 1):
+		for z in range(floori(area.position.z / spacing + 0.001), ceili(area.end.z / spacing - 0.001) + 1):
 			var at := Vector3(x * spacing, 0.0, z * spacing)
 			var region := _land.data.get_region_location(at)
 			if not known.has(region):

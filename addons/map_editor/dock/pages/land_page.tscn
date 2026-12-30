@@ -1,0 +1,81 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/map_editor/dock/controls/mode_bar.gd" id="1"]
+[ext_resource type="PackedScene" path="res://addons/map_editor/dock/controls/slider_row.tscn" id="2"]
+[ext_resource type="Script" path="res://addons/map_editor/dock/pages/land_page.gd" id="3"]
+
+[node name="Land" type="VBoxContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("3")
+
+[node name="ShapeTitle" type="Label" parent="."]
+layout_mode = 2
+theme_type_variation = &"HeaderSmall"
+text = "Shape and paint"
+
+[node name="ShapeModes" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 3
+script = ExtResource("1")
+labels = PackedStringArray("Raise", "Lower", "Smooth", "Flatten", "Ramp", "Paint")
+tooltips = PackedStringArray("Raise the land", "Lower the land", "Smooth out bumps", "Level the land to the height where you start", "Make an even slope between two clicks", "Paint grass, dirt, asphalt and more")
+
+[node name="SquareTitle" type="Label" parent="."]
+layout_mode = 2
+theme_type_variation = &"HeaderSmall"
+text = "Holes and size of the land"
+
+[node name="SquareModes" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 2
+script = ExtResource("1")
+labels = PackedStringArray("Cut hole", "Fill hole", "Add land", "Remove land")
+tooltips = PackedStringArray("Open the land for a cellar or a cave", "Close holes again", "Add a square of 256 m", "Remove a square of 256 m")
+
+[node name="Line" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Size" parent="." instance=ExtResource("2")]
+layout_mode = 2
+label = "Brush"
+smallest = 2
+largest = 300
+step = 1
+suffix = "m"
+is_exponential = true
+
+[node name="Strength" parent="." instance=ExtResource("2")]
+layout_mode = 2
+label = "Strength"
+smallest = 1
+largest = 100
+step = 1
+suffix = "%"
+
+[node name="Brushes" type="GridContainer" parent="."]
+layout_mode = 2
+columns = 3
+script = ExtResource("1")
+labels = PackedStringArray("Soft", "Hard", "Rough")
+tooltips = PackedStringArray("Fades out towards the edge", "Even up to the edge", "Uneven, for natural ground")
+
+[node name="Paint" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Surfaces" type="ItemList" parent="Paint"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 150)
+size_flags_vertical = 3
+max_text_lines = 2
+max_columns = 0
+same_column_width = true
+fixed_column_width = 77
+icon_mode = 0
+fixed_icon_size = Vector2i(64, 64)
+
+[node name="Soft" type="CheckBox" parent="Paint"]
+layout_mode = 2
+text = "Blend softly"
+tooltip_text = "Mixes with what is there instead of replacing it"
