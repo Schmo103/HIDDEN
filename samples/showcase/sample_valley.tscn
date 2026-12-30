@@ -228,6 +228,7 @@
 [ext_resource type="Script" path="res://samples/showcase/viewer.gd" id="226_1eo6w"]
 [ext_resource type="Resource" path="res://samples/showcase/night.tres" id="227_10wks"]
 [ext_resource type="Material" path="res://samples/materials/ink_lines.tres" id="228_f1oi6"]
+[ext_resource type="Script" path="res://optimization/render_stats.gd" id="228_stats"]
 
 [sub_resource type="Sky" id="Sky_nrx10"]
 radiance_size = 2
@@ -1530,3 +1531,16 @@ offset_right = 20.0
 offset_bottom = 16.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
+
+[node name="RenderStats" type="Label" parent="Interface" unique_id=1720364518]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -520.0
+offset_top = 16.0
+offset_right = -20.0
+grow_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+horizontal_alignment = 2
+script = ExtResource("228_stats")

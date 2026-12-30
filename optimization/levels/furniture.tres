@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DetailLevel" format=3]
+
+[ext_resource type="Script" path="res://optimization/detail_level.gd" id="1_ajo35"]
+
+[resource]
+script = ExtResource("1_ajo35")
+view_distance = 30.0
+margin = 2.0

@@ -1,12 +1,399 @@
 [gd_scene format=3]
 
+[ext_resource type="Script" path="res://optimization/detail_group.gd" id="1_hrak2"]
 [ext_resource type="ArrayMesh" path="res://samples/city/tower_retract/tower_retract_mesh.res" id="1_quxp7"]
 [ext_resource type="Shape3D" path="res://samples/city/tower_retract/tower_retract_collision.res" id="2_cl5nh"]
+[ext_resource type="Script" path="res://optimization/occluder_group.gd" id="2_gtwlx"]
+[ext_resource type="Resource" path="res://optimization/levels/building.tres" id="2_y27p6"]
+[ext_resource type="ArrayMesh" path="res://samples/city/tower_retract/tower_retract_far_mesh.res" id="4_n4y2s"]
+[ext_resource type="Script" path="res://optimization/far_model.gd" id="5_3j7mb"]
 
-[node name="TowerRetract" type="Node3D" unique_id=633391096]
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_cswmf"]
+size = Vector3(5.5, 5.35, 5.7)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_oo6nm"]
+size = Vector3(21.96, 0.56, 6.33)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_hrak2"]
+size = Vector3(6.93, 0.56, 5.2999997)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_y27p6"]
+size = Vector3(12.33, 0.56, 5.2999997)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_n4y2s"]
+size = Vector3(5.5, 3.3, 5.7)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_3j7mb"]
+size = Vector3(0.51, 3.4299998, 7.96)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_xtp4n"]
+size = Vector3(18.88, 0.16, 4.79)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_6k8nx"]
+size = Vector3(5.39, 0.16, 5.2999997)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_580px"]
+size = Vector3(10.79, 0.16, 5.2999997)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_1tlb5"]
+size = Vector3(18.88, 3.6599998, 4.79)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_6q4d7"]
+size = Vector3(5.39, 3.6599998, 5.2999997)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_s4nda"]
+size = Vector3(10.79, 3.6599998, 5.2999997)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_74n3k"]
+size = Vector3(18.88, 1.66, 4.79)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_qspiy"]
+size = Vector3(5.39, 1.66, 5.2999997)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_0ah1j"]
+size = Vector3(10.79, 1.66, 5.2999997)
+
+[node name="TowerRetract" type="Node3D" unique_id=633391096 node_paths=PackedStringArray("far_model")]
+script = ExtResource("1_hrak2")
+level = ExtResource("2_y27p6")
+far_model = NodePath("FarModel")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=320723553]
 mesh = ExtResource("1_quxp7")
+
+[node name="FarModel" type="MeshInstance3D" parent="." unique_id=348690068 node_paths=PackedStringArray("source")]
+visibility_range_begin = 50.0
+mesh = ExtResource("4_n4y2s")
+script = ExtResource("5_3j7mb")
+source = NodePath("../Model")
+seen_from = 40.0
+
+[node name="Occluders" type="Node3D" parent="." unique_id=1407312197]
+script = ExtResource("2_gtwlx")
+
+[node name="Lobby" type="Node3D" parent="Occluders" unique_id=520319718]
+
+[node name="Lifts" type="OccluderInstance3D" parent="Occluders/Lobby" unique_id=1464157765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4000001, 2.7250001, 0)
+occluder = SubResource("BoxOccluder3D_cswmf")
+
+[node name="Floor2" type="Node3D" parent="Occluders" unique_id=13182274]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor2" unique_id=1959461080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.7000003, 5.815)
+occluder = SubResource("BoxOccluder3D_oo6nm")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor2" unique_id=1905554759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.7000003, -5.815)
+occluder = SubResource("BoxOccluder3D_oo6nm")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor2" unique_id=1861382911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5150003, 5.7000003, 0)
+occluder = SubResource("BoxOccluder3D_hrak2")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor2" unique_id=1926350432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.815, 5.7000003, 0)
+occluder = SubResource("BoxOccluder3D_y27p6")
+
+[node name="Lifts" type="OccluderInstance3D" parent="Occluders/Floor2" unique_id=1214821857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4000001, 7.6500006, 0)
+occluder = SubResource("BoxOccluder3D_n4y2s")
+
+[node name="WallLeft" type="OccluderInstance3D" parent="Occluders/Floor2" unique_id=932988261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.725, 7.7650003, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="WallRight" type="OccluderInstance3D" parent="Occluders/Floor2" unique_id=1380058892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.725, 7.7650003, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="Floor3" type="Node3D" parent="Occluders" unique_id=1587378693]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor3" unique_id=1655868030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.400001, 5.045)
+occluder = SubResource("BoxOccluder3D_xtp4n")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor3" unique_id=166793659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.400001, -5.045)
+occluder = SubResource("BoxOccluder3D_xtp4n")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor3" unique_id=30362392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 9.400001, 0)
+occluder = SubResource("BoxOccluder3D_6k8nx")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor3" unique_id=252395246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 9.400001, 0)
+occluder = SubResource("BoxOccluder3D_580px")
+
+[node name="Lifts" type="OccluderInstance3D" parent="Occluders/Floor3" unique_id=3386612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4000001, 11.150001, 0)
+occluder = SubResource("BoxOccluder3D_n4y2s")
+
+[node name="WallLeft" type="OccluderInstance3D" parent="Occluders/Floor3" unique_id=730493024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.725, 11.265, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="WallRight" type="OccluderInstance3D" parent="Occluders/Floor3" unique_id=1339171637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.725, 11.265, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="Floor4" type="Node3D" parent="Occluders" unique_id=314289912]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor4" unique_id=1814377451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.900001, 5.045)
+occluder = SubResource("BoxOccluder3D_xtp4n")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor4" unique_id=289439189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.900001, -5.045)
+occluder = SubResource("BoxOccluder3D_xtp4n")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor4" unique_id=908946253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 12.900001, 0)
+occluder = SubResource("BoxOccluder3D_6k8nx")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor4" unique_id=1311273742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 12.900001, 0)
+occluder = SubResource("BoxOccluder3D_580px")
+
+[node name="Lifts" type="OccluderInstance3D" parent="Occluders/Floor4" unique_id=1140767871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4000001, 14.650001, 0)
+occluder = SubResource("BoxOccluder3D_n4y2s")
+
+[node name="WallLeft" type="OccluderInstance3D" parent="Occluders/Floor4" unique_id=1933382754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.725, 14.765, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="WallRight" type="OccluderInstance3D" parent="Occluders/Floor4" unique_id=1161606974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.725, 14.765, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="Floor5" type="Node3D" parent="Occluders" unique_id=648856379]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor5" unique_id=1068204425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.150002, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor5" unique_id=1521443724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.150002, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor5" unique_id=642946785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 18.150002, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor5" unique_id=2086608327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 18.150002, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor6" type="Node3D" parent="Occluders" unique_id=263785843]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor6" unique_id=1840156291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 21.650002, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor6" unique_id=1318199753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 21.650002, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor6" unique_id=1753811733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 21.650002, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor6" unique_id=144600933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 21.650002, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor7" type="Node3D" parent="Occluders" unique_id=2066113894]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor7" unique_id=1540211354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.150002, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor7" unique_id=115819852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.150002, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor7" unique_id=1634727377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 25.150002, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor7" unique_id=407252542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 25.150002, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor8" type="Node3D" parent="Occluders" unique_id=1643728467]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor8" unique_id=120401709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 26.900002, 5.045)
+occluder = SubResource("BoxOccluder3D_xtp4n")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor8" unique_id=1586588866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 26.900002, -5.045)
+occluder = SubResource("BoxOccluder3D_xtp4n")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor8" unique_id=1191551326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 26.900002, 0)
+occluder = SubResource("BoxOccluder3D_6k8nx")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor8" unique_id=1526737834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 26.900002, 0)
+occluder = SubResource("BoxOccluder3D_580px")
+
+[node name="Lifts" type="OccluderInstance3D" parent="Occluders/Floor8" unique_id=1716623801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4000001, 28.650002, 0)
+occluder = SubResource("BoxOccluder3D_n4y2s")
+
+[node name="WallLeft" type="OccluderInstance3D" parent="Occluders/Floor8" unique_id=1521627048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.725, 28.765001, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="WallRight" type="OccluderInstance3D" parent="Occluders/Floor8" unique_id=323178821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.725, 28.765001, 0)
+occluder = SubResource("BoxOccluder3D_3j7mb")
+
+[node name="Floor9" type="Node3D" parent="Occluders" unique_id=536124236]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor9" unique_id=1733676215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 32.15, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor9" unique_id=692467375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 32.15, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor9" unique_id=2101212576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 32.15, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor9" unique_id=1317148111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 32.15, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor10" type="Node3D" parent="Occluders" unique_id=150271622]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor10" unique_id=1279725389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 35.65, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor10" unique_id=463491428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 35.65, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor10" unique_id=1323225872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 35.65, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor10" unique_id=2021940774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 35.65, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor11" type="Node3D" parent="Occluders" unique_id=88166835]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor11" unique_id=819915473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 39.15, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor11" unique_id=316490425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 39.15, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor11" unique_id=430508976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 39.15, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor11" unique_id=566416056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 39.15, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor12" type="Node3D" parent="Occluders" unique_id=1275423514]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor12" unique_id=356937313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 42.65, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor12" unique_id=41485820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 42.65, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor12" unique_id=1001688152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 42.65, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor12" unique_id=2111197748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 42.65, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor13" type="Node3D" parent="Occluders" unique_id=1029403535]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor13" unique_id=1629750882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 46.15, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor13" unique_id=1816734720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 46.15, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor13" unique_id=570336172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 46.15, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor13" unique_id=1214430619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 46.15, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor14" type="Node3D" parent="Occluders" unique_id=867828202]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor14" unique_id=2100653742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 49.65, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor14" unique_id=1629228878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 49.65, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor14" unique_id=634247386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 49.65, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor14" unique_id=303896713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 49.65, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Floor15" type="Node3D" parent="Occluders" unique_id=1933533958]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Floor15" unique_id=1307985495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 53.15, 5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Floor15" unique_id=2042579342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 53.15, -5.045)
+occluder = SubResource("BoxOccluder3D_1tlb5")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Floor15" unique_id=1013797018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 53.15, 0)
+occluder = SubResource("BoxOccluder3D_6q4d7")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Floor15" unique_id=1593517111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 53.15, 0)
+occluder = SubResource("BoxOccluder3D_s4nda")
+
+[node name="Roof" type="Node3D" parent="Occluders" unique_id=1066492960]
+
+[node name="Front" type="OccluderInstance3D" parent="Occluders/Roof" unique_id=2100712109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 55.850002, 5.045)
+occluder = SubResource("BoxOccluder3D_74n3k")
+
+[node name="Back" type="OccluderInstance3D" parent="Occluders/Roof" unique_id=162917096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 55.850002, -5.045)
+occluder = SubResource("BoxOccluder3D_74n3k")
+
+[node name="Left" type="OccluderInstance3D" parent="Occluders/Roof" unique_id=133333668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7450004, 55.850002, 0)
+occluder = SubResource("BoxOccluder3D_qspiy")
+
+[node name="Right" type="OccluderInstance3D" parent="Occluders/Roof" unique_id=1876521662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.045, 55.850002, 0)
+occluder = SubResource("BoxOccluder3D_0ah1j")
 
 [node name="Collision" type="StaticBody3D" parent="." unique_id=277005060]
 
