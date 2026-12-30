@@ -1,7 +1,8 @@
 class_name Listener
 extends Node3D
-## A tall alien sealed in a black cloak that walks on eight spider legs.
-## It follows a Path3D, and opens its cloak when its target comes close.
+## A tall alien sealed in a black cloak that walks on spider legs.
+## It follows a Path3D. When its target comes near it stares, and when the target
+## comes too close it stops dead, waits, and tears its cloak open.
 
 @export_group("Walking")
 ## The loop to walk. Leave empty to stand still.
@@ -9,32 +10,59 @@ extends Node3D
 @export var walk_speed := 1.1
 @export var turn_speed := 2.0
 ## A foot steps once it is this far from where it should rest.
-@export var stride := 0.42
-@export var sway_height := 0.035
+@export var stride := 0.34
+@export var sway_height := 0.03
+
+@export_group("Staring")
+## Who it reacts to, usually the player.
+@export var target: Node3D
+## Height of the target's eyes above its origin.
+@export var target_height := 1.6
+@export var look_distance := 14.0
+## How far the head can turn. A person manages about 80 degrees.
+@export_range(0.0, 180.0, 1.0, "radians_as_degrees") var max_head_turn := deg_to_rad(160.0)
+## The head moves in quick clicks instead of smoothly.
+@export var head_speed := 9.0
+## How far the head may tip to one side.
+@export_range(0.0, 90.0, 1.0, "radians_as_degrees") var max_head_tilt := deg_to_rad(32.0)
 
 @export_group("Cloak")
-## 0 is fully closed, 1 is fully open with the arms reaching out.
+## 0 is fully closed, 1 is fully open with the tentacles reaching out.
 @export_range(0.0, 1.0) var openness := 0.0:
 	set(value):
 		openness = value
 		if is_node_ready():
 			_show_openness()
-## The cloak opens when this node comes near, usually the player.
-@export var target: Node3D
-## Set to 0 to keep the cloak shut.
+## The cloak opens when the target is nearer than this. 0 keeps it shut.
 @export var open_distance := 4.5
-@export var open_time := 0.9
+## Seconds it stands still and stares before it opens.
+@export var open_delay := 0.8
+@export var open_time := 0.35
+@export var close_time := 1.4
+@export var writhe_speed := 1.6
+
+## How far back in the hood the mask waits, unseen, while the cloak is shut.
+const MASK_HIDDEN_DEPTH := 0.2
 
 @onready var body: Node3D = $Body
+@onready var head: Node3D = $Body/Head
+@onready var mask: Node3D = $Body/Head/Mask
 @onready var cloak: MeshInstance3D = $Body/Cloak
 @onready var underneath: MeshInstance3D = $Body/Underneath
+@onready var tentacles: MeshInstance3D = $Body/Tentacles
 @onready var chest_glow: OmniLight3D = $Body/ChestGlow
 @onready var collision: AnimatableBody3D = $Collision
 @onready var legs: Array[Node] = $Body/Legs.get_children()
 
 var _distance := 0.0
+var _pace := 1.0
 var _velocity := Vector3.ZERO
 var _last_group := 1
+var _time := 0.0
+var _seconds_close := 0.0
+var _head_goal := Quaternion.IDENTITY
+var _head_tilt := 0.0
+var _next_head_move := 0.0
 
 
 func _ready() -> void:
@@ -49,22 +77,40 @@ func _ready() -> void:
 
 
 func _physics_process(delta: float) -> void:
+	_time += delta
+	_react_to_target(delta)
 	if route:
 		_walk(delta)
 	_move_legs(delta)
-	_react_to_target(delta)
+	_move_head(delta)
+	if openness > 0.0:
+		_writhe()
+
+
+func _react_to_target(delta: float) -> void:
+	var is_close := _distance_to_target() < open_distance
+	_seconds_close = _seconds_close + delta if is_close else 0.0
+	_pace = move_toward(_pace, 0.0 if is_close else 1.0, delta * 4.0)
+	if is_close:
+		var to_target := target.global_position - global_position
+		rotation.y = rotate_toward(rotation.y, atan2(to_target.x, to_target.z), turn_speed * 0.4 * delta)
+
+	if is_close and _seconds_close > open_delay:
+		openness = move_toward(openness, 1.0, delta / open_time)
+	elif not is_close:
+		openness = move_toward(openness, 0.0, delta / close_time)
 
 
 func _walk(delta: float) -> void:
 	var before := global_position
-	_distance = fposmod(_distance + walk_speed * delta, route.curve.get_baked_length())
+	_distance = fposmod(_distance + walk_speed * _pace * delta, route.curve.get_baked_length())
 	var point := route.to_global(route.curve.sample_baked(_distance))
 	point.y = lerpf(before.y, _ground_below(point).y, 1.0 - exp(-6.0 * delta))
 	global_position = point
 	_velocity = (point - before) / delta
-
-	var heading := atan2(_velocity.x, _velocity.z)
-	rotation.y = rotate_toward(rotation.y, heading, turn_speed * delta)
+	if _pace == 1.0:
+		var heading := atan2(_velocity.x, _velocity.z)
+		rotation.y = rotate_toward(rotation.y, heading, turn_speed * delta)
 
 
 func _move_legs(delta: float) -> void:
@@ -100,22 +146,52 @@ func _step_with_group(group: int) -> bool:
 	return needs_step
 
 
-func _react_to_target(delta: float) -> void:
-	if target == null:
-		return
-	var is_close := global_position.distance_to(target.global_position) < open_distance
-	var wanted := 1.0 if is_close else 0.0
-	if openness != wanted:
-		openness = move_toward(openness, wanted, delta / open_time)
+## Holds the head perfectly still, then clicks it to a new angle, like an insect.
+func _move_head(delta: float) -> void:
+	_next_head_move -= delta
+	if _next_head_move <= 0.0:
+		_next_head_move = randf_range(0.08, 0.4)
+		_head_goal = _pick_head_goal()
+	var current := head.quaternion
+	var angle := current.angle_to(_head_goal)
+	if angle > 0.001:
+		head.quaternion = current.slerp(_head_goal, minf(head_speed * delta / angle, 1.0))
+
+
+func _pick_head_goal() -> Quaternion:
+	if _distance_to_target() > look_distance:
+		_head_tilt = 0.0
+		return Quaternion.IDENTITY
+	if randf() < 0.25:
+		_head_tilt = randf_range(-max_head_tilt, max_head_tilt)
+	var eyes := target.global_position + Vector3.UP * target_height
+	var direction := (eyes - head.global_position) * body.global_basis
+	var turn := clampf(atan2(direction.x, direction.z), -max_head_turn, max_head_turn)
+	var nod := clampf(-atan2(direction.y, Vector2(direction.x, direction.z).length()), -0.5, 0.6)
+	return Quaternion.from_euler(Vector3(nod, turn, _head_tilt))
+
+
+func _writhe() -> void:
+	var amount := smoothstep(0.3, 1.0, openness)
+	tentacles.set("blend_shapes/writhe_a", sin(_time * writhe_speed) * amount)
+	tentacles.set("blend_shapes/writhe_b", cos(_time * writhe_speed * 0.77) * amount)
+	chest_glow.light_energy = openness * (0.55 + 0.2 * sin(_time * 9.0) * sin(_time * 2.3))
 
 
 func _show_openness() -> void:
 	var amount := smoothstep(0.0, 1.0, openness)
+	var is_open := openness > 0.0
 	cloak.set("blend_shapes/open", amount)
-	underneath.set("blend_shapes/reach", amount)
-	underneath.visible = openness > 0.0
-	chest_glow.visible = openness > 0.0
-	chest_glow.light_energy = amount
+	tentacles.set("blend_shapes/reach", amount)
+	mask.position.z = -MASK_HIDDEN_DEPTH * (1.0 - amount)
+	mask.visible = is_open
+	underneath.visible = is_open
+	tentacles.visible = is_open
+	chest_glow.visible = is_open
+
+
+func _distance_to_target() -> float:
+	return global_position.distance_to(target.global_position) if target else INF
 
 
 func _ground_below(point: Vector3) -> Vector3:

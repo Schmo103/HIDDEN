@@ -3,12 +3,12 @@ extends Node3D
 ## One two-part leg. It keeps its foot planted in the world and bends the knee to reach it.
 ## The leg points along this node's -Z axis, so turn the node to aim the leg.
 
-@export var thigh_length := 0.68
-@export var shin_length := 1.35
+@export var thigh_length := 0.52
+@export var shin_length := 0.76
 ## How far out from the hip the foot rests.
-@export var stance := 0.9
-@export var step_height := 0.32
-@export var step_time := 0.24
+@export var stance := 0.62
+@export var step_height := 0.22
+@export var step_time := 0.2
 
 @onready var thigh: Node3D = $Thigh
 @onready var shin: Node3D = $Shin
@@ -53,7 +53,7 @@ func advance(delta: float) -> void:
 func _bend() -> void:
 	var hip := global_position
 	var to_foot := foot - hip
-	var reach := clampf(to_foot.length(), 0.75, thigh_length + shin_length - 0.01)
+	var reach := clampf(to_foot.length(), shin_length - thigh_length + 0.05, thigh_length + shin_length - 0.01)
 	var direction := to_foot.normalized()
 	var knee_side := (Vector3.UP - direction * direction.y).normalized()
 	var along := (thigh_length ** 2 + reach ** 2 - shin_length ** 2) / (2.0 * reach)
