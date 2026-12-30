@@ -1,126 +1,143 @@
 [gd_scene format=3]
 
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_end.tscn" id="1_epr0y"]
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_straight_8m.tscn" id="2_hv63r"]
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_manhole_4m.tscn" id="3_i2qqd"]
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_straight_4m.tscn" id="4_vfgpd"]
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_tee.tscn" id="5_a0dr6"]
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_end_secret.tscn" id="6_r0ekc"]
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_shaft_2m.tscn" id="7_agbi4"]
-[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_bridge.tscn" id="8_q5wvg"]
-[ext_resource type="PackedScene" path="res://samples/props/lighting/bulkhead_lamp.tscn" id="9_fa45l"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_end.tscn" id="1_4eev3"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_straight_8m.tscn" id="2_psuyn"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_manhole_4m.tscn" id="3_i20h8"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_straight_4m.tscn" id="4_r0t6b"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_tee.tscn" id="5_xvq57"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_end_secret.tscn" id="6_v5m8o"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_shaft_2m.tscn" id="7_7lajl"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_bridge.tscn" id="8_68lkk"]
+[ext_resource type="PackedScene" path="res://samples/props/lighting/bulkhead_lamp.tscn" id="9_qfy38"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/sewer_drain.tscn" id="10_ohtvt"]
+[ext_resource type="PackedScene" path="res://samples/city/sewer/brick_rubble.tscn" id="11_kxfyr"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/supply_crate.tscn" id="12_pemep"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/oil_drum_yellow.tscn" id="13_4lese"]
+[ext_resource type="PackedScene" path="res://samples/props/bathroom/bucket.tscn" id="14_blytl"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/jerry_can.tscn" id="15_govrj"]
+[ext_resource type="PackedScene" path="res://samples/props/diner/beer_crate.tscn" id="16_50j7m"]
+[ext_resource type="PackedScene" path="res://samples/props/decor/newspaper.tscn" id="17_873f3"]
+[ext_resource type="Material" path="res://samples/materials/decal.tres" id="18_fb2ne"]
+[ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_bend.tscn" id="19_07c6b"]
+[ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_8m.tscn" id="20_f3yy1"]
+[ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_valve_1m.tscn" id="21_jj7ye"]
+[ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_4m.tscn" id="22_4smvk"]
+[ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_1m.tscn" id="23_4l78c"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_txdr8"]
+[sub_resource type="QuadMesh" id="QuadMesh_imc7a"]
+size = Vector2(1.5, 0.75)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r6oav"]
 size = Vector3(6, 6.5, 86)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_ooyuh"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_d1eiu"]
 size = Vector3(9, 6.5, 6)
 
-[node name="SewerMain" type="Node3D" unique_id=1509396797]
+[node name="SewerMain" type="Node3D" unique_id=1123511852]
 
-[node name="Tunnel" type="Node3D" parent="." unique_id=1376848735]
+[node name="Tunnel" type="Node3D" parent="." unique_id=974156299]
 
-[node name="SewerEnd" parent="Tunnel" unique_id=1209642316 instance=ExtResource("1_epr0y")]
+[node name="SewerEnd" parent="Tunnel" unique_id=1867037850 instance=ExtResource("1_4eev3")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -6.5, 44)
 
-[node name="SewerStraight8m" parent="Tunnel" unique_id=1332161959 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m" parent="Tunnel" unique_id=310497189 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 44)
 
-[node name="SewerStraight8m2" parent="Tunnel" unique_id=1206346946 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m2" parent="Tunnel" unique_id=1715973255 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 36)
 
-[node name="SewerManhole4m" parent="Tunnel" unique_id=1192712039 instance=ExtResource("3_i2qqd")]
+[node name="SewerManhole4m" parent="Tunnel" unique_id=2010303920 instance=ExtResource("3_i20h8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 28)
 
-[node name="SewerStraight8m3" parent="Tunnel" unique_id=1884139610 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m3" parent="Tunnel" unique_id=1105921809 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 24)
 
-[node name="SewerStraight8m4" parent="Tunnel" unique_id=90844831 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m4" parent="Tunnel" unique_id=1955212195 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 16)
 
-[node name="SewerStraight4m" parent="Tunnel" unique_id=1234794980 instance=ExtResource("4_vfgpd")]
+[node name="SewerStraight4m" parent="Tunnel" unique_id=813937218 instance=ExtResource("4_r0t6b")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 8)
 
-[node name="SewerTee" parent="Tunnel" unique_id=1256756997 instance=ExtResource("5_a0dr6")]
+[node name="SewerTee" parent="Tunnel" unique_id=328782560 instance=ExtResource("5_xvq57")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 0)
 
-[node name="SewerStraight8m5" parent="Tunnel" unique_id=1138230204 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m5" parent="Tunnel" unique_id=1027430203 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -4)
 
-[node name="SewerStraight8m6" parent="Tunnel" unique_id=1186879207 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m6" parent="Tunnel" unique_id=1511020032 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -12)
 
-[node name="SewerManhole4m2" parent="Tunnel" unique_id=371436360 instance=ExtResource("3_i2qqd")]
+[node name="SewerManhole4m2" parent="Tunnel" unique_id=1598027936 instance=ExtResource("3_i20h8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -20)
 
-[node name="SewerStraight8m7" parent="Tunnel" unique_id=1224250456 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m7" parent="Tunnel" unique_id=1030981177 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -24)
 
-[node name="SewerStraight8m8" parent="Tunnel" unique_id=75367434 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m8" parent="Tunnel" unique_id=933017538 instance=ExtResource("2_psuyn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -32)
 
-[node name="SewerEnd2" parent="Tunnel" unique_id=305400951 instance=ExtResource("1_epr0y")]
+[node name="SewerEnd2" parent="Tunnel" unique_id=2087336540 instance=ExtResource("1_4eev3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -40)
 
-[node name="SewerStraight8m9" parent="Tunnel" unique_id=1545815629 instance=ExtResource("2_hv63r")]
+[node name="SewerStraight8m9" parent="Tunnel" unique_id=1556741555 instance=ExtResource("2_psuyn")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4, -6.5, 0)
 
-[node name="SewerEndSecret" parent="Tunnel" unique_id=368644869 instance=ExtResource("6_r0ekc")]
+[node name="SewerEndSecret" parent="Tunnel" unique_id=1076154222 instance=ExtResource("6_v5m8o")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12, -6.5, 0)
 
-[node name="SewerShaft2m" parent="Tunnel" unique_id=1191648927 instance=ExtResource("7_agbi4")]
+[node name="SewerShaft2m" parent="Tunnel" unique_id=1315943375 instance=ExtResource("7_7lajl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.65, -3, 26)
 
-[node name="SewerShaft2m2" parent="Tunnel" unique_id=1513177641 instance=ExtResource("7_agbi4")]
+[node name="SewerShaft2m2" parent="Tunnel" unique_id=534552634 instance=ExtResource("7_7lajl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.65, -3, -22)
 
-[node name="SewerBridge" parent="Tunnel" unique_id=1394860567 instance=ExtResource("8_q5wvg")]
+[node name="SewerBridge" parent="Tunnel" unique_id=1362531365 instance=ExtResource("8_68lkk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -20)
 
-[node name="SewerBridge2" parent="Tunnel" unique_id=1172947264 instance=ExtResource("8_q5wvg")]
+[node name="SewerBridge2" parent="Tunnel" unique_id=540273828 instance=ExtResource("8_68lkk")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8, -6.5, 0)
 
-[node name="SewerBridge3" parent="Tunnel" unique_id=719101014 instance=ExtResource("8_q5wvg")]
+[node name="SewerBridge3" parent="Tunnel" unique_id=2015264463 instance=ExtResource("8_68lkk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 20)
 
-[node name="SewerBridge4" parent="Tunnel" unique_id=1427967330 instance=ExtResource("8_q5wvg")]
+[node name="SewerBridge4" parent="Tunnel" unique_id=742459533 instance=ExtResource("8_68lkk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -3.2)
 
-[node name="Lamps" type="Node3D" parent="." unique_id=880638812]
+[node name="Lamps" type="Node3D" parent="." unique_id=2027837410]
 
-[node name="BulkheadLamp" parent="Lamps" unique_id=475932588 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp" parent="Lamps" unique_id=2145508758 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.43, -4.55, 40)
 
-[node name="BulkheadLamp2" parent="Lamps" unique_id=356145045 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp2" parent="Lamps" unique_id=25980886 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.43, -4.55, 32)
 
-[node name="BulkheadLamp3" parent="Lamps" unique_id=902066844 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp3" parent="Lamps" unique_id=1595816194 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.43, -4.55, 20)
 
-[node name="BulkheadLamp4" parent="Lamps" unique_id=142000683 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp4" parent="Lamps" unique_id=232244462 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.43, -4.55, 12)
 
-[node name="BulkheadLamp5" parent="Lamps" unique_id=1298900891 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp5" parent="Lamps" unique_id=342698556 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.43, -4.55, -8)
 
-[node name="BulkheadLamp6" parent="Lamps" unique_id=2082927151 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp6" parent="Lamps" unique_id=96768063 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.43, -4.55, -16)
 
-[node name="BulkheadLamp7" parent="Lamps" unique_id=1979754848 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp7" parent="Lamps" unique_id=1306692956 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.43, -4.55, -28)
 
-[node name="BulkheadLamp8" parent="Lamps" unique_id=2032285042 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp8" parent="Lamps" unique_id=438426858 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.43, -4.55, -36)
 
-[node name="BulkheadLamp9" parent="Lamps" unique_id=171083638 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp9" parent="Lamps" unique_id=1911864445 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.5, -4.2, 0)
 
-[node name="BulkheadLamp10" parent="Lamps" unique_id=1815650620 instance=ExtResource("9_fa45l")]
+[node name="BulkheadLamp10" parent="Lamps" unique_id=1682837216 instance=ExtResource("9_qfy38")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6, -4.6, 2.43)
 
-[node name="Ambient" type="Node3D" parent="." unique_id=1275726809]
+[node name="Ambient" type="Node3D" parent="." unique_id=1615645456]
 
-[node name="DarkMain" type="ReflectionProbe" parent="Ambient" unique_id=669654686]
+[node name="DarkMain" type="ReflectionProbe" parent="Ambient" unique_id=1421563202]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 2)
 blend_distance = 0.3
 size = Vector3(9, 4.6, 86)
@@ -130,7 +147,7 @@ ambient_mode = 2
 ambient_color = Color(0.3, 0.36, 0.4, 1)
 ambient_color_energy = 0.5
 
-[node name="DarkBranch" type="ReflectionProbe" parent="Ambient" unique_id=754053241]
+[node name="DarkBranch" type="ReflectionProbe" parent="Ambient" unique_id=741157070]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, -5, 0)
 blend_distance = 0.3
 size = Vector3(9, 4.6, 6)
@@ -140,17 +157,140 @@ ambient_mode = 2
 ambient_color = Color(0.3, 0.36, 0.4, 1)
 ambient_color_energy = 0.5
 
-[node name="Props" type="Node3D" parent="." unique_id=918732923]
+[node name="Props" type="Node3D" parent="." unique_id=2142398276]
 
-[node name="Underground" type="Area3D" parent="." unique_id=1707723191]
+[node name="SewerDrain" parent="Props" unique_id=28376666 instance=ExtResource("10_ohtvt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 34)
+
+[node name="SewerDrain2" parent="Props" unique_id=1966662908 instance=ExtResource("10_ohtvt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, 14)
+
+[node name="SewerDrain3" parent="Props" unique_id=417565625 instance=ExtResource("10_ohtvt")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -6.5, -10)
+
+[node name="SewerDrain4" parent="Props" unique_id=169282225 instance=ExtResource("10_ohtvt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -18)
+
+[node name="SewerDrain5" parent="Props" unique_id=588795242 instance=ExtResource("10_ohtvt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -6.5, -30)
+
+[node name="BrickRubble" parent="Props" unique_id=1291811272 instance=ExtResource("11_kxfyr")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 2, -6.5, 37.4)
+
+[node name="BrickRubble2" parent="Props" unique_id=69526411 instance=ExtResource("11_kxfyr")]
+transform = Transform3D(-0.1736482, 0, 0.9848077, 0, 1, 0, -0.9848077, 0, -0.1736482, -2, -6.5, 9.2)
+
+[node name="BrickRubble3" parent="Props" unique_id=989271343 instance=ExtResource("11_kxfyr")]
+transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, 1.95, -6.5, -35)
+
+[node name="BrickRubble4" parent="Props" unique_id=931119020 instance=ExtResource("11_kxfyr")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, -7.2, -6.5, -1.95)
+
+[node name="SupplyCrate" parent="Props" unique_id=87137042 instance=ExtResource("12_pemep")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 2, -6.5, 1.75)
+
+[node name="OilDrumYellow" parent="Props" unique_id=336274424 instance=ExtResource("13_4lese")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3, -6.5, 1.95)
+
+[node name="Bucket" parent="Props" unique_id=242273454 instance=ExtResource("14_blytl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, -6.5, 1.35)
+
+[node name="JerryCan" parent="Props" unique_id=437730048 instance=ExtResource("15_govrj")]
+transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, 1.8, -6.5, -1.9)
+
+[node name="BeerCrate" parent="Props" unique_id=673930791 instance=ExtResource("16_50j7m")]
+transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, -1.7, -6.5, 26.4)
+
+[node name="Newspaper" parent="Props" unique_id=350345870 instance=ExtResource("17_873f3")]
+transform = Transform3D(0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, 0.64278764, -1.6, -6.5, 22.3)
+
+[node name="OilDrumYellow2" parent="Props" unique_id=1080074791 instance=ExtResource("13_4lese")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.05, -6.5, -12.6)
+
+[node name="Bucket2" parent="Props" unique_id=1109146916 instance=ExtResource("14_blytl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, -6.5, -32.4)
+
+[node name="Sector7" type="MeshInstance3D" parent="Props" unique_id=1297269399]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.49, -5.5, 0)
+layers = 4
+material_override = ExtResource("18_fb2ne")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_imc7a")
+
+[node name="Pipes" type="Node3D" parent="." unique_id=118881029]
+
+[node name="PipeBend" parent="Pipes" unique_id=1118913570 instance=ExtResource("19_07c6b")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.3, -4.84, 43.75)
+
+[node name="Pipe8m" parent="Pipes" unique_id=1222162542 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 43.5)
+
+[node name="Pipe8m2" parent="Pipes" unique_id=1000924309 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 35.5)
+
+[node name="PipeValve1m" parent="Pipes" unique_id=1566356068 instance=ExtResource("21_jj7ye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 27.5)
+
+[node name="Pipe8m3" parent="Pipes" unique_id=578179851 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 26.5)
+
+[node name="Pipe8m4" parent="Pipes" unique_id=958430683 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 18.5)
+
+[node name="Pipe4m" parent="Pipes" unique_id=22920803 instance=ExtResource("22_4smvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 10.5)
+
+[node name="Pipe1m" parent="Pipes" unique_id=362483075 instance=ExtResource("23_4l78c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 6.5)
+
+[node name="PipeBend2" parent="Pipes" unique_id=381236933 instance=ExtResource("19_07c6b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, 5.25)
+
+[node name="PipeBend3" parent="Pipes" unique_id=2009163608 instance=ExtResource("19_07c6b")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.3, -4.84, -4.75)
+
+[node name="Pipe8m5" parent="Pipes" unique_id=1258569383 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, -5)
+
+[node name="Pipe8m6" parent="Pipes" unique_id=885535799 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, -13)
+
+[node name="PipeValve1m2" parent="Pipes" unique_id=108664698 instance=ExtResource("21_jj7ye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, -21)
+
+[node name="Pipe8m7" parent="Pipes" unique_id=1113822557 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, -22)
+
+[node name="Pipe8m8" parent="Pipes" unique_id=1886175518 instance=ExtResource("20_f3yy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, -30)
+
+[node name="PipeBend4" parent="Pipes" unique_id=1811891162 instance=ExtResource("19_07c6b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, -4.84, -38.25)
+
+[node name="PipeBend5" parent="Pipes" unique_id=724484852 instance=ExtResource("19_07c6b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, -4.84, 2.3)
+
+[node name="Pipe4m2" parent="Pipes" unique_id=1498572713 instance=ExtResource("22_4smvk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5, -4.84, 2.3)
+
+[node name="PipeValve1m3" parent="Pipes" unique_id=2045774600 instance=ExtResource("21_jj7ye")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9, -4.84, 2.3000002)
+
+[node name="Pipe1m2" parent="Pipes" unique_id=911211452 instance=ExtResource("23_4l78c")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10, -4.84, 2.3000002)
+
+[node name="PipeBend6" parent="Pipes" unique_id=1337019706 instance=ExtResource("19_07c6b")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -11.25, -4.84, 2.3000002)
+
+[node name="Underground" type="Area3D" parent="." unique_id=833488018]
 collision_layer = 16
 collision_mask = 0
 monitoring = false
 
-[node name="Shape1" type="CollisionShape3D" parent="Underground" unique_id=677500258]
+[node name="Shape1" type="CollisionShape3D" parent="Underground" unique_id=603397008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.25, 2)
-shape = SubResource("BoxShape3D_txdr8")
+shape = SubResource("BoxShape3D_r6oav")
 
-[node name="Shape2" type="CollisionShape3D" parent="Underground" unique_id=110539040]
+[node name="Shape2" type="CollisionShape3D" parent="Underground" unique_id=1643073757]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, -4.25, 0)
-shape = SubResource("BoxShape3D_ooyuh")
+shape = SubResource("BoxShape3D_d1eiu")

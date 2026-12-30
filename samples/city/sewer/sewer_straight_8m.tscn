@@ -22,40 +22,40 @@ size = Vector3(0.1, 3, 8)
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_rxkl4"]
 size = Vector3(0.1, 3, 8)
 
-[node name="SewerStraight8m" type="StaticBody3D" unique_id=1332161959]
+[node name="SewerStraight8m" type="StaticBody3D" unique_id=310497189]
 
-[node name="Water" type="MeshInstance3D" parent="." unique_id=1898306867]
+[node name="Water" type="MeshInstance3D" parent="." unique_id=873383199]
 layers = 4
 cast_shadow = 0
 mesh = ExtResource("1_v1iy4")
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=446604082]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=898377416]
 layers = 4
 mesh = ExtResource("2_4m18p")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=1443216593]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=298129957]
 shape = ExtResource("3_qx3qs")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=971316680]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1287071762]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.65, -0.3, -4)
 shape = SubResource("BoxShape3D_nkbm0")
 
-[node name="Shape3" type="CollisionShape3D" parent="." unique_id=675860430]
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1214745640]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.65, -0.3, -4)
 shape = SubResource("BoxShape3D_mxq8l")
 
-[node name="Shape4" type="CollisionShape3D" parent="." unique_id=20883675]
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1220684134]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.75, -4)
 shape = SubResource("BoxShape3D_52xxv")
 
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=573915231]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=978932246]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, -4)
 occluder = SubResource("BoxOccluder3D_oclwh")
 
-[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1781497014]
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=830457231]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.58, 1.5, -4)
 occluder = SubResource("BoxOccluder3D_dhtqt")
 
-[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=1142313319]
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=422437156]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.58, 1.5, -4)
 occluder = SubResource("BoxOccluder3D_rxkl4")

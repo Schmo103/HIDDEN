@@ -25,41 +25,42 @@ size = Vector3(0.9, 1.15, 0.9)
 [sub_resource type="BoxShape3D" id="BoxShape3D_dx8xb"]
 size = Vector3(0.82, 0.05, 0.82)
 
-[node name="Manhole" type="StaticBody3D" unique_id=1476585292]
+[node name="Manhole" type="StaticBody3D" unique_id=2083437684]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1075863292]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=816038896]
+layers = 4
 mesh = ExtResource("1_cs2eo")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=1006987321]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=397864678]
 shape = ExtResource("2_1kwf6")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1382376193]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1818367474]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.044, -0.48)
 shape = SubResource("BoxShape3D_sccos")
 
-[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1753324798]
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1939070862]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.48, -0.044, 0)
 shape = SubResource("BoxShape3D_2teds")
 
-[node name="Shape4" type="CollisionShape3D" parent="." unique_id=524714008]
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=633415038]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.044, 0.48)
 shape = SubResource("BoxShape3D_3ouqw")
 
-[node name="Shape5" type="CollisionShape3D" parent="." unique_id=2042574923]
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1423483161]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, -0.044, 0)
 shape = SubResource("BoxShape3D_rmk4n")
 
-[node name="Ladder" type="Area3D" parent="." unique_id=369336062]
+[node name="Ladder" type="Area3D" parent="." unique_id=484573984]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.425, 0)
 collision_layer = 0
 collision_mask = 2
 monitorable = false
 script = ExtResource("3_ky881")
 
-[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=1932224314]
+[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=287237566]
 shape = SubResource("BoxShape3D_an435")
 
-[node name="Lid" type="Node3D" parent="." unique_id=758815480]
+[node name="Lid" type="Node3D" parent="." unique_id=1578239566]
 script = ExtResource("4_k258t")
 swing = 105.0
 hinge = Vector3(0, 0, 1)
@@ -67,18 +68,18 @@ both_ways = false
 label = "manhole"
 seconds_to_open = 1.0
 
-[node name="Leaf" type="AnimatableBody3D" parent="Lid" unique_id=596124465]
+[node name="Leaf" type="AnimatableBody3D" parent="Lid" unique_id=1859039707]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0, 0)
 sync_to_physics = false
 
-[node name="Model" type="MeshInstance3D" parent="Lid/Leaf" unique_id=28127818]
+[node name="Model" type="MeshInstance3D" parent="Lid/Leaf" unique_id=993243778]
 visibility_range_end = 60.0
 mesh = ExtResource("5_l2o3e")
 
-[node name="Shape1" type="CollisionShape3D" parent="Lid/Leaf" unique_id=2123651361]
+[node name="Shape1" type="CollisionShape3D" parent="Lid/Leaf" unique_id=1997842181]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, -0.018, 0)
 shape = SubResource("BoxShape3D_dx8xb")
 
-[node name="Interactable" type="Node" parent="Lid/Leaf" unique_id=176247542]
+[node name="Interactable" type="Node" parent="Lid/Leaf" unique_id=1839384263]
 script = ExtResource("6_gctku")
 prompt = "Open manhole"

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/pipes/meshes/pipe_bend.res" id="1_vetkh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v0r2j"]
+size = Vector3(0.35, 0.2, 0.35)
+
+[node name="PipeBend" type="StaticBody3D" unique_id=1118913570]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=454593325]
+layers = 4
+visibility_range_end = 45.0
+mesh = ExtResource("1_vetkh")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=726423065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.075, 0, 0.075)
+shape = SubResource("BoxShape3D_v0r2j")

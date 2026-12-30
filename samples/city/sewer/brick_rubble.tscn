@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/brick_rubble.res" id="1_vowpl"]
+
+[node name="BrickRubble" type="Node3D" unique_id=1291811272]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=231844371]
+layers = 4
+mesh = ExtResource("1_vowpl")

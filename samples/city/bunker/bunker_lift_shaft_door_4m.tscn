@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/bunker/meshes/bunker_lift_shaft_door_4m.res" id="1_dk0ks"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5e0qv"]
+size = Vector3(0.06, 4, 2.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_77q1v"]
+size = Vector3(0.06, 4, 2.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qw28l"]
+size = Vector3(2.3, 4, 0.06)
+
+[node name="BunkerLiftShaftDoor4m" type="StaticBody3D" unique_id=678985038]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1941353459]
+layers = 4
+mesh = ExtResource("1_dk0ks")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1778417878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.16, 2, -1.35)
+shape = SubResource("BoxShape3D_5e0qv")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1681087754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.16, 2, -1.35)
+shape = SubResource("BoxShape3D_77q1v")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1910103281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -2.53)
+shape = SubResource("BoxShape3D_qw28l")

@@ -4,6 +4,8 @@ extends Node
 
 ## Someone pressed the interact key while looking at it.
 signal used(by: Node3D)
+## Someone started or stopped looking at it.
+signal aimed_at(is_aimed_at: bool)
 ## Someone ran into it at full speed.
 signal rammed(by: Node3D)
 

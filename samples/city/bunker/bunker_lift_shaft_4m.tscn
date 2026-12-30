@@ -11,20 +11,20 @@ size = Vector3(0.06, 4, 2.3)
 [sub_resource type="BoxShape3D" id="BoxShape3D_iv4xl"]
 size = Vector3(2.3, 4, 0.06)
 
-[node name="BunkerLiftShaft4m" type="StaticBody3D" unique_id=763878743]
+[node name="BunkerLiftShaft4m" type="StaticBody3D" unique_id=1878783436]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1189915765]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=552400949]
 layers = 4
 mesh = ExtResource("1_7whso")
 
-[node name="Shape1" type="CollisionShape3D" parent="." unique_id=588269748]
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=46894976]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.16, 2, -1.35)
 shape = SubResource("BoxShape3D_215mq")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=103131134]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=79874234]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.16, 2, -1.35)
 shape = SubResource("BoxShape3D_kaxgt")
 
-[node name="Shape3" type="CollisionShape3D" parent="." unique_id=964804121]
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1691407381]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -2.53)
 shape = SubResource("BoxShape3D_iv4xl")

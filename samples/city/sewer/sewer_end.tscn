@@ -6,15 +6,15 @@
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_w3g23"]
 size = Vector3(4.4, 2.4, 0.1)
 
-[node name="SewerEnd" type="StaticBody3D" unique_id=1209642316]
+[node name="SewerEnd" type="StaticBody3D" unique_id=1867037850]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=485714941]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2051863520]
 layers = 4
 mesh = ExtResource("1_6oybi")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=430782845]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=68105894]
 shape = ExtResource("2_5e4xk")
 
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=180282767]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1896986218]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -0.1)
 occluder = SubResource("BoxOccluder3D_w3g23")

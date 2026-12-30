@@ -6,15 +6,15 @@
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_el2vu"]
 size = Vector3(2.6, 2.3, 0.1)
 
-[node name="BunkerEnd" type="StaticBody3D" unique_id=1415016061]
+[node name="BunkerEnd" type="StaticBody3D" unique_id=1218788192]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=381510039]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1494159380]
 layers = 4
 mesh = ExtResource("1_0hqri")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=2051891926]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=631507706]
 shape = ExtResource("2_obn26")
 
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1928513950]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1876969966]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -0.1)
 occluder = SubResource("BoxOccluder3D_el2vu")

@@ -22,41 +22,41 @@ size = Vector3(0.07999992, 2.4, 0.48000002)
 [sub_resource type="BoxShape3D" id="BoxShape3D_jh0xw"]
 size = Vector3(0.9000001, 3, 0.9)
 
-[node name="BunkerLadder4m" type="StaticBody3D" unique_id=1612584735]
+[node name="BunkerLadder4m" type="StaticBody3D" unique_id=314796244]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1347957803]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1867545765]
 layers = 4
 mesh = ExtResource("1_geypi")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=2052564998]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=45207328]
 shape = ExtResource("2_1i06o")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1171779830]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1728157009]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, -2)
 shape = SubResource("BoxShape3D_0d2bk")
 
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1300737360]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=617323751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -2)
 occluder = SubResource("BoxOccluder3D_ui2rn")
 
-[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1283334559]
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=625176073]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58, 1.2, -2)
 occluder = SubResource("BoxOccluder3D_8ulxf")
 
-[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=1963112330]
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=866559681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.58, 1.2, -2)
 occluder = SubResource("BoxOccluder3D_ad71t")
 
-[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1012345356]
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=576255146]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.24, 1.2, -2)
 shape = SubResource("BoxShape3D_d0sw6")
 
-[node name="Ladder" type="Area3D" parent="." unique_id=1711544597]
+[node name="Ladder" type="Area3D" parent="." unique_id=1271497902]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.83, 1.5, -2)
 collision_layer = 0
 collision_mask = 2
 monitorable = false
 script = ExtResource("3_f5d57")
 
-[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=1824958709]
+[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=1135861576]
 shape = SubResource("BoxShape3D_jh0xw")

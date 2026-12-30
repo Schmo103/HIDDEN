@@ -12,38 +12,38 @@ size = Vector3(3, 0.3, 2)
 [sub_resource type="BoxShape3D" id="BoxShape3D_7rsou"]
 size = Vector3(1.72, 2.22, 0.22)
 
-[node name="BlastDoor" type="StaticBody3D" unique_id=973913365]
+[node name="BlastDoor" type="StaticBody3D" unique_id=984438289]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1838791641]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=371685902]
 layers = 4
 mesh = ExtResource("1_vku6u")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=111152806]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=519622349]
 shape = ExtResource("2_mmnc2")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=119505107]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=189392335]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, -1)
 shape = SubResource("BoxShape3D_vk327")
 
-[node name="Door" type="Node3D" parent="." unique_id=493371564]
+[node name="Door" type="Node3D" parent="." unique_id=1347645319]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 script = ExtResource("3_bcb4b")
 slide = Vector3(1.78, 0, 0)
 label = "blast door"
 seconds_to_open = 2.2
 
-[node name="Leaf" type="AnimatableBody3D" parent="Door" unique_id=709034478]
+[node name="Leaf" type="AnimatableBody3D" parent="Door" unique_id=295596593]
 sync_to_physics = false
 
-[node name="Model" type="MeshInstance3D" parent="Door/Leaf" unique_id=1901875742]
+[node name="Model" type="MeshInstance3D" parent="Door/Leaf" unique_id=372629227]
 layers = 4
 visibility_range_end = 60.0
 mesh = ExtResource("4_lahkr")
 
-[node name="Shape1" type="CollisionShape3D" parent="Door/Leaf" unique_id=1543890271]
+[node name="Shape1" type="CollisionShape3D" parent="Door/Leaf" unique_id=576582502]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.13, 0)
 shape = SubResource("BoxShape3D_7rsou")
 
-[node name="Interactable" type="Node" parent="Door/Leaf" unique_id=730570444]
+[node name="Interactable" type="Node" parent="Door/Leaf" unique_id=1066833185]
 script = ExtResource("5_1s4ja")
 prompt = "Open blast door"

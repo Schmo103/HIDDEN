@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/pipes/meshes/pipe_8m.res" id="1_vdodc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6amf6"]
+size = Vector3(0.2, 0.2, 8)
+
+[node name="Pipe8m" type="StaticBody3D" unique_id=1222162542]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1508089676]
+layers = 4
+visibility_range_end = 45.0
+mesh = ExtResource("1_vdodc")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=619864426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+shape = SubResource("BoxShape3D_6amf6")

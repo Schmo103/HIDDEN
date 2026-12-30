@@ -18,31 +18,31 @@ size = Vector3(0.09999968, 3.2, 7.4)
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_pjxa6"]
 size = Vector3(0.10000032, 3.2, 7.4)
 
-[node name="BunkerRoomThrough" type="StaticBody3D" unique_id=2130640853]
+[node name="BunkerRoomThrough" type="StaticBody3D" unique_id=2003442322]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1478830584]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1320106476]
 layers = 4
 mesh = ExtResource("1_rrstv")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=2061217093]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=999135723]
 shape = ExtResource("2_yrbh8")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=2106721795]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1915934057]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
 shape = SubResource("BoxShape3D_p8cnt")
 
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=500138698]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=526325335]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
 occluder = SubResource("BoxOccluder3D_11rhb")
 
-[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=68895637]
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=225967994]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, 0)
 occluder = SubResource("BoxOccluder3D_qsy2w")
 
-[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=1097198791]
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=1493588283]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 1.6, 1.6610328e-07)
 occluder = SubResource("BoxOccluder3D_hfvu5")
 
-[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=798246917]
+[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=409830369]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 1.6, 1.6610328e-07)
 occluder = SubResource("BoxOccluder3D_pjxa6")

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/pipes/meshes/pipe_valve_1m.res" id="1_pdt5x"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hp15n"]
+size = Vector3(0.46, 0.3, 1)
+
+[node name="PipeValve1m" type="StaticBody3D" unique_id=1566356068]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2045943551]
+layers = 4
+visibility_range_end = 45.0
+mesh = ExtResource("1_pdt5x")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=421053275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13000001, 0, -0.5)
+shape = SubResource("BoxShape3D_hp15n")

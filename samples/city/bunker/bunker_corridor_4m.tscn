@@ -18,31 +18,31 @@ size = Vector3(0.1, 2.4, 4)
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_b068g"]
 size = Vector3(0.1, 2.4, 4)
 
-[node name="BunkerCorridor4m" type="StaticBody3D" unique_id=785187710]
+[node name="BunkerCorridor4m" type="StaticBody3D" unique_id=1248456634]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1993659075]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1856865245]
 layers = 4
 mesh = ExtResource("1_bephp")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=64569189]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=193991570]
 shape = ExtResource("2_xpb5o")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1820381686]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1005037785]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, -2)
 shape = SubResource("BoxShape3D_e1i5j")
 
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1818800168]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=994779969]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7, -2)
 occluder = SubResource("BoxOccluder3D_pmjxk")
 
-[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=950123282]
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1087653321]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -2)
 occluder = SubResource("BoxOccluder3D_avjnm")
 
-[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=478996848]
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=444094575]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58, 1.2, -2)
 occluder = SubResource("BoxOccluder3D_vvso6")
 
-[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=1532104968]
+[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=2094421845]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.58, 1.2, -2)
 occluder = SubResource("BoxOccluder3D_b068g")

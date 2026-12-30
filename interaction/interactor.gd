@@ -8,7 +8,15 @@ extends RayCast3D
 ## Shows what the key would do. Optional.
 @export var prompt_label: Label
 
-var target: Interactable
+var target: Interactable:
+	set(value):
+		if value == target:
+			return
+		if is_instance_valid(target):
+			target.aimed_at.emit(false)
+		target = value
+		if target:
+			target.aimed_at.emit(true)
 
 
 func _physics_process(_delta: float) -> void:

@@ -28,6 +28,7 @@ extends CharacterBody3D
 @export var stride_length := 2.6
 
 @onready var head: Node3D = $Head
+@onready var hud: CanvasLayer = $Hud
 @onready var camera: Camera3D = $Head/Camera
 @onready var torch: SpotLight3D = $Head/Camera/Torch
 @onready var capsule: CapsuleShape3D = $Shape.shape
@@ -88,6 +89,7 @@ func set_active(active: bool) -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	else:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	hud.visible = active
 
 
 func respawn() -> void:

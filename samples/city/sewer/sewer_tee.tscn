@@ -7,20 +7,20 @@
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_qyi01"]
 size = Vector3(5, 0.1, 5)
 
-[node name="SewerTee" type="StaticBody3D" unique_id=1256756997]
+[node name="SewerTee" type="StaticBody3D" unique_id=328782560]
 
-[node name="Water" type="MeshInstance3D" parent="." unique_id=308389176]
+[node name="Water" type="MeshInstance3D" parent="." unique_id=2045706657]
 layers = 4
 cast_shadow = 0
 mesh = ExtResource("1_bwqha")
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1906105529]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1186528919]
 layers = 4
 mesh = ExtResource("2_esb5h")
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=221150743]
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=217617975]
 shape = ExtResource("3_a0fpt")
 
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=361040542]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1465021840]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
 occluder = SubResource("BoxOccluder3D_qyi01")

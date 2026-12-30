@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/pipes/meshes/pipe_rack_2m.res" id="1_ec8ij"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y7xb0"]
+size = Vector3(0.88, 0.29, 2)
+
+[node name="PipeRack2m" type="StaticBody3D" unique_id=155277365]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1496478486]
+layers = 4
+visibility_range_end = 45.0
+mesh = ExtResource("1_ec8ij")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1305920077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03999999, -0.145, -1)
+shape = SubResource("BoxShape3D_y7xb0")
