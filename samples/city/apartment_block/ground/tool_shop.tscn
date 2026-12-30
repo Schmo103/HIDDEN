@@ -306,4 +306,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 4.25, -11.5)
 
 [node name="WorkshopDoor" parent="Doors" unique_id=268694294 instance=ExtResource("49_l1rqm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.05, -9)
-open_angle = 95.0
+openness = 1.0

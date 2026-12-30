@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/sewer_bridge.res" id="1_6d847"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tnwb0"]
+size = Vector3(2, 0.078, 1)
+
+[node name="SewerBridge" type="StaticBody3D" unique_id=1394860567]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1619096647]
+layers = 4
+mesh = ExtResource("1_6d847")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1756616038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.039, 0)
+shape = SubResource("BoxShape3D_tnwb0")

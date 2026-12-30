@@ -1,0 +1,20 @@
+class_name Interactable
+extends Node
+## Makes the body or area it is a child of usable. Connect its signals to whatever should happen.
+
+## Someone pressed the interact key while looking at it.
+signal used(by: Node3D)
+## Someone ran into it at full speed.
+signal rammed(by: Node3D)
+
+## What pressing the key does, for example "Open".
+@export var prompt := "Use"
+
+
+## Returns the Interactable of a body or area, or null when it has none.
+static func of(object: Node) -> Interactable:
+	if object:
+		for child in object.get_children():
+			if child is Interactable:
+				return child
+	return null

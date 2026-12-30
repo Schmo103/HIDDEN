@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/stock_pot.res" id="1_vmp7k"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pvb6a"]
 size = Vector3(0.52014655, 0.458, 0.4473993)
 
-[node name="StockPot" type="StaticBody3D" unique_id=1054362460]
+[node name="StockPot" type="RigidBody3D" unique_id=1054362460]
+collision_layer = 4
+collision_mask = 7
+mass = 5.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1851533528]
 visibility_range_end = 30.0

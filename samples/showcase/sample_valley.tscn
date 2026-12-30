@@ -3,6 +3,7 @@
 [ext_resource type="Script" path="res://samples/showcase/lighting_rig.gd" id="1_6sdnc"]
 [ext_resource type="Resource" path="res://samples/showcase/day.tres" id="2_7bcwh"]
 [ext_resource type="ArrayMesh" path="res://samples/showcase/ground_mesh.res" id="3_7p2iw"]
+[ext_resource type="ArrayMesh" path="res://samples/showcase/paving_west_mesh.res" id="x_paving_west"]
 [ext_resource type="Shape3D" path="res://samples/showcase/ground_collision.res" id="4_j02vs"]
 [ext_resource type="Material" path="res://samples/materials/paving.tres" id="5_4gm5m"]
 [ext_resource type="PackedScene" path="res://samples/city/street_24m/street_24m.tscn" id="6_ogavh"]
@@ -230,6 +231,11 @@
 [ext_resource type="Material" path="res://samples/materials/ink_lines.tres" id="228_f1oi6"]
 [ext_resource type="PackedScene" path="res://samples/city/tower_retract/tower_far.tscn" id="228_tfar1"]
 [ext_resource type="Script" path="res://optimization/render_stats.gd" id="229_stats"]
+[ext_resource type="PackedScene" path="res://samples/city/routes/alley_vent.tscn" id="x_alley_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_louvre.tscn" id="x_vent_louvre"]
+[ext_resource type="PackedScene" path="res://samples/city/street_24m/street_24m_manhole.tscn" id="x_street_24m_manhole"]
+[ext_resource type="PackedScene" path="res://samples/city/routes/sewer_main.tscn" id="x_sewer_main"]
+[ext_resource type="PackedScene" path="res://samples/city/routes/military_bunker.tscn" id="x_military_bunker"]
 
 [sub_resource type="Sky" id="Sky_nrx10"]
 radiance_size = 2
@@ -250,12 +256,17 @@ volumetric_fog_albedo = Color(0.75, 0.72, 0.95, 1)
 volumetric_fog_length = 90.0
 volumetric_fog_ambient_inject = 0.6
 
-[sub_resource type="BoxMesh" id="BoxMesh_d4mh3"]
-material = ExtResource("5_4gm5m")
-size = Vector3(31.5, 1, 115)
+[sub_resource type="BoxShape3D" id="BoxShape3D_paving_a"]
+size = Vector3(14.65, 1, 115)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_46wvp"]
-size = Vector3(31.5, 1, 115)
+[sub_resource type="BoxShape3D" id="BoxShape3D_paving_b"]
+size = Vector3(14.5, 1, 115)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_paving_c"]
+size = Vector3(2.35, 1, 51.95)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_paving_d"]
+size = Vector3(2.35, 1, 60.75)
 
 [sub_resource type="BoxMesh" id="BoxMesh_gji75"]
 material = ExtResource("5_4gm5m")
@@ -292,7 +303,8 @@ preset = ExtResource("2_7bcwh")
 
 [node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=2038370947]
 shadow_enabled = true
-shadow_caster_mask = 4294967293
+shadow_caster_mask = 4294967289
+light_cull_mask = 4294967291
 shadow_normal_bias = 1.5
 shadow_blur = 0.6
 directional_shadow_max_distance = 140.0
@@ -313,12 +325,25 @@ shape = ExtResource("4_j02vs")
 
 [node name="PavingWest" type="MeshInstance3D" parent="Land" unique_id=1863875997]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.25, -0.35, -53.5)
-mesh = SubResource("BoxMesh_d4mh3")
+mesh = ExtResource("x_paving_west")
 
 [node name="Collision" type="StaticBody3D" parent="Land/PavingWest" unique_id=1257701020]
 
-[node name="Shape" type="CollisionShape3D" parent="Land/PavingWest/Collision" unique_id=134947010]
-shape = SubResource("BoxShape3D_46wvp")
+[node name="West" type="CollisionShape3D" parent="Land/PavingWest/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.425, 0, 0)
+shape = SubResource("BoxShape3D_paving_a")
+
+[node name="East" type="CollisionShape3D" parent="Land/PavingWest/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 0)
+shape = SubResource("BoxShape3D_paving_b")
+
+[node name="BehindLiftShaft" type="CollisionShape3D" parent="Land/PavingWest/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 0, -31.525)
+shape = SubResource("BoxShape3D_paving_c")
+
+[node name="BeforeLiftShaft" type="CollisionShape3D" parent="Land/PavingWest/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 0, 27.125)
+shape = SubResource("BoxShape3D_paving_d")
 
 [node name="PavingEast" type="MeshInstance3D" parent="Land" unique_id=84812943]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.25, -0.35, -65.5)
@@ -334,12 +359,12 @@ shape = SubResource("BoxShape3D_q4ea8")
 [node name="Street1" type="Node3D" parent="Street" unique_id=184193340 instance=ExtResource("6_ogavh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 24)
 
-[node name="Street2" type="Node3D" parent="Street" unique_id=53369803 instance=ExtResource("6_ogavh")]
+[node name="Street2" type="Node3D" parent="Street" unique_id=53369803 instance=ExtResource("x_street_24m_manhole")]
 
 [node name="Street3" type="Node3D" parent="Street" unique_id=1322594723 instance=ExtResource("6_ogavh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -24)
 
-[node name="Street4" type="Node3D" parent="Street" unique_id=1098080965 instance=ExtResource("6_ogavh")]
+[node name="Street4" type="Node3D" parent="Street" unique_id=1098080965 instance=ExtResource("x_street_24m_manhole")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -48)
 
 [node name="Street5" type="Node3D" parent="Street" unique_id=1985944638 instance=ExtResource("6_ogavh")]
@@ -1547,6 +1572,26 @@ transform = Transform3D(-0.901252, 0.0374086, -0.431677, 0, 0.996266, 0.0863353,
 fov = 74.0
 far = 900.0
 
+[node name="Vent" type="Camera3D" parent="Views"]
+transform = Transform3D(1, -0, 0, 0, 0.999978, 0.00666652, -0, -0.00666652, 0.999978, -15, 11.2, -38.5)
+fov = 72.0
+far = 900.0
+
+[node name="Sewer" type="Camera3D" parent="Views"]
+transform = Transform3D(0.830221, -0.0461207, 0.555523, 0, 0.996571, 0.0827375, -0.557434, -0.0686904, 0.827375, 1.7, -4.9, -33)
+fov = 72.0
+far = 900.0
+
+[node name="Bunker" type="Camera3D" parent="Views"]
+transform = Transform3D(-1, 0, -0, 0, 0.996073, 0.0885398, 0, 0.0885398, -0.996073, -14.83, -13.9, -46.5)
+fov = 72.0
+far = 900.0
+
+[node name="BunkerControlRoom" type="Camera3D" parent="Views"]
+transform = Transform3D(0.640184, -0.0653362, 0.765438, 0, 0.996377, 0.0850487, -0.768221, -0.0544468, 0.637865, -18.2, -13.8, -47)
+fov = 72.0
+far = 900.0
+
 [node name="Player" type="CharacterBody3D" parent="." unique_id=1508587142 instance=ExtResource("224_iej5m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0.05, 12)
 floor_max_angle = 0.83775806
@@ -1590,3 +1635,34 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
 horizontal_alignment = 2
 script = ExtResource("229_stats")
+
+[node name="SecretRoutes" type="Node3D" parent="."]
+
+[node name="AlleyVent" parent="SecretRoutes" instance=ExtResource("x_alley_vent")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -35.5)
+
+[node name="ClosedVents" type="Node3D" parent="SecretRoutes"]
+
+[node name="Apartment2Vent1" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.000001, 0.73, -109.15)
+
+[node name="Apartment3Vent2" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 0.73, -66.850006)
+
+[node name="Tower2Vent3" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 8.7300005, -61.950005)
+
+[node name="Tower2Vent4" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 11.2300005, -61.950005)
+
+[node name="Tower2Vent5" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 16.730001, -61.950005)
+
+[node name="Tower2Vent6" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 19.230001, -61.950005)
+
+[node name="SewerMain" parent="SecretRoutes" instance=ExtResource("x_sewer_main")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -38.25)
+
+[node name="MilitaryBunker" parent="SecretRoutes" instance=ExtResource("x_military_bunker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -39.9)

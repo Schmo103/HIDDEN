@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/side_table.res" id="1_hn0g6"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_86p6h"]
 size = Vector3(0.5, 0.13, 0.5)
@@ -17,7 +18,12 @@ size = Vector3(0.08, 0.39, 0.08)
 [sub_resource type="BoxShape3D" id="BoxShape3D_b27qo"]
 size = Vector3(0.08, 0.39, 0.08)
 
-[node name="SideTable" type="StaticBody3D" unique_id=1896341985]
+[node name="SideTable" type="RigidBody3D" unique_id=1896341985]
+collision_layer = 4
+collision_mask = 7
+mass = 7.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=227950376]
 visibility_range_end = 30.0

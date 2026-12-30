@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://samples/city/kit/doors/door.gd" id="1_t5hl2"]
+[ext_resource type="Script" path="res://interaction/door.gd" id="1_t5hl2"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_frame_steel.tscn" id="2_0hos4"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_leaf_front.tscn" id="3_2llx1"]
 
@@ -9,5 +9,5 @@ script = ExtResource("1_t5hl2")
 
 [node name="Frame" type="StaticBody3D" parent="." unique_id=164483056 instance=ExtResource("2_0hos4")]
 
-[node name="Leaf" type="StaticBody3D" parent="." unique_id=551105064 instance=ExtResource("3_2llx1")]
+[node name="Leaf" type="AnimatableBody3D" parent="." unique_id=551105064 instance=ExtResource("3_2llx1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.435, 0, 0)

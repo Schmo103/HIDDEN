@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/study_desk.res" id="1_2h2va"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_o3efv"]
 size = Vector3(1.3, 0.08, 0.62)
@@ -11,7 +12,12 @@ size = Vector3(0.4, 0.66, 0.58)
 [sub_resource type="BoxShape3D" id="BoxShape3D_nnvkg"]
 size = Vector3(0.04, 0.66, 0.58)
 
-[node name="StudyDesk" type="StaticBody3D" unique_id=1219138011]
+[node name="StudyDesk" type="RigidBody3D" unique_id=1219138011]
+collision_layer = 4
+collision_mask = 7
+mass = 30.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1213331216]
 visibility_range_end = 41.0

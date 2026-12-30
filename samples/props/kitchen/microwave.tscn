@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/microwave.res" id="1_rqj21"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_v3anc"]
 size = Vector3(0.5, 0.28000003, 0.403)
 
-[node name="Microwave" type="StaticBody3D" unique_id=1783704811]
+[node name="Microwave" type="RigidBody3D" unique_id=1783704811]
+collision_layer = 4
+collision_mask = 7
+mass = 12.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=821619885]
 visibility_range_end = 28.0

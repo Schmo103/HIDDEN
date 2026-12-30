@@ -1,11 +1,20 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/canteen_bench.res" id="1_wd8to"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rytbv"]
 size = Vector3(2.3, 0.1, 0.34)
 
-[node name="CanteenBench" type="StaticBody3D" unique_id=755704035]
+[sub_resource type="BoxShape3D" id="BoxShape3D_legs"]
+size = Vector3(0.06, 0.36, 0.28)
+
+[node name="CanteenBench" type="RigidBody3D" unique_id=755704035]
+collision_layer = 4
+collision_mask = 7
+mass = 16.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=501100818]
 visibility_range_end = 51.0
@@ -14,3 +23,11 @@ mesh = ExtResource("1_wd8to")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=2020089994]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.41, 0)
 shape = SubResource("BoxShape3D_rytbv")
+
+[node name="LegsLeft" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 0.18, 0)
+shape = SubResource("BoxShape3D_legs")
+
+[node name="LegsRight" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, 0.18, 0)
+shape = SubResource("BoxShape3D_legs")

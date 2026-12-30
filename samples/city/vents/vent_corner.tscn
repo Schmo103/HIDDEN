@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_corner.res" id="1_3m3os"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xfnln"]
+size = Vector3(0.05, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3orah"]
+size = Vector3(1, 0.05, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xgc4l"]
+size = Vector3(1, 0.05, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ygdv3"]
+size = Vector3(1, 1, 0.05)
+
+[node name="VentCorner" type="StaticBody3D" unique_id=1392300422]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2070552670]
+visibility_range_end = 60.0
+mesh = ExtResource("1_3m3os")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=21230390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0, 0)
+shape = SubResource("BoxShape3D_xfnln")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1520653653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.475, 0)
+shape = SubResource("BoxShape3D_3orah")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1469585375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0)
+shape = SubResource("BoxShape3D_xgc4l")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=793272880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.475)
+shape = SubResource("BoxShape3D_ygdv3")

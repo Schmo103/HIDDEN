@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_duct_1m.res" id="1_i5wyo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xp1ie"]
+size = Vector3(0.05, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b7uut"]
+size = Vector3(1, 0.05, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iw7qv"]
+size = Vector3(0.05, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ti3l4"]
+size = Vector3(1, 0.05, 1)
+
+[node name="VentDuct1m" type="StaticBody3D" unique_id=966022515]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1564065700]
+visibility_range_end = 60.0
+mesh = ExtResource("1_i5wyo")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1197699060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.475, 0, -0.5)
+shape = SubResource("BoxShape3D_xp1ie")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1642897926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.475, -0.5)
+shape = SubResource("BoxShape3D_b7uut")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=48168940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0, -0.5)
+shape = SubResource("BoxShape3D_iw7qv")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=349560287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, -0.5)
+shape = SubResource("BoxShape3D_ti3l4")

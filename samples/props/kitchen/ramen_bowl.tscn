@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/ramen_bowl.res" id="1_celdl"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_un1j4"]
 size = Vector3(0.25111774, 0.10445875, 0.24013825)
 
-[node name="RamenBowl" type="StaticBody3D" unique_id=1055489278]
+[node name="RamenBowl" type="RigidBody3D" unique_id=1055489278]
+collision_layer = 4
+collision_mask = 7
+mass = 0.5
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=260773705]
 cast_shadow = 0

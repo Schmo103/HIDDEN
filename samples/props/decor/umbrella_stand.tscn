@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/umbrella_stand.res" id="1_jdgwa"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_f64uo"]
 size = Vector3(0.254, 0.86889124, 0.25014117)
 
-[node name="UmbrellaStand" type="StaticBody3D" unique_id=468093845]
+[node name="UmbrellaStand" type="RigidBody3D" unique_id=468093845]
+collision_layer = 4
+collision_mask = 7
+mass = 3.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=2046679228]
 visibility_range_end = 31.0

@@ -53,6 +53,7 @@ extends Node3D
 const SKULL_HIDDEN_DEPTH := 0.2
 const CHATTER_ANGLE := deg_to_rad(5.0)
 const BREATHS_PER_SECOND := 0.45
+const GROUND_LAYER := 1
 
 @onready var body: Node3D = $Body
 @onready var head: Node3D = $Body/Head
@@ -235,8 +236,6 @@ func _ground_below(point: Vector3) -> Vector3:
 		Vector3(point.x, global_position.y + 1.5, point.z),
 		Vector3(point.x, global_position.y - 3.0, point.z),
 	)
-	query.exclude = [collision.get_rid()]
-	if target is CollisionObject3D:
-		query.exclude += [target.get_rid()]
+	query.collision_mask = GROUND_LAYER
 	var hit := get_world_3d().direct_space_state.intersect_ray(query)
 	return hit.position if hit else Vector3(point.x, global_position.y, point.z)

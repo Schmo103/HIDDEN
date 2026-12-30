@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/television.res" id="1_65ctv"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tsma4"]
 size = Vector3(0.86, 0.68, 0.32)
 
-[node name="Television" type="StaticBody3D" unique_id=1728813652]
+[node name="Television" type="RigidBody3D" unique_id=1728813652]
+collision_layer = 4
+collision_mask = 7
+mass = 22.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1712333047]
 visibility_range_end = 37.0

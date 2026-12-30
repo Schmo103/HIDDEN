@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/oil_drum_yellow.res" id="1_g0ht3"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_3otbf"]
 size = Vector3(0.586, 0.9, 0.5817274)
 
-[node name="OilDrumYellow" type="StaticBody3D" unique_id=336274424]
+[node name="OilDrumYellow" type="RigidBody3D" unique_id=336274424]
+collision_layer = 4
+collision_mask = 7
+mass = 35.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=460353069]
 visibility_range_end = 35.0

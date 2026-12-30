@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/cooking_pot.res" id="1_scgve"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_m8tcy"]
 size = Vector3(0.32004762, 0.188, 0.24943501)
 
-[node name="CookingPot" type="StaticBody3D" unique_id=163140374]
+[node name="CookingPot" type="RigidBody3D" unique_id=163140374]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=873116351]
 cast_shadow = 0

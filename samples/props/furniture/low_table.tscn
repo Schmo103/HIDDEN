@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/low_table.res" id="1_4ggyb"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bv40x"]
 size = Vector3(1.3, 0.13, 0.8)
@@ -17,7 +18,12 @@ size = Vector3(0.08, 0.23, 0.08)
 [sub_resource type="BoxShape3D" id="BoxShape3D_bj241"]
 size = Vector3(0.08, 0.23, 0.08)
 
-[node name="LowTable" type="StaticBody3D" unique_id=1575222087]
+[node name="LowTable" type="RigidBody3D" unique_id=1575222087]
+collision_layer = 4
+collision_mask = 7
+mass = 14.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=540053265]
 visibility_range_end = 40.0

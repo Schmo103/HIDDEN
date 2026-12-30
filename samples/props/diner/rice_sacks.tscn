@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/rice_sacks.res" id="1_wpbp1"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_yklih"]
 size = Vector3(1.05, 0.38, 0.72)
 
-[node name="RiceSacks" type="StaticBody3D" unique_id=933309867]
+[node name="RiceSacks" type="RigidBody3D" unique_id=933309867]
+collision_layer = 4
+collision_mask = 7
+mass = 60.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=2027714370]
 visibility_range_end = 37.0

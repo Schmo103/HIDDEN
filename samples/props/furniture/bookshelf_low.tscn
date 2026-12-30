@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/bookshelf_low.res" id="1_6v64f"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_at76y"]
 size = Vector3(1.2, 0.86, 0.34)
 
-[node name="BookshelfLow" type="StaticBody3D" unique_id=950856180]
+[node name="BookshelfLow" type="RigidBody3D" unique_id=950856180]
+collision_layer = 4
+collision_mask = 7
+mass = 30.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=201295891]
 visibility_range_end = 39.0

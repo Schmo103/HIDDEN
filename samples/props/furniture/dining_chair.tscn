@@ -1,16 +1,29 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/dining_chair.res" id="1_stgof"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8f1wi"]
-size = Vector3(0.45, 0.91085356, 0.46960372)
+size = Vector3(0.45, 0.46, 0.46)
 
-[node name="DiningChair" type="StaticBody3D" unique_id=1644649969]
+[sub_resource type="BoxShape3D" id="BoxShape3D_back"]
+size = Vector3(0.45, 0.45, 0.06)
+
+[node name="DiningChair" type="RigidBody3D" unique_id=1644649969]
+collision_layer = 4
+collision_mask = 7
+mass = 5.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1174678378]
 visibility_range_end = 34.0
 mesh = ExtResource("1_stgof")
 
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1075879656]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45542678, -0.019801855)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, -0.02)
 shape = SubResource("BoxShape3D_8f1wi")
+
+[node name="Shape2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.685, -0.22)
+shape = SubResource("BoxShape3D_back")

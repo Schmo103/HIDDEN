@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_louvre.res" id="1_7lc1w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_trm4l"]
+size = Vector3(1.12, 1.12, 0.05)
+
+[node name="VentLouvre" type="StaticBody3D" unique_id=1557587584]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1528480098]
+visibility_range_end = 60.0
+mesh = ExtResource("1_7lc1w")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=382470236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.025)
+shape = SubResource("BoxShape3D_trm4l")

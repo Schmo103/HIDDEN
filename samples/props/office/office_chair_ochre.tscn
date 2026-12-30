@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/office_chair_ochre.res" id="1_66j6m"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_f61fg"]
 size = Vector3(0.56, 0.5, 0.56)
@@ -8,7 +9,12 @@ size = Vector3(0.56, 0.5, 0.56)
 [sub_resource type="BoxShape3D" id="BoxShape3D_0k2ca"]
 size = Vector3(0.46, 0.58, 0.12)
 
-[node name="OfficeChairOchre" type="StaticBody3D" unique_id=1066697223]
+[node name="OfficeChairOchre" type="RigidBody3D" unique_id=1066697223]
+collision_layer = 4
+collision_mask = 7
+mass = 11.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=2012537049]
 visibility_range_end = 39.0

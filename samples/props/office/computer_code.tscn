@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/computer_code.res" id="1_bqigw"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n0sxu"]
 size = Vector3(0.42, 0.48, 0.42)
 
-[node name="ComputerCode" type="StaticBody3D" unique_id=956459762]
+[node name="ComputerCode" type="RigidBody3D" unique_id=956459762]
+collision_layer = 4
+collision_mask = 7
+mass = 12.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=927980694]
 visibility_range_end = 32.0

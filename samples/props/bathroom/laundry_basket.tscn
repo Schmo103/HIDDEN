@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/laundry_basket.res" id="1_4afwa"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uwhgg"]
 size = Vector3(0.53, 0.5731313, 0.53)
 
-[node name="LaundryBasket" type="StaticBody3D" unique_id=756444831]
+[node name="LaundryBasket" type="RigidBody3D" unique_id=756444831]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=792897823]
 visibility_range_end = 31.0

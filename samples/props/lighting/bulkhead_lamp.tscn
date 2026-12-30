@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lighting/meshes/bulkhead_lamp.res" id="1_bc0ay"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_si8vj"]
+size = Vector3(0.26, 0.26, 0.15)
+
+[node name="BulkheadLamp" type="StaticBody3D" unique_id=475932588]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=57143586]
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = ExtResource("1_bc0ay")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=108830930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.075)
+shape = SubResource("BoxShape3D_si8vj")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=331948500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.4)
+light_color = Color(1, 0.82, 0.56, 1)
+light_energy = 1.5
+distance_fade_enabled = true
+distance_fade_begin = 34.0
+distance_fade_length = 8.0
+omni_range = 4.6
+omni_attenuation = 0.8

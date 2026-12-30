@@ -1,0 +1,86 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/bunker/meshes/bunker_hatch.res" id="1_mg5w0"]
+[ext_resource type="Shape3D" path="res://samples/city/bunker/meshes/bunker_hatch_collision.res" id="2_ebevb"]
+[ext_resource type="Script" path="res://interaction/ladder.gd" id="3_fsffe"]
+[ext_resource type="Script" path="res://interaction/door.gd" id="4_8fku6"]
+[ext_resource type="ArrayMesh" path="res://samples/city/bunker/meshes/bunker_hatch_lid.res" id="5_byh45"]
+[ext_resource type="Script" path="res://interaction/interactable.gd" id="6_x1qyf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vrx7j"]
+size = Vector3(1.06, 0.08, 0.099999964)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sttjh"]
+size = Vector3(0.099999964, 0.08, 0.86)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n67ij"]
+size = Vector3(1.06, 0.08, 0.099999964)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dmcuj"]
+size = Vector3(0.099999964, 0.08, 0.86)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wwws5"]
+size = Vector3(0.9, 1.2, 0.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_62tli"]
+size = Vector3(0.9, 0.06, 0.92)
+
+[node name="BunkerHatch" type="StaticBody3D" unique_id=1029646970]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1661424706]
+layers = 4
+mesh = ExtResource("1_mg5w0")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=511947752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -0.48)
+shape = SubResource("BoxShape3D_vrx7j")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1480113434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.48, 0.02, 0)
+shape = SubResource("BoxShape3D_sttjh")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1826064322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0.48)
+shape = SubResource("BoxShape3D_n67ij")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1339351814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 0.02, 0)
+shape = SubResource("BoxShape3D_dmcuj")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1590960337]
+shape = ExtResource("2_ebevb")
+
+[node name="Ladder" type="Area3D" parent="." unique_id=1267998128]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.4, 0)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("3_fsffe")
+
+[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=27969168]
+shape = SubResource("BoxShape3D_wwws5")
+
+[node name="Lid" type="Node3D" parent="." unique_id=1169947909]
+script = ExtResource("4_8fku6")
+swing = 105.0
+hinge = Vector3(0, 0, 1)
+both_ways = false
+label = "hatch"
+seconds_to_open = 1.0
+
+[node name="Leaf" type="AnimatableBody3D" parent="Lid" unique_id=344425039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, 0)
+sync_to_physics = false
+
+[node name="Model" type="MeshInstance3D" parent="Lid/Leaf" unique_id=1448833410]
+layers = 4
+visibility_range_end = 60.0
+mesh = ExtResource("5_byh45")
+
+[node name="Shape1" type="CollisionShape3D" parent="Lid/Leaf" unique_id=326555229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 0.075, 0)
+shape = SubResource("BoxShape3D_62tli")
+
+[node name="Interactable" type="Node" parent="Lid/Leaf" unique_id=627909926]
+script = ExtResource("6_x1qyf")
+prompt = "Open hatch"

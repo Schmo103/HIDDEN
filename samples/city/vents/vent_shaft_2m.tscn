@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_shaft_2m.res" id="1_pwij2"]
+[ext_resource type="Script" path="res://interaction/ladder.gd" id="2_6yf7d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ului"]
+size = Vector3(0.88, 2, 0.88)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pjoyn"]
+size = Vector3(0.05, 2, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2j835"]
+size = Vector3(1, 2, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3y08w"]
+size = Vector3(0.05, 2, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sdti1"]
+size = Vector3(1, 2, 0.05)
+
+[node name="VentShaft2m" type="StaticBody3D" unique_id=1989410994]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=195463229]
+visibility_range_end = 60.0
+mesh = ExtResource("1_pwij2")
+
+[node name="Ladder" type="Area3D" parent="." unique_id=1411101858]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("2_6yf7d")
+
+[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=1609918504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_1ului")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=440886885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.475, 1, 0)
+shape = SubResource("BoxShape3D_pjoyn")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1930335728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -0.475)
+shape = SubResource("BoxShape3D_2j835")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1817978755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1, 0)
+shape = SubResource("BoxShape3D_3y08w")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1413335127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.475)
+shape = SubResource("BoxShape3D_sdti1")

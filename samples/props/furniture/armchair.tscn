@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/armchair.res" id="1_0vyxu"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_t5hoj"]
 size = Vector3(1, 0.44, 0.9)
@@ -8,7 +9,12 @@ size = Vector3(1, 0.44, 0.9)
 [sub_resource type="BoxShape3D" id="BoxShape3D_o1bbx"]
 size = Vector3(1, 0.42, 0.26)
 
-[node name="Armchair" type="StaticBody3D" unique_id=889571172]
+[node name="Armchair" type="RigidBody3D" unique_id=889571172]
+collision_layer = 4
+collision_mask = 7
+mass = 28.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1695816277]
 visibility_range_end = 41.0

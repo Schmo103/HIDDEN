@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://samples/materials/sewer_water.gdshader" id="1_water"]
+[ext_resource type="Texture2D" path="res://samples/materials/textures/concrete_albedo.png" id="2_streaks"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_water")
+shader_parameter/streaks = ExtResource("2_streaks")
+shader_parameter/highlight = 0.6
