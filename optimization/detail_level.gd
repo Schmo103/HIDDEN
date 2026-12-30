@@ -1,7 +1,7 @@
 class_name DetailLevel
 extends Resource
 ## How far away one kind of thing stays visible. Shared by every DetailGroup that uses it,
-## so changing furniture.tres changes all the furniture in the game.
+## so changing building.tres changes every building in the game.
 
 ## Nothing in the group is drawn beyond this distance from the camera.
 @export_range(1.0, 1000.0, 1.0, "or_greater", "suffix:m") var view_distance := 60.0:

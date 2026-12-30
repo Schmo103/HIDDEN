@@ -4,4 +4,4 @@
 
 [resource]
 script = ExtResource("1_kueu6")
-view_distance = 50.0
+view_distance = 70.0

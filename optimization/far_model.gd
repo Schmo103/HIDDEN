@@ -20,7 +20,7 @@ const EYES_PER_RING := 12
 const SURFACE_GAP := 0.004
 
 
-## Bakes, then saves the mesh beside the building's scene. The editor pauses for up to a minute.
+## Bakes, then saves the mesh beside the building's scene. A big building pauses the editor for a few minutes.
 func bake_and_save() -> void:
 	bake()
 	var path := owner.scene_file_path.get_basename() + "_far_mesh.res"

@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://samples/city/tower_retract/meshes/tower_far.res" id="1_vd7bf"]
+[ext_resource type="ArrayMesh" path="res://samples/city/tower_retract/tower_retract_far_mesh.res" id="1_vd7bf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_v0nnl"]
 size = Vector3(35, 58.4, 27)
@@ -14,6 +14,7 @@ size = Vector3(31.5, 55.5, 23.5)
 [node name="TowerFar" type="StaticBody3D" unique_id=1769218131]
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1717196547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 12)
 mesh = ExtResource("1_vd7bf")
 
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1067625712]
