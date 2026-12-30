@@ -25,3 +25,5 @@ Walls and floors follow the rules in [optimization](../optimization/README.md): 
 occluders, and buildings saved to the library get their far model.
 
 `land/land.gdshader` is Terrain3D's shader with the painted light of the game.
+Terrain3D itself is in `addons/terrain_3d` (version 1.1.0, MIT license), with only the Windows and Linux
+files kept. Its own editor panel is switched off, because the map editor takes its place.

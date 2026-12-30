@@ -21,6 +21,9 @@ const CLEAR_MARGIN := 1.5
 ## Growing a whole map spreads small plants thinner instead of making more than this.
 const MOST_GROWN := 150000
 
+## The map editor reads this to know which plants to write when the map is saved.
+var has_unsaved_changes := false
+
 var _chunk_nodes: Dictionary[Vector2i, Array] = {}
 ## One plant, kept outside the scene, to copy meshes and shapes from.
 var _model: Node3D
@@ -30,6 +33,7 @@ func _ready() -> void:
 	if placements == null:
 		placements = PlantPlacements.new()
 	rebuild_all()
+	has_unsaved_changes = false
 
 
 func _notification(what: int) -> void:
@@ -38,6 +42,7 @@ func _notification(what: int) -> void:
 
 
 func rebuild_all() -> void:
+	has_unsaved_changes = true
 	_read_scene()
 	for chunk: Vector2i in _chunk_nodes.keys():
 		_remove_chunk(chunk)
@@ -51,6 +56,7 @@ func rebuild_chunks(chunks: Array[Vector2i]) -> void:
 
 
 func rebuild_chunk(chunk: Vector2i) -> void:
+	has_unsaved_changes = true
 	_remove_chunk(chunk)
 	var plants := placements.chunks.get(chunk, PackedFloat32Array()) as PackedFloat32Array
 	if plants.is_empty() or kind == null:

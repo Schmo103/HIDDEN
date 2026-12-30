@@ -258,8 +258,10 @@ func _open_land(piece: Node3D, place: Transform3D) -> void:
 	collar.edge = concrete
 	collar.ceiling = concrete
 	collar.holes = [Rect2(box.position.x - open.position.x, box.position.z - open.position.y, box.size.x, box.size.z)]
-	session.add_node(session.layer("Tunnels"), collar, Transform3D(Basis.IDENTITY,
-		Vector3(open.position.x, maxf(height + 0.03, box.end.y - 0.01), open.position.y)))
+	var corner := Vector3(open.position.x, maxf(height + 0.03, box.end.y - 0.01), open.position.y)
+	session.add_node(session.layer("Tunnels"), collar, Transform3D(Basis.IDENTITY, corner))
+	session.clear_plants_under_box(
+		AABB(Vector3.ZERO, Vector3(open.size.x, 1.0, open.size.y)), Transform3D(Basis.IDENTITY, corner))
 
 
 ## A manhole in a road or a floor needs no concrete of its own.

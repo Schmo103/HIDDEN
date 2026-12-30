@@ -24,7 +24,6 @@ func _enter_tree() -> void:
 	add_dock(_editor_dock)
 
 	scene_changed.connect(_session.open_scene)
-	scene_saved.connect(_session.save_plants)
 	_session.open_scene(EditorInterface.get_edited_scene_root())
 	set_input_event_forwarding_always_enabled()
 
@@ -35,9 +34,10 @@ func _exit_tree() -> void:
 	_editor_dock.queue_free()
 
 
-## Before the scene is saved: nothing that a tool hides may stay hidden in the file.
+## Godot calls this before it saves. Nothing that a tool hides may stay hidden in the file.
 func _apply_changes() -> void:
 	_session.show_hidden()
+	_session.save_plants()
 
 
 func _forward_3d_gui_input(camera: Camera3D, event: InputEvent) -> int:

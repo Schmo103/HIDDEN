@@ -1,9 +1,9 @@
-[gd_resource type="Resource" script_class="RoadStyle" format=3]
+[gd_resource type="Resource" script_class="RoadStyle" format=3 uid="uid://cso7laapk4o21"]
 
 [ext_resource type="Material" path="res://samples/materials/interior/plastic.tres" id="1_y4vln"]
-[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_alp26"]
+[ext_resource type="Script" uid="uid://cb4kdbkt0sle0" path="res://map/buildings/finish.gd" id="2_alp26"]
 [ext_resource type="Resource" path="res://map/buildings/finishes/floors/concrete.tres" id="3_epfqd"]
-[ext_resource type="Script" path="res://map/roads/road_style.gd" id="4_2ybd1"]
+[ext_resource type="Script" uid="uid://bv12ys5bbvmqx" path="res://map/roads/road_style.gd" id="4_2ybd1"]
 [ext_resource type="Material" path="res://samples/materials/asphalt.tres" id="5_0cra8"]
 
 [sub_resource type="Resource" id="Resource_mh516"]

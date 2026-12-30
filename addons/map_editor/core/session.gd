@@ -61,6 +61,9 @@ func choose_tool(next: MapTool) -> void:
 	if tool:
 		_make_preview()
 		tool.enter()
+		if map:
+			# The arrows of a selected node would be in the way.
+			EditorInterface.get_selection().clear()
 	tool_changed.emit(tool)
 	update_hint()
 
@@ -207,21 +210,20 @@ func plant_layer(kind: PlantKind) -> PlantLayer:
 	return fresh
 
 
-## Writes the plants beside the map whenever the map is saved.
-func save_plants(scene_path: String) -> void:
-	if map == null or map.scene_file_path != scene_path:
-		return
-	var folder := scene_path.get_base_dir().path_join(PLANTS_FOLDER)
-	var is_new := false
-	for plants in plant_layers():
-		var path := folder.path_join(plants.name.to_snake_case() + ".res")
-		DirAccess.make_dir_recursive_absolute(folder)
-		is_new = is_new or plants.placements.resource_path != path
-		ResourceSaver.save(plants.placements, path, ResourceSaver.FLAG_COMPRESS)
-		plants.placements.take_over_path(path)
-	if is_new:
-		# The scene was written before the plants had a file. Save it again so that it points there.
-		EditorInterface.save_scene.call_deferred()
+## Writes the plants of every open map beside its scene, just before the scenes are saved.
+func save_plants() -> void:
+	for scene_root in EditorInterface.get_open_scene_roots():
+		if not scene_root is GameMap or scene_root.scene_file_path.is_empty():
+			continue
+		var folder := scene_root.scene_file_path.get_base_dir().path_join(PLANTS_FOLDER)
+		for layer: PlantLayer in scene_root.find_child("Plants", false).find_children("*", "PlantLayer", false, false):
+			if not layer.has_unsaved_changes:
+				continue
+			DirAccess.make_dir_recursive_absolute(folder)
+			var path := folder.path_join(layer.name.to_snake_case() + ".res")
+			ResourceSaver.save(layer.placements, path, ResourceSaver.FLAG_COMPRESS)
+			layer.placements.take_over_path(path)
+			layer.has_unsaved_changes = false
 
 
 func plant_layers() -> Array[PlantLayer]:
@@ -287,7 +289,9 @@ func _clear_plants(area: AABB, is_inside: Callable) -> void:
 ## Boxes around everything that plants should not grow through.
 func built_places() -> Array[AABB]:
 	var places: Array[AABB] = []
-	for part: Node3D in map.buildings.get_children().filter(func(node: Node) -> bool: return node is Node3D):
+	# Of the tunnels, only the concrete around a manhole comes up to the land.
+	var parts := map.buildings.get_children() + map.tunnels.find_children("*", "MapSlab", false, false)
+	for part: Node3D in parts:
 		places.append(part.global_transform * MeshBounds.of(part))
 	for road: MapRoad in map.roads.find_children("*", "MapRoad", true, false):
 		# One box around a bend would keep half the forest away, so roads count piece by piece.
