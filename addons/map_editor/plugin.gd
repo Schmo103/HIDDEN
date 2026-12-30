@@ -7,9 +7,11 @@ const DOCK_SCENE := preload("dock/map_dock.tscn")
 var _session: MapSession
 var _dock: MapDock
 var _editor_dock: EditorDock
+var _quiet_buildings := QuietBuildings.new()
 
 
 func _enter_tree() -> void:
+	add_node_3d_gizmo_plugin(_quiet_buildings)
 	_session = MapSession.new()
 	_session.name = "MapSession"
 	_session.setup(get_undo_redo())
@@ -29,6 +31,7 @@ func _enter_tree() -> void:
 
 
 func _exit_tree() -> void:
+	remove_node_3d_gizmo_plugin(_quiet_buildings)
 	_session.choose_tool(null)
 	remove_dock(_editor_dock)
 	_editor_dock.queue_free()

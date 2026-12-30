@@ -11,6 +11,10 @@ it in the Inspector. Ctrl+Z undoes every step.
 3. Move the camera with the right mouse button as always. Esc puts the tool away.
 4. Press F6 to walk through the map from its `PlayerStart`.
 
+**Open** works on every map, and on `samples/showcase/sample_valley.tscn`, the demo map with every asset.
+Buildings placed in a map show no outlines of the collision and lamps inside them, because thousands of
+those made the editor slow. Open the building's own scene to see them.
+
 | Tool | What it does |
 | --- | --- |
 | Land | Raise, lower, smooth, flatten, ramps, paint, holes, and more or less land |
@@ -42,7 +46,7 @@ on its middle line, at one end or in the centre of a junction.
 ## How it is built
 
 - `core/` is shared by all tools: the session (scene, undo, layers), mouse picking, the preview, and the
-  bridge to Terrain3D.
+  bridge to Terrain3D. `quiet_buildings.gd` keeps outlines out of placed buildings.
 - `tools/` has one script for each tool. A tool only gets the mouse and the keys.
 - `dock/` is the panel, made of scenes: one page for each tool in `dock/pages/`.
 

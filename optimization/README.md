@@ -25,6 +25,12 @@ collision or gameplay, so anything hidden can still be walked on, opened or dest
 - **To check a building's occluders:** add an `OccluderCheck` node to it and press **Check**. It lists
   boxes that stick out of their wall, which make things vanish. Remove the node afterwards.
 
+## In the editor
+
+Placed buildings swap to their far model and drop indoor shadows in the editor too, so big maps stay
+quick to work on. The scene that is open shows everything, and none of it is ever saved.
+`PlacedScene` tells the two apart.
+
 ## Things that change during the game
 
 - Nodes added to a building join its `DetailGroup` by themselves.

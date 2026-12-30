@@ -21,6 +21,8 @@ var land_editor: LandEditor
 var _is_pressed := false
 var _hidden: Array[Node3D] = []
 var _pointer := MapPointer.new()
+var _boxes: Dictionary[Node3D, AABB] = {}
+var _boxes_version := 0
 
 
 func setup(undo_manager: EditorUndoRedoManager) -> void:
@@ -43,6 +45,8 @@ func open_scene(scene_root: Node) -> void:
 	choose_tool(null)
 	_remove_preview()
 	picker.forget()
+	PieceEnds.forget()
+	_boxes.clear()
 	root = scene_root as Node3D
 	map = scene_root as GameMap
 	if map:
@@ -292,7 +296,7 @@ func built_places() -> Array[AABB]:
 	# Of the tunnels, only the concrete around a manhole comes up to the land.
 	var parts := map.buildings.get_children() + map.tunnels.find_children("*", "MapSlab", false, false)
 	for part: Node3D in parts:
-		places.append(part.global_transform * MeshBounds.of(part))
+		places.append(part.global_transform * box_of(part))
 	for road: MapRoad in map.roads.find_children("*", "MapRoad", true, false):
 		# One box around a bend would keep half the forest away, so roads count piece by piece.
 		for section in road.placed_sections():
@@ -309,6 +313,18 @@ func piece_at(node: Node) -> Node3D:
 			return node
 		node = node.get_parent()
 	return null
+
+
+## The box around a placed piece, in its own space. Measuring a big building takes as long as drawing
+## a frame, so boxes are kept until something in the scene changes.
+func box_of(piece: Node3D) -> AABB:
+	var version := undo.get_history_undo_redo(undo.get_object_history_id(root)).get_version()
+	if version != _boxes_version:
+		_boxes.clear()
+		_boxes_version = version
+	if not _boxes.has(piece):
+		_boxes[piece] = MeshBounds.of(piece)
+	return _boxes[piece]
 
 
 func _is_piece(node: Node) -> bool:
