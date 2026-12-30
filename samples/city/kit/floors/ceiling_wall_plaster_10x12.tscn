@@ -2,15 +2,8 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/ceiling_wall_plaster_10x12.res" id="1_a10r7"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_a10r7"]
-size = Vector3(10, 0.05, 12)
+[node name="CeilingWallPlaster10x12" type="Node3D" unique_id=990905011]
 
-[node name="CeilingWallPlaster10x12" type="StaticBody3D" unique_id=1986010224]
-
-[node name="Model" type="MeshInstance3D" parent="." unique_id=382757454]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=158938965]
 visibility_range_end = 85.0
 mesh = ExtResource("1_a10r7")
-
-[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1759633227]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.025, -6)
-shape = SubResource("BoxShape3D_a10r7")

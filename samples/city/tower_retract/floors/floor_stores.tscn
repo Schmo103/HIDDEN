@@ -2,9 +2,9 @@
 
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_concrete_32x12.tscn" id="1_te820"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_concrete_10x12.tscn" id="3_iqp7o"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_10x12.tscn" id="4_n16ab"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_concrete_10x12.tscn" id="4_n16ab"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_concrete_12x4.tscn" id="5_juo50"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_12x4.tscn" id="6_ei4jp"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_concrete_12x4.tscn" id="6_ei4jp"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_window.tscn" id="7_jo84v"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_window_b.tscn" id="8_n0nwx"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_window_c.tscn" id="9_23imi"]
@@ -56,7 +56,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_half.tscn" id="x_vent_duct_half"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop.tscn" id="x_vent_drop"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop_end.tscn" id="x_vent_drop_end"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_32x12_vents.tscn" id="x_ceiling_wall_plaster_32x12_vents"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_concrete_32x12_vents.tscn" id="x_ceiling_concrete_32x12_vents"]
 
 [node name="FloorStores" type="Node3D" unique_id=1285161118]
 script = ExtResource("900_indoor")
@@ -65,25 +65,25 @@ script = ExtResource("900_indoor")
 
 [node name="FloorConcrete32x12" parent="Walls" unique_id=497359443 instance=ExtResource("1_te820")]
 
-[node name="CeilingWallPlaster32x12" parent="Walls" unique_id=1937542569 instance=ExtResource("x_ceiling_wall_plaster_32x12_vents")]
+[node name="CeilingConcrete32x12" parent="Walls" unique_id=1937542569 instance=ExtResource("x_ceiling_concrete_32x12_vents")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.65, 0)
 
 [node name="FloorConcrete10x12" parent="Walls" unique_id=989943806 instance=ExtResource("3_iqp7o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12)
 
-[node name="CeilingWallPlaster10x12" parent="Walls" unique_id=990905011 instance=ExtResource("4_n16ab")]
+[node name="CeilingConcrete10x12" parent="Walls" unique_id=990905011 instance=ExtResource("4_n16ab")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.65, -12)
 
 [node name="FloorConcrete10x122" parent="Walls" unique_id=1828865959 instance=ExtResource("3_iqp7o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, -12)
 
-[node name="CeilingWallPlaster10x122" parent="Walls" unique_id=1533839831 instance=ExtResource("4_n16ab")]
+[node name="CeilingConcrete10x122" parent="Walls" unique_id=1533839831 instance=ExtResource("4_n16ab")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 3.65, -12)
 
 [node name="FloorConcrete12x4" parent="Walls" unique_id=1463524095 instance=ExtResource("5_juo50")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -20)
 
-[node name="CeilingWallPlaster12x4" parent="Walls" unique_id=948752389 instance=ExtResource("6_ei4jp")]
+[node name="CeilingConcrete12x4" parent="Walls" unique_id=948752389 instance=ExtResource("6_ei4jp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 3.65, -20)
 
 [node name="WallConcrete4mWindow" parent="Walls" unique_id=379165865 instance=ExtResource("7_jo84v")]
