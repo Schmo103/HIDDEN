@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/sign_shelter.res" id="1_qj5ty"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qxcpu"]
+size = Vector3(7.6, 1.95, 0.24201)
+
+[node name="SignShelter" type="StaticBody3D" unique_id=1389441290]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1302308234]
+visibility_range_end = 60.0
+mesh = ExtResource("1_qj5ty")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2102631862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.975, 0.121005)
+shape = SubResource("BoxShape3D_qxcpu")

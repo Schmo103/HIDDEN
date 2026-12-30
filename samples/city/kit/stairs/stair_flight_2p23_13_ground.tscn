@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/stairs/meshes/stair_flight_2p23_13_ground.res" id="1_2uvqx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cxaqg"]
+size = Vector3(1.75, 0.2, 4.2661724)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4khia"]
+size = Vector3(0.04, 0.8, 4.166172)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ehkpy"]
+size = Vector3(0.04, 0.8, 4.166172)
+
+[node name="StairFlight2p2313Ground" type="StaticBody3D" unique_id=439351996]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=509561865]
+mesh = ExtResource("1_2uvqx")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=751834500]
+transform = Transform3D(1, 0, 0, 0, 0.85322386, -0.5215448, 0, 0.5215448, 0.85322386, 0, 1.0271776, -1.8721545)
+shape = SubResource("BoxShape3D_cxaqg")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=782951477]
+transform = Transform3D(1, 0, 0, 0, 0.85322386, -0.5215448, 0, 0.5215448, 0.85322386, -0.825, 1.6625, -1.82)
+shape = SubResource("BoxShape3D_4khia")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=252740633]
+transform = Transform3D(1, 0, 0, 0, 0.85322386, -0.5215448, 0, 0.5215448, 0.85322386, 0.825, 1.6625, -1.82)
+shape = SubResource("BoxShape3D_ehkpy")

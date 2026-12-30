@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_plaster_6m.res" id="1_fhjxa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fe4lj"]
+size = Vector3(5.7, 3.2, 0.15)
+
+[node name="WallPlaster6m" type="StaticBody3D" unique_id=1286351227]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=776207827]
+visibility_range_end = 85.0
+mesh = ExtResource("1_fhjxa")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1364994830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85, 1.6, 0.075)
+shape = SubResource("BoxShape3D_fe4lj")

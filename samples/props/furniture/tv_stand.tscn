@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/tv_stand.res" id="1_3n0v2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pemmi"]
+size = Vector3(1.7, 0.52, 0.45)
+
+[node name="TvStand" type="StaticBody3D" unique_id=199003526]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=49569364]
+visibility_range_end = 44.0
+mesh = ExtResource("1_3n0v2")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1303144917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26, 0)
+shape = SubResource("BoxShape3D_pemmi")

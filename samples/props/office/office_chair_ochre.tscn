@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/office_chair_ochre.res" id="1_66j6m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f61fg"]
+size = Vector3(0.56, 0.5, 0.56)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0k2ca"]
+size = Vector3(0.46, 0.58, 0.12)
+
+[node name="OfficeChairOchre" type="StaticBody3D" unique_id=1066697223]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2012537049]
+visibility_range_end = 39.0
+mesh = ExtResource("1_66j6m")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=649825515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.02)
+shape = SubResource("BoxShape3D_f61fg")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=911508170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.79, -0.27)
+shape = SubResource("BoxShape3D_0k2ca")

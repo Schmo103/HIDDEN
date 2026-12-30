@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/facade/meshes/gallery_end.res" id="1_osuk4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nf2mc"]
+size = Vector3(0.15, 1.1, 1.73)
+
+[node name="GalleryEnd" type="StaticBody3D" unique_id=1514929426]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1274904531]
+mesh = ExtResource("1_osuk4")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=600543765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+shape = SubResource("BoxShape3D_nf2mc")

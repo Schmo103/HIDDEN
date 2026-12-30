@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/carton_large.res" id="1_6ix34"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eocvw"]
+size = Vector3(0.6, 0.45, 0.45)
+
+[node name="CartonLarge" type="StaticBody3D" unique_id=275360408]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=400866093]
+visibility_range_end = 30.0
+mesh = ExtResource("1_6ix34")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1810837747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.225, 0)
+shape = SubResource("BoxShape3D_eocvw")

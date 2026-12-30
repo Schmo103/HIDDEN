@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/serving_counter.res" id="1_h7wot"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wchg5"]
+size = Vector3(2.4, 0.95, 1)
+
+[node name="ServingCounter" type="StaticBody3D" unique_id=54232705]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=129720875]
+visibility_range_end = 60.0
+mesh = ExtResource("1_h7wot")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=979409837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0)
+shape = SubResource("BoxShape3D_wchg5")

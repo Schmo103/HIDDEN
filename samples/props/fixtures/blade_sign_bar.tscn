@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/blade_sign_bar.res" id="1_s28nl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_45d05"]
+size = Vector3(0.26400006, 4, 1.47)
+
+[node name="BladeSignBar" type="StaticBody3D" unique_id=731718478]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=818050617]
+visibility_range_end = 60.0
+mesh = ExtResource("1_s28nl")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1419619868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.735)
+shape = SubResource("BoxShape3D_45d05")

@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_rose_8m_door_window.res" id="1_u24eu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fs4o7"]
+size = Vector3(0.65, 3.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fvebu"]
+size = Vector3(2, 0.9, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aop8x"]
+size = Vector3(2, 1, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j25bo"]
+size = Vector3(0.8, 3.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ee1w7"]
+size = Vector3(3.4, 0.85, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c3bcf"]
+size = Vector3(0.85, 3.2, 0.15)
+
+[node name="WallRose8mDoorWindow" type="StaticBody3D" unique_id=1797372464]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1418465225]
+visibility_range_end = 85.0
+mesh = ExtResource("1_u24eu")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1356961530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.325, 1.6, 0.075)
+shape = SubResource("BoxShape3D_fs4o7")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1036202202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.65, 0.45, 0.075)
+shape = SubResource("BoxShape3D_fvebu")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=499713004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.65, 2.7, 0.075)
+shape = SubResource("BoxShape3D_aop8x")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1284498413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.05, 1.6, 0.075)
+shape = SubResource("BoxShape3D_j25bo")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=723431684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.15, 2.775, 0.075)
+shape = SubResource("BoxShape3D_ee1w7")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=1951483658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.275, 1.6, 0.075)
+shape = SubResource("BoxShape3D_c3bcf")

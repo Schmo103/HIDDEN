@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/field_radio/field_radio_mesh.res" id="1_qlowe"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6atq6"]
+size = Vector3(0.37048563, 0.5256512, 0.12674999)
+
+[node name="FieldRadio" type="Node3D" unique_id=1283566685]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1046970369]
+mesh = ExtResource("1_qlowe")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=618036613]
+
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=2037038536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027242824, 0.2628256, 0.0073749945)
+shape = SubResource("BoxShape3D_6atq6")

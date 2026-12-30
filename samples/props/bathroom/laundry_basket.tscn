@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/laundry_basket.res" id="1_4afwa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uwhgg"]
+size = Vector3(0.53, 0.5731313, 0.53)
+
+[node name="LaundryBasket" type="StaticBody3D" unique_id=756444831]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=792897823]
+visibility_range_end = 31.0
+mesh = ExtResource("1_4afwa")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=980683872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28656566, 0)
+shape = SubResource("BoxShape3D_uwhgg")

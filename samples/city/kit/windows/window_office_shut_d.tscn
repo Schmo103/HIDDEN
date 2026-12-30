@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/windows/meshes/window_office_shut_d.res" id="1_w7lyd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cgffk"]
+size = Vector3(3.2, 1.9, 0.06)
+
+[node name="WindowOfficeShutD" type="StaticBody3D" unique_id=1016066420]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2130441091]
+visibility_range_end = 85.0
+mesh = ExtResource("1_w7lyd")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=91056593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0.36)
+shape = SubResource("BoxShape3D_cgffk")

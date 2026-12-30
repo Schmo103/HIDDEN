@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lobby/meshes/lobby_bench.res" id="1_7r4rv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aaqlg"]
+size = Vector3(2.15, 0.46, 0.66)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_onnh1"]
+size = Vector3(2.1, 0.4, 0.14)
+
+[node name="LobbyBench" type="StaticBody3D" unique_id=1786558004]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=256082764]
+visibility_range_end = 52.0
+mesh = ExtResource("1_7r4rv")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=309670095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_aaqlg")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=273154480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.66, -0.27)
+shape = SubResource("BoxShape3D_onnh1")

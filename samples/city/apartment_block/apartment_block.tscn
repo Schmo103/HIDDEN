@@ -1,0 +1,2289 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_door_window.tscn" id="1_xwui2"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_shop_240.tscn" id="2_n8yob"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_glass_double.tscn" id="3_0k2ed"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_window.tscn" id="4_mq7id"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_shop_180.tscn" id="5_4qmaq"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_window.tscn" id="6_ir4o2"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_shop_280.tscn" id="7_axd2p"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_opening.tscn" id="8_r4c3g"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/doors/roller_shutter.tscn" id="9_t1f3l"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_opening_b.tscn" id="10_ro637"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_window_b.tscn" id="11_mevsn"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_160x100.tscn" id="12_cn1ej"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_door.tscn" id="13_0li2o"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_steel.tscn" id="14_i6ouu"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_window_c.tscn" id="15_ofqp2"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_door_b.tscn" id="16_aqngg"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_14p5m.tscn" id="17_47gq4"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/facade/street_pillar.tscn" id="18_igknn"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/sign_diner.tscn" id="19_qb0x6"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/sign_tool_shop.tscn" id="20_suxlu"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/awning_teal.tscn" id="21_d8gpt"]
+[ext_resource type="PackedScene" path="res://samples/props/diner/red_lantern.tscn" id="22_7xw5l"]
+[ext_resource type="PackedScene" path="res://samples/props/diner/noren_diner.tscn" id="23_huh2k"]
+[ext_resource type="PackedScene" path="res://samples/props/lighting/wall_light.tscn" id="24_rka3v"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/ac_outdoor_unit.tscn" id="25_duvoh"]
+[ext_resource type="PackedScene" path="res://samples/props/diner/beer_crate.tscn" id="26_6jr75"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/gas_cylinder.tscn" id="27_ohfow"]
+[ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_tube.tscn" id="28_uecrm"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/blade_sign_ramen.tscn" id="29_jduex"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/blade_sign_bar.tscn" id="30_bcnev"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/blade_sign_hotel.tscn" id="31_t4hds"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/blade_sign_chemist.tscn" id="32_4ru0l"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_door_window_b.tscn" id="33_mtc5w"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_door_window_c.tscn" id="34_k8fm3"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_balcony.tscn" id="35_ta1o6"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_200x130.tscn" id="36_nx6ed"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_160x110.tscn" id="37_qa3vf"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_front.tscn" id="38_pjioi"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_8x14p3.tscn" id="39_2r2u0"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_8x1p85.tscn" id="40_olxec"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/railing_glass_8m.tscn" id="41_abeel"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/railing_panel_8m.tscn" id="42_cif18"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/gas_meter.tscn" id="43_toxyp"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_balcony_shut_b.tscn" id="44_weyb4"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_200x130_shut_b.tscn" id="45_x4lcw"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_160x110_shut_b.tscn" id="46_5hncb"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/railing_bars_8m.tscn" id="47_tt3hu"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/laundry_line.tscn" id="48_lvlsg"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/carton_large.tscn" id="49_osky0"]
+[ext_resource type="PackedScene" path="res://samples/props/decor/plant_large.tscn" id="50_7v3x4"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_4x6p15.tscn" id="51_yy7hf"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_4x1p85.tscn" id="52_2470l"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/railing_bars_4m.tscn" id="53_jkhn7"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/railing_panel_4m.tscn" id="54_ng0d5"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m.tscn" id="55_31whx"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/facade/riser_louvre.tscn" id="56_gjcnn"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/facade/balcony_wall.tscn" id="57_lncr6"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/facade/gallery_end.tscn" id="58_prgfx"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_14p5m_b.tscn" id="59_omq6y"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_door_window_d.tscn" id="60_gthfy"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8m_door_window_e.tscn" id="61_rku23"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_balcony_shut_a.tscn" id="62_ao2l0"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_200x130_shut_a.tscn" id="63_tnl4y"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_160x110_shut_a.tscn" id="64_k4upq"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_b.tscn" id="65_oe42n"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_14p5m_c.tscn" id="66_hyv66"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_balcony_shut_c.tscn" id="67_cfdk6"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_200x130_shut_c.tscn" id="68_25k77"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_160x110_shut_c.tscn" id="69_vm31j"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_balcony_shut_lit.tscn" id="70_hifj7"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_200x130_shut_lit.tscn" id="71_lj4jf"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/windows/window_160x110_shut_lit.tscn" id="72_talnh"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_8m.tscn" id="73_n2q56"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_8m_b.tscn" id="74_30om7"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_opening_b.tscn" id="75_kefs3"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_concrete_4x8p15.tscn" id="76_y1a33"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/stair_flight_2p23_13_ground.tscn" id="77_1451x"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/stair_flight_2p23_13.tscn" id="78_gspra"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/landing_3p7x1p21.tscn" id="79_i5ucw"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_8m_c.tscn" id="80_u12qw"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_8m_d.tscn" id="81_lcu8h"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_b.tscn" id="82_ckpfa"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/landing_3p7x3p15.tscn" id="83_tqccj"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/stair_flight_1p75_10.tscn" id="84_uear6"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/landing_3p7x2p05.tscn" id="85_ylm3v"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_8p15x18.tscn" id="86_ec05q"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_8x18.tscn" id="87_qqklt"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_4x8.tscn" id="88_twfxq"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_roof_7p95x17p6.tscn" id="89_0e5hs"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_roof_7p85x17p6.tscn" id="90_kxtpo"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_roof_4p3x7p65.tscn" id="91_cawui"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_roof_4p3x1p65.tscn" id="92_jbfpf"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/facade/roof_parapet.tscn" id="93_rvm40"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/facade/roof_parapet_side.tscn" id="94_n4hd7"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_8m_e.tscn" id="95_hf3kv"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_8m_window.tscn" id="96_u7n13"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_c.tscn" id="97_64b8v"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_d.tscn" id="98_qa56b"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8p5m.tscn" id="99_5met2"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_8p5m_door.tscn" id="100_lwtfe"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_c.tscn" id="101_7acxk"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_4p6x8p6.tscn" id="102_3g1y4"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/stairs/railing_bars_1p85m.tscn" id="103_odtod"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/water_tank.tscn" id="104_ukwi4"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/roof_plant.tscn" id="105_jkd6c"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/radio_mast.tscn" id="106_v758r"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/sandbags.tscn" id="107_4ctne"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/supply_crate.tscn" id="108_7jm6d"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/ground/diner.tscn" id="109_ep4yh"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/ground/entrance_hall.tscn" id="110_aec4p"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/ground/tool_shop.tscn" id="111_oth1o"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/ground/garage.tscn" id="112_uephi"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_family.tscn" id="113_8vwbv"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_tatami.tscn" id="114_gt5d8"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_student.tscn" id="115_xtkdn"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_supplies.tscn" id="116_3f4dl"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_moving.tscn" id="117_jyvau"]
+
+[node name="ApartmentBlock" type="Node3D" unique_id=1329687730]
+
+[node name="Exterior" type="Node3D" parent="." unique_id=1810177986]
+
+[node name="Street" type="Node3D" parent="Exterior" unique_id=697598544]
+
+[node name="OuterConcrete8mDoorWindow" parent="Exterior/Street" unique_id=209694104 instance=ExtResource("1_xwui2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="WindowShop240" parent="Exterior/Street" unique_id=1740648547 instance=ExtResource("2_n8yob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0.6, -2)
+
+[node name="WindowShop2402" parent="Exterior/Street" unique_id=1764784209 instance=ExtResource("2_n8yob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.4, 0.6, -2)
+
+[node name="ShopDoor" parent="Exterior/Street" unique_id=652150573 instance=ExtResource("3_0k2ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.05, -2)
+open_angle = 75.0
+
+[node name="OuterConcrete8mWindow" parent="Exterior/Street" unique_id=504896132 instance=ExtResource("4_mq7id")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -2)
+
+[node name="WindowShop2403" parent="Exterior/Street" unique_id=824039483 instance=ExtResource("2_n8yob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.6, 0.6, -2)
+
+[node name="WindowShop2404" parent="Exterior/Street" unique_id=1639641596 instance=ExtResource("2_n8yob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.4, 0.6, -2)
+
+[node name="WindowShop180" parent="Exterior/Street" unique_id=1120928493 instance=ExtResource("5_4qmaq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.6, -2)
+
+[node name="OuterConcrete8mDoorWindow2" parent="Exterior/Street" unique_id=692111608 instance=ExtResource("1_xwui2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -2)
+
+[node name="WindowShop2405" parent="Exterior/Street" unique_id=911271659 instance=ExtResource("2_n8yob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.6, 0.6, -2)
+
+[node name="WindowShop2406" parent="Exterior/Street" unique_id=1604226891 instance=ExtResource("2_n8yob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.4, 0.6, -2)
+
+[node name="ShopDoor2" parent="Exterior/Street" unique_id=1915298582 instance=ExtResource("3_0k2ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0.05, -2)
+open_angle = 75.0
+
+[node name="OuterConcrete4mWindow" parent="Exterior/Street" unique_id=1708918349 instance=ExtResource("6_ir4o2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -2)
+
+[node name="WindowShop280" parent="Exterior/Street" unique_id=352125144 instance=ExtResource("7_axd2p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0.6, -2)
+
+[node name="OuterConcrete4mOpening" parent="Exterior/Street" unique_id=128513961 instance=ExtResource("8_r4c3g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, -2)
+
+[node name="RollerShutter" parent="Exterior/Street" unique_id=1350969071 instance=ExtResource("9_t1f3l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0.05, -2)
+
+[node name="OuterConcrete4mOpeningB" parent="Exterior/Street" unique_id=1690782460 instance=ExtResource("10_ro637")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -2)
+
+[node name="OuterConcrete8mWindowB" parent="Exterior/Street" unique_id=1707787308 instance=ExtResource("11_mevsn")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 0, -16)
+
+[node name="Window160x100" parent="Exterior/Street" unique_id=987867654 instance=ExtResource("12_cn1ej")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5, 2, -16)
+
+[node name="OuterConcrete8mDoor" parent="Exterior/Street" unique_id=957154977 instance=ExtResource("13_0li2o")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 0, -16)
+
+[node name="BackDoor" parent="Exterior/Street" unique_id=268694294 instance=ExtResource("14_i6ouu")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13, 0.05, -16)
+
+[node name="OuterConcrete8mWindowC" parent="Exterior/Street" unique_id=1376313762 instance=ExtResource("15_ofqp2")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 0, -16)
+
+[node name="Window160x1002" parent="Exterior/Street" unique_id=1153524639 instance=ExtResource("12_cn1ej")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 24, 2, -16)
+
+[node name="OuterConcrete8mDoorB" parent="Exterior/Street" unique_id=1517658435 instance=ExtResource("16_aqngg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 0, -16)
+
+[node name="BackDoor2" parent="Exterior/Street" unique_id=886555225 instance=ExtResource("14_i6ouu")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29, 0.05, -16)
+
+[node name="OuterConcrete14p5m" parent="Exterior/Street" unique_id=533389869 instance=ExtResource("17_47gq4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -16.15)
+
+[node name="OuterConcrete14p5m2" parent="Exterior/Street" unique_id=235849569 instance=ExtResource("17_47gq4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 0, -1.85)
+
+[node name="StreetPillar" parent="Exterior/Street" unique_id=1760467549 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -0.2)
+
+[node name="StreetPillar2" parent="Exterior/Street" unique_id=407102770 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -17.8)
+
+[node name="StreetPillar3" parent="Exterior/Street" unique_id=1868116339 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -0.2)
+
+[node name="StreetPillar4" parent="Exterior/Street" unique_id=1383064826 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -17.8)
+
+[node name="StreetPillar5" parent="Exterior/Street" unique_id=766015727 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -0.2)
+
+[node name="StreetPillar6" parent="Exterior/Street" unique_id=2019788521 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -17.8)
+
+[node name="StreetPillar7" parent="Exterior/Street" unique_id=612669832 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -0.2)
+
+[node name="StreetPillar8" parent="Exterior/Street" unique_id=1607609761 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -17.8)
+
+[node name="StreetPillar9" parent="Exterior/Street" unique_id=315204630 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -0.2)
+
+[node name="StreetPillar10" parent="Exterior/Street" unique_id=903033048 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -17.8)
+
+[node name="StreetPillar11" parent="Exterior/Street" unique_id=1324605075 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 0, -0.2)
+
+[node name="StreetPillar12" parent="Exterior/Street" unique_id=648224159 instance=ExtResource("18_igknn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.8, 0, -17.8)
+
+[node name="SignDiner" parent="Exterior/Street" unique_id=413733670 instance=ExtResource("19_qb0x6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3.1, -1.85)
+
+[node name="SignToolShop" parent="Exterior/Street" unique_id=1665245402 instance=ExtResource("20_suxlu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 3.1, -1.85)
+
+[node name="AwningTeal" parent="Exterior/Street" unique_id=1284685616 instance=ExtResource("21_d8gpt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.75, -1.85)
+
+[node name="RedLantern" parent="Exterior/Street" unique_id=1401411699 instance=ExtResource("22_7xw5l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 4.3, -1.2)
+
+[node name="RedLantern2" parent="Exterior/Street" unique_id=2071128516 instance=ExtResource("22_7xw5l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.4, 4.3, -1.2)
+
+[node name="NorenDiner" parent="Exterior/Street" unique_id=957577305 instance=ExtResource("23_huh2k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2.95, -1.8)
+
+[node name="WallLight" parent="Exterior/Street" unique_id=1311342135 instance=ExtResource("24_rka3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.45, 2.2, -1.85)
+
+[node name="WallLight2" parent="Exterior/Street" unique_id=1099247433 instance=ExtResource("24_rka3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.55, 2.2, -1.85)
+
+[node name="AcOutdoorUnit" parent="Exterior/Street" unique_id=1615295611 instance=ExtResource("25_duvoh")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2, 0, -16.4)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Street" unique_id=381606827 instance=ExtResource("25_duvoh")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.2, 0, -16.4)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Street" unique_id=139521561 instance=ExtResource("25_duvoh")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26, 0, -16.4)
+
+[node name="BeerCrate" parent="Exterior/Street" unique_id=673930791 instance=ExtResource("26_6jr75")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 0, -16.45)
+
+[node name="BeerCrate2" parent="Exterior/Street" unique_id=27399981 instance=ExtResource("26_6jr75")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11, 0, -16.45)
+
+[node name="GasCylinder" parent="Exterior/Street" unique_id=42242608 instance=ExtResource("27_ohfow")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.6, 0, -16.4)
+
+[node name="CeilingLightTube" parent="Exterior/Street" unique_id=1777322522 instance=ExtResource("28_uecrm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.3, -1)
+
+[node name="CeilingLightTube2" parent="Exterior/Street" unique_id=586908990 instance=ExtResource("28_uecrm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 4.3, -1)
+
+[node name="CeilingLightTube3" parent="Exterior/Street" unique_id=1178975419 instance=ExtResource("28_uecrm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 4.3, -1)
+
+[node name="BladeSignRamen" parent="Exterior/Street" unique_id=1530705884 instance=ExtResource("29_jduex")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 5.2, 0)
+
+[node name="BladeSignBar" parent="Exterior/Street" unique_id=731718478 instance=ExtResource("30_bcnev")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 9.6, 0)
+
+[node name="BladeSignHotel" parent="Exterior/Street" unique_id=2095736744 instance=ExtResource("31_t4hds")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 14, 0)
+
+[node name="BladeSignChemist" parent="Exterior/Street" unique_id=1555245235 instance=ExtResource("32_4ru0l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 7.4, 0)
+
+[node name="Storey1" type="Node3D" parent="Exterior" unique_id=2016382347]
+
+[node name="OuterConcrete8mDoorWindowB" parent="Exterior/Storey1" unique_id=1187777111 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC" parent="Exterior/Storey1" unique_id=925131832 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 4.5, -16)
+
+[node name="WindowBalcony" parent="Exterior/Storey1" unique_id=1918846995 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 4.55, -2)
+
+[node name="Window200x130" parent="Exterior/Storey1" unique_id=1318054772 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 5.45, -2)
+
+[node name="Window160x110" parent="Exterior/Storey1" unique_id=996965860 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.5, 5.5, -16)
+
+[node name="FrontDoor" parent="Exterior/Storey1" unique_id=198619251 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.5, 4.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p3" parent="Exterior/Storey1" unique_id=270584818 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, -1.85)
+
+[node name="Slab8x1p85" parent="Exterior/Storey1" unique_id=375402401 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, 0)
+
+[node name="Slab8x1p852" parent="Exterior/Storey1" unique_id=1294420224 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, -16.15)
+
+[node name="RailingGlass8m" parent="Exterior/Storey1" unique_id=849327525 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, 0)
+
+[node name="RailingPanel8m" parent="Exterior/Storey1" unique_id=967534447 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 4.5, -18)
+
+[node name="GasMeter" parent="Exterior/Storey1" unique_id=895655485 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.45, 5.5, -16.15)
+
+[node name="WallLight" parent="Exterior/Storey1" unique_id=256943405 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.55, 6.6, -16.15)
+
+[node name="AcOutdoorUnit" parent="Exterior/Storey1" unique_id=172167135 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.98, 4.5, -1.6)
+
+[node name="OuterConcrete8mDoorWindowB2" parent="Exterior/Storey1" unique_id=907125525 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC2" parent="Exterior/Storey1" unique_id=329261379 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 4.5, -16)
+
+[node name="WindowBalconyShutB" parent="Exterior/Storey1" unique_id=229361114 instance=ExtResource("44_weyb4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 4.55, -2)
+
+[node name="Window200x130ShutB" parent="Exterior/Storey1" unique_id=1854011516 instance=ExtResource("45_x4lcw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 5.45, -2)
+
+[node name="Window160x110ShutB" parent="Exterior/Storey1" unique_id=116316064 instance=ExtResource("46_5hncb")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 5.5, -16)
+
+[node name="FrontDoor2" parent="Exterior/Storey1" unique_id=1734686368 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.5, 4.55, -16)
+
+[node name="Slab8x14p32" parent="Exterior/Storey1" unique_id=1758077302 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.5, -1.85)
+
+[node name="Slab8x1p853" parent="Exterior/Storey1" unique_id=694002884 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.5, 0)
+
+[node name="Slab8x1p854" parent="Exterior/Storey1" unique_id=739371572 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.5, -16.15)
+
+[node name="RailingBars8m" parent="Exterior/Storey1" unique_id=1513714564 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.5, 0)
+
+[node name="RailingPanel8m2" parent="Exterior/Storey1" unique_id=65926688 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 4.5, -18)
+
+[node name="GasMeter2" parent="Exterior/Storey1" unique_id=1283877699 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.45, 5.5, -16.15)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Storey1" unique_id=1015998896 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.98, 4.5, -1.6)
+
+[node name="LaundryLine" parent="Exterior/Storey1" unique_id=1494602417 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.1, 6.8, -0.75)
+
+[node name="CartonLarge" parent="Exterior/Storey1" unique_id=275360408 instance=ExtResource("49_osky0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 4.5, -16.45)
+
+[node name="OuterConcrete8mDoorWindowB3" parent="Exterior/Storey1" unique_id=1727811868 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC3" parent="Exterior/Storey1" unique_id=1260221434 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 4.5, -16)
+
+[node name="WindowBalcony2" parent="Exterior/Storey1" unique_id=1422716370 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.7, 4.55, -2)
+
+[node name="Window200x1302" parent="Exterior/Storey1" unique_id=1128097527 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.2, 5.45, -2)
+
+[node name="Window160x1102" parent="Exterior/Storey1" unique_id=1814715126 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.5, 5.5, -16)
+
+[node name="FrontDoor3" parent="Exterior/Storey1" unique_id=1284701623 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.5, 4.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p33" parent="Exterior/Storey1" unique_id=1368073788 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.5, -1.85)
+
+[node name="Slab8x1p855" parent="Exterior/Storey1" unique_id=1633132375 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.5, 0)
+
+[node name="Slab8x1p856" parent="Exterior/Storey1" unique_id=66661021 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.5, -16.15)
+
+[node name="RailingPanel8m3" parent="Exterior/Storey1" unique_id=2130539603 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.5, 0)
+
+[node name="RailingPanel8m4" parent="Exterior/Storey1" unique_id=784417236 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 4.5, -18)
+
+[node name="GasMeter3" parent="Exterior/Storey1" unique_id=360121561 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27.45, 5.5, -16.15)
+
+[node name="WallLight2" parent="Exterior/Storey1" unique_id=833929174 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 25.55, 6.6, -16.15)
+
+[node name="PlantLarge" parent="Exterior/Storey1" unique_id=436264548 instance=ExtResource("50_7v3x4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.2, 4.5, -0.8)
+
+[node name="OuterConcrete8mDoorWindowB4" parent="Exterior/Storey1" unique_id=1116371028 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 4.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC4" parent="Exterior/Storey1" unique_id=211644282 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 4.5, -16)
+
+[node name="WindowBalcony3" parent="Exterior/Storey1" unique_id=1670943276 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.7, 4.55, -2)
+
+[node name="Window200x1303" parent="Exterior/Storey1" unique_id=467316056 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.2, 5.45, -2)
+
+[node name="Window160x1103" parent="Exterior/Storey1" unique_id=841765566 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 5.5, -16)
+
+[node name="FrontDoor4" parent="Exterior/Storey1" unique_id=1071167909 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.5, 4.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p34" parent="Exterior/Storey1" unique_id=1707861444 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 4.5, -1.85)
+
+[node name="Slab8x1p857" parent="Exterior/Storey1" unique_id=1069737924 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 4.5, 0)
+
+[node name="Slab8x1p858" parent="Exterior/Storey1" unique_id=226510925 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 4.5, -16.15)
+
+[node name="RailingGlass8m2" parent="Exterior/Storey1" unique_id=2102896302 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 4.5, 0)
+
+[node name="RailingPanel8m5" parent="Exterior/Storey1" unique_id=656307274 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 4.5, -18)
+
+[node name="GasMeter4" parent="Exterior/Storey1" unique_id=644324351 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 35.45, 5.5, -16.15)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Storey1" unique_id=1582341329 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.98, 4.5, -1.6)
+
+[node name="Slab4x6p15" parent="Exterior/Storey1" unique_id=1125367311 instance=ExtResource("51_yy7hf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, -1.85)
+
+[node name="Slab4x1p85" parent="Exterior/Storey1" unique_id=902858384 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, 0)
+
+[node name="Slab4x1p852" parent="Exterior/Storey1" unique_id=532222098 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, -16.15)
+
+[node name="RailingBars4m" parent="Exterior/Storey1" unique_id=1981380236 instance=ExtResource("53_jkhn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, 0)
+
+[node name="RailingPanel4m" parent="Exterior/Storey1" unique_id=1843068731 instance=ExtResource("54_ng0d5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 4.5, -18)
+
+[node name="OuterConcrete4m" parent="Exterior/Storey1" unique_id=639782944 instance=ExtResource("55_31whx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, -2)
+
+[node name="RiserLouvre" parent="Exterior/Storey1" unique_id=1397571924 instance=ExtResource("56_gjcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 4.9, -1.85)
+
+[node name="BalconyWall" parent="Exterior/Storey1" unique_id=271656404 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 4.5, -0.985)
+
+[node name="BalconyWall2" parent="Exterior/Storey1" unique_id=1884199822 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.5, -0.985)
+
+[node name="BalconyWall3" parent="Exterior/Storey1" unique_id=1397370147 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, -0.985)
+
+[node name="BalconyWall4" parent="Exterior/Storey1" unique_id=254109768 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.5, -0.985)
+
+[node name="BalconyWall5" parent="Exterior/Storey1" unique_id=1050919240 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 4.5, -0.985)
+
+[node name="BalconyWall6" parent="Exterior/Storey1" unique_id=777212084 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 4.5, -0.985)
+
+[node name="GalleryEnd" parent="Exterior/Storey1" unique_id=1514929426 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 4.5, -17.015)
+
+[node name="GalleryEnd2" parent="Exterior/Storey1" unique_id=1822885580 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 4.5, -17.015)
+
+[node name="OuterConcrete14p5mB" parent="Exterior/Storey1" unique_id=163835460 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4.3, -16.15)
+
+[node name="OuterConcrete14p5mB2" parent="Exterior/Storey1" unique_id=688030895 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 4.3, -1.85)
+
+[node name="Storey2" type="Node3D" parent="Exterior" unique_id=260209699]
+
+[node name="OuterConcrete8mDoorWindowD" parent="Exterior/Storey2" unique_id=1530818187 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, -2)
+
+[node name="OuterConcrete8mDoorWindowE" parent="Exterior/Storey2" unique_id=953154357 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 8, -16)
+
+[node name="WindowBalconyShutB" parent="Exterior/Storey2" unique_id=1092490697 instance=ExtResource("44_weyb4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 8.05, -2)
+
+[node name="Window200x130ShutB" parent="Exterior/Storey2" unique_id=1778522070 instance=ExtResource("45_x4lcw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 8.95, -2)
+
+[node name="Window160x110ShutB" parent="Exterior/Storey2" unique_id=802392235 instance=ExtResource("46_5hncb")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.5, 9, -16)
+
+[node name="FrontDoor" parent="Exterior/Storey2" unique_id=2080651010 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.5, 8.05, -16)
+
+[node name="Slab8x14p3" parent="Exterior/Storey2" unique_id=580539425 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, -1.85)
+
+[node name="Slab8x1p85" parent="Exterior/Storey2" unique_id=820731011 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+
+[node name="Slab8x1p852" parent="Exterior/Storey2" unique_id=894700057 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, -16.15)
+
+[node name="RailingPanel8m" parent="Exterior/Storey2" unique_id=573800145 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+
+[node name="RailingPanel8m2" parent="Exterior/Storey2" unique_id=1996975552 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 8, -18)
+
+[node name="GasMeter" parent="Exterior/Storey2" unique_id=169138000 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.45, 9, -16.15)
+
+[node name="AcOutdoorUnit" parent="Exterior/Storey2" unique_id=37513101 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.98, 8, -1.6)
+
+[node name="OuterConcrete8mDoorWindowD2" parent="Exterior/Storey2" unique_id=1782940080 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, -2)
+
+[node name="OuterConcrete8mDoorWindowE2" parent="Exterior/Storey2" unique_id=949489140 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 8, -16)
+
+[node name="WindowBalcony" parent="Exterior/Storey2" unique_id=288867691 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 8.05, -2)
+
+[node name="Window200x130" parent="Exterior/Storey2" unique_id=833817069 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 8.95, -2)
+
+[node name="Window160x110" parent="Exterior/Storey2" unique_id=1605708761 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 9, -16)
+
+[node name="FrontDoor2" parent="Exterior/Storey2" unique_id=1476274858 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.5, 8.05, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p32" parent="Exterior/Storey2" unique_id=1835567925 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, -1.85)
+
+[node name="Slab8x1p853" parent="Exterior/Storey2" unique_id=682889383 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, 0)
+
+[node name="Slab8x1p854" parent="Exterior/Storey2" unique_id=1445760002 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, -16.15)
+
+[node name="RailingGlass8m" parent="Exterior/Storey2" unique_id=444652305 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, 0)
+
+[node name="RailingPanel8m3" parent="Exterior/Storey2" unique_id=982400278 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 8, -18)
+
+[node name="GasMeter2" parent="Exterior/Storey2" unique_id=1559052826 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.45, 9, -16.15)
+
+[node name="WallLight" parent="Exterior/Storey2" unique_id=717797466 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.55, 10.1, -16.15)
+
+[node name="OuterConcrete8mDoorWindowD3" parent="Exterior/Storey2" unique_id=2036600817 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 8, -2)
+
+[node name="OuterConcrete8mDoorWindowE3" parent="Exterior/Storey2" unique_id=2024752500 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 8, -16)
+
+[node name="WindowBalcony2" parent="Exterior/Storey2" unique_id=699847126 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.7, 8.05, -2)
+
+[node name="Window200x1302" parent="Exterior/Storey2" unique_id=355940399 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.2, 8.95, -2)
+
+[node name="Window160x1102" parent="Exterior/Storey2" unique_id=2064877197 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.5, 9, -16)
+
+[node name="FrontDoor3" parent="Exterior/Storey2" unique_id=1391132884 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.5, 8.05, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p33" parent="Exterior/Storey2" unique_id=1466233562 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 8, -1.85)
+
+[node name="Slab8x1p855" parent="Exterior/Storey2" unique_id=2127255122 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 8, 0)
+
+[node name="Slab8x1p856" parent="Exterior/Storey2" unique_id=656827304 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 8, -16.15)
+
+[node name="RailingBars8m" parent="Exterior/Storey2" unique_id=1621585607 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 8, 0)
+
+[node name="RailingPanel8m4" parent="Exterior/Storey2" unique_id=773514410 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 8, -18)
+
+[node name="GasMeter3" parent="Exterior/Storey2" unique_id=386357338 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27.45, 9, -16.15)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Storey2" unique_id=1683029367 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.98, 8, -1.6)
+
+[node name="LaundryLine" parent="Exterior/Storey2" unique_id=1139057205 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.1, 10.3, -0.75)
+
+[node name="CartonLarge" parent="Exterior/Storey2" unique_id=544812483 instance=ExtResource("49_osky0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.6, 8, -16.45)
+
+[node name="OuterConcrete8mDoorWindowD4" parent="Exterior/Storey2" unique_id=143155926 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 8, -2)
+
+[node name="OuterConcrete8mDoorWindowE4" parent="Exterior/Storey2" unique_id=1263931356 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 8, -16)
+
+[node name="WindowBalconyShutA" parent="Exterior/Storey2" unique_id=1520442875 instance=ExtResource("62_ao2l0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.7, 8.05, -2)
+
+[node name="Window200x130ShutA" parent="Exterior/Storey2" unique_id=519959314 instance=ExtResource("63_tnl4y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.2, 8.95, -2)
+
+[node name="Window160x110ShutA" parent="Exterior/Storey2" unique_id=1623966592 instance=ExtResource("64_k4upq")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 9, -16)
+
+[node name="FrontDoor4" parent="Exterior/Storey2" unique_id=594616391 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.5, 8.05, -16)
+
+[node name="Slab8x14p34" parent="Exterior/Storey2" unique_id=210318722 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 8, -1.85)
+
+[node name="Slab8x1p857" parent="Exterior/Storey2" unique_id=534483043 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 8, 0)
+
+[node name="Slab8x1p858" parent="Exterior/Storey2" unique_id=2133730211 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 8, -16.15)
+
+[node name="RailingPanel8m5" parent="Exterior/Storey2" unique_id=1708921316 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 8, 0)
+
+[node name="RailingPanel8m6" parent="Exterior/Storey2" unique_id=1802403083 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 8, -18)
+
+[node name="GasMeter4" parent="Exterior/Storey2" unique_id=709581939 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 35.45, 9, -16.15)
+
+[node name="WallLight2" parent="Exterior/Storey2" unique_id=1300049546 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 33.55, 10.1, -16.15)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Storey2" unique_id=1383970993 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.98, 8, -1.6)
+
+[node name="Slab4x6p15" parent="Exterior/Storey2" unique_id=1116000679 instance=ExtResource("51_yy7hf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, -1.85)
+
+[node name="Slab4x1p85" parent="Exterior/Storey2" unique_id=111728139 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, 0)
+
+[node name="Slab4x1p852" parent="Exterior/Storey2" unique_id=866649806 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, -16.15)
+
+[node name="RailingBars4m" parent="Exterior/Storey2" unique_id=304939263 instance=ExtResource("53_jkhn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, 0)
+
+[node name="RailingPanel4m" parent="Exterior/Storey2" unique_id=576096182 instance=ExtResource("54_ng0d5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 8, -18)
+
+[node name="OuterConcrete4mB" parent="Exterior/Storey2" unique_id=1827056336 instance=ExtResource("65_oe42n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, -2)
+
+[node name="RiserLouvre" parent="Exterior/Storey2" unique_id=1408537929 instance=ExtResource("56_gjcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 8.4, -1.85)
+
+[node name="BalconyWall" parent="Exterior/Storey2" unique_id=1687284889 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 8, -0.985)
+
+[node name="BalconyWall2" parent="Exterior/Storey2" unique_id=1320551541 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, -0.985)
+
+[node name="BalconyWall3" parent="Exterior/Storey2" unique_id=1915302684 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, -0.985)
+
+[node name="BalconyWall4" parent="Exterior/Storey2" unique_id=441466197 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 8, -0.985)
+
+[node name="BalconyWall5" parent="Exterior/Storey2" unique_id=1804347499 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 8, -0.985)
+
+[node name="BalconyWall6" parent="Exterior/Storey2" unique_id=1731360368 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 8, -0.985)
+
+[node name="GalleryEnd" parent="Exterior/Storey2" unique_id=2040693672 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 8, -17.015)
+
+[node name="GalleryEnd2" parent="Exterior/Storey2" unique_id=358770953 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 8, -17.015)
+
+[node name="OuterConcrete14p5mC" parent="Exterior/Storey2" unique_id=2090980609 instance=ExtResource("66_hyv66")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 7.8, -16.15)
+
+[node name="OuterConcrete14p5mC2" parent="Exterior/Storey2" unique_id=1889972665 instance=ExtResource("66_hyv66")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 7.8, -1.85)
+
+[node name="Storey3" type="Node3D" parent="Exterior" unique_id=1166733202]
+
+[node name="OuterConcrete8mDoorWindowB" parent="Exterior/Storey3" unique_id=375354754 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC" parent="Exterior/Storey3" unique_id=1483483464 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 11.5, -16)
+
+[node name="WindowBalcony" parent="Exterior/Storey3" unique_id=1130557301 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 11.55, -2)
+
+[node name="Window200x130" parent="Exterior/Storey3" unique_id=1048832671 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 12.45, -2)
+
+[node name="Window160x110" parent="Exterior/Storey3" unique_id=1590787352 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.5, 12.5, -16)
+
+[node name="FrontDoor" parent="Exterior/Storey3" unique_id=1927956158 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.5, 11.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p3" parent="Exterior/Storey3" unique_id=1108565536 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.5, -1.85)
+
+[node name="Slab8x1p85" parent="Exterior/Storey3" unique_id=2071641153 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.5, 0)
+
+[node name="Slab8x1p852" parent="Exterior/Storey3" unique_id=1558954568 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.5, -16.15)
+
+[node name="RailingBars8m" parent="Exterior/Storey3" unique_id=882852628 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.5, 0)
+
+[node name="RailingPanel8m" parent="Exterior/Storey3" unique_id=1277164657 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 11.5, -18)
+
+[node name="GasMeter" parent="Exterior/Storey3" unique_id=359764755 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.45, 12.5, -16.15)
+
+[node name="WallLight" parent="Exterior/Storey3" unique_id=1371581309 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.55, 13.6, -16.15)
+
+[node name="LaundryLine" parent="Exterior/Storey3" unique_id=1958745562 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, 13.8, -0.75)
+
+[node name="OuterConcrete8mDoorWindowB2" parent="Exterior/Storey3" unique_id=629206140 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 11.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC2" parent="Exterior/Storey3" unique_id=89799154 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 11.5, -16)
+
+[node name="WindowBalcony2" parent="Exterior/Storey3" unique_id=1777692326 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 11.55, -2)
+
+[node name="Window200x1302" parent="Exterior/Storey3" unique_id=1543954778 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 12.45, -2)
+
+[node name="Window160x1102" parent="Exterior/Storey3" unique_id=1297547859 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 12.5, -16)
+
+[node name="FrontDoor2" parent="Exterior/Storey3" unique_id=1022588175 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.5, 11.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p32" parent="Exterior/Storey3" unique_id=1273701192 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 11.5, -1.85)
+
+[node name="Slab8x1p853" parent="Exterior/Storey3" unique_id=670335278 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 11.5, 0)
+
+[node name="Slab8x1p854" parent="Exterior/Storey3" unique_id=1052401858 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 11.5, -16.15)
+
+[node name="RailingPanel8m2" parent="Exterior/Storey3" unique_id=1521136210 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 11.5, 0)
+
+[node name="RailingPanel8m3" parent="Exterior/Storey3" unique_id=2061499586 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 11.5, -18)
+
+[node name="GasMeter2" parent="Exterior/Storey3" unique_id=204710972 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.45, 12.5, -16.15)
+
+[node name="AcOutdoorUnit" parent="Exterior/Storey3" unique_id=2111137908 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.98, 11.5, -1.6)
+
+[node name="PlantLarge" parent="Exterior/Storey3" unique_id=1142647571 instance=ExtResource("50_7v3x4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.2, 11.5, -0.8)
+
+[node name="OuterConcrete8mDoorWindowB3" parent="Exterior/Storey3" unique_id=14316148 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 11.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC3" parent="Exterior/Storey3" unique_id=896145281 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 11.5, -16)
+
+[node name="WindowBalconyShutC" parent="Exterior/Storey3" unique_id=1291333700 instance=ExtResource("67_cfdk6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.7, 11.55, -2)
+
+[node name="Window200x130ShutC" parent="Exterior/Storey3" unique_id=1761586899 instance=ExtResource("68_25k77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.2, 12.45, -2)
+
+[node name="Window160x110ShutC" parent="Exterior/Storey3" unique_id=188584530 instance=ExtResource("69_vm31j")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.5, 12.5, -16)
+
+[node name="FrontDoor3" parent="Exterior/Storey3" unique_id=91650302 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.5, 11.55, -16)
+
+[node name="Slab8x14p33" parent="Exterior/Storey3" unique_id=833442714 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 11.5, -1.85)
+
+[node name="Slab8x1p855" parent="Exterior/Storey3" unique_id=249676459 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 11.5, 0)
+
+[node name="Slab8x1p856" parent="Exterior/Storey3" unique_id=814739865 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 11.5, -16.15)
+
+[node name="RailingGlass8m" parent="Exterior/Storey3" unique_id=1810780167 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 11.5, 0)
+
+[node name="RailingPanel8m4" parent="Exterior/Storey3" unique_id=1246261551 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 11.5, -18)
+
+[node name="GasMeter3" parent="Exterior/Storey3" unique_id=1895911034 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27.45, 12.5, -16.15)
+
+[node name="WallLight2" parent="Exterior/Storey3" unique_id=170877848 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 25.55, 13.6, -16.15)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Storey3" unique_id=803353884 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.98, 11.5, -1.6)
+
+[node name="OuterConcrete8mDoorWindowB4" parent="Exterior/Storey3" unique_id=619126846 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 11.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC4" parent="Exterior/Storey3" unique_id=1539430448 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 11.5, -16)
+
+[node name="WindowBalcony3" parent="Exterior/Storey3" unique_id=13230172 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.7, 11.55, -2)
+
+[node name="Window200x1303" parent="Exterior/Storey3" unique_id=541974127 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.2, 12.45, -2)
+
+[node name="Window160x1103" parent="Exterior/Storey3" unique_id=1786016124 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 12.5, -16)
+
+[node name="FrontDoor4" parent="Exterior/Storey3" unique_id=979202330 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.5, 11.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p34" parent="Exterior/Storey3" unique_id=54272484 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 11.5, -1.85)
+
+[node name="Slab8x1p857" parent="Exterior/Storey3" unique_id=56315365 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 11.5, 0)
+
+[node name="Slab8x1p858" parent="Exterior/Storey3" unique_id=1250654355 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 11.5, -16.15)
+
+[node name="RailingBars8m2" parent="Exterior/Storey3" unique_id=1423841773 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 11.5, 0)
+
+[node name="RailingPanel8m5" parent="Exterior/Storey3" unique_id=963751829 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 11.5, -18)
+
+[node name="GasMeter4" parent="Exterior/Storey3" unique_id=1292997593 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 35.45, 12.5, -16.15)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Storey3" unique_id=92584541 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.98, 11.5, -1.6)
+
+[node name="LaundryLine2" parent="Exterior/Storey3" unique_id=63542876 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.1, 13.8, -0.75)
+
+[node name="CartonLarge" parent="Exterior/Storey3" unique_id=1125753434 instance=ExtResource("49_osky0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.6, 11.5, -16.45)
+
+[node name="Slab4x6p15" parent="Exterior/Storey3" unique_id=2005374580 instance=ExtResource("51_yy7hf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, -1.85)
+
+[node name="Slab4x1p85" parent="Exterior/Storey3" unique_id=542351340 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, 0)
+
+[node name="Slab4x1p852" parent="Exterior/Storey3" unique_id=1637611331 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, -16.15)
+
+[node name="RailingBars4m" parent="Exterior/Storey3" unique_id=111992314 instance=ExtResource("53_jkhn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, 0)
+
+[node name="RailingPanel4m" parent="Exterior/Storey3" unique_id=1428916474 instance=ExtResource("54_ng0d5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 11.5, -18)
+
+[node name="OuterConcrete4m" parent="Exterior/Storey3" unique_id=613856023 instance=ExtResource("55_31whx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, -2)
+
+[node name="RiserLouvre" parent="Exterior/Storey3" unique_id=1237643053 instance=ExtResource("56_gjcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 11.9, -1.85)
+
+[node name="BalconyWall" parent="Exterior/Storey3" unique_id=1791825922 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 11.5, -0.985)
+
+[node name="BalconyWall2" parent="Exterior/Storey3" unique_id=1855792848 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 11.5, -0.985)
+
+[node name="BalconyWall3" parent="Exterior/Storey3" unique_id=1173102585 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, -0.985)
+
+[node name="BalconyWall4" parent="Exterior/Storey3" unique_id=223340579 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 11.5, -0.985)
+
+[node name="BalconyWall5" parent="Exterior/Storey3" unique_id=898696226 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 11.5, -0.985)
+
+[node name="BalconyWall6" parent="Exterior/Storey3" unique_id=569872540 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 11.5, -0.985)
+
+[node name="GalleryEnd" parent="Exterior/Storey3" unique_id=938967522 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 11.5, -17.015)
+
+[node name="GalleryEnd2" parent="Exterior/Storey3" unique_id=905284617 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 11.5, -17.015)
+
+[node name="OuterConcrete14p5mB" parent="Exterior/Storey3" unique_id=1642149879 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 11.3, -16.15)
+
+[node name="OuterConcrete14p5mB2" parent="Exterior/Storey3" unique_id=2071227601 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 11.3, -1.85)
+
+[node name="Storey4" type="Node3D" parent="Exterior" unique_id=328289068]
+
+[node name="OuterConcrete8mDoorWindowD" parent="Exterior/Storey4" unique_id=1599813061 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, -2)
+
+[node name="OuterConcrete8mDoorWindowE" parent="Exterior/Storey4" unique_id=1549894918 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 15, -16)
+
+[node name="WindowBalcony" parent="Exterior/Storey4" unique_id=237309 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 15.05, -2)
+
+[node name="Window200x130" parent="Exterior/Storey4" unique_id=320429959 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 15.95, -2)
+
+[node name="Window160x110" parent="Exterior/Storey4" unique_id=747906347 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.5, 16, -16)
+
+[node name="FrontDoor" parent="Exterior/Storey4" unique_id=570508369 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.5, 15.05, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p3" parent="Exterior/Storey4" unique_id=1044271617 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, -1.85)
+
+[node name="Slab8x1p85" parent="Exterior/Storey4" unique_id=626705084 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)
+
+[node name="Slab8x1p852" parent="Exterior/Storey4" unique_id=1416794977 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, -16.15)
+
+[node name="RailingGlass8m" parent="Exterior/Storey4" unique_id=86039504 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)
+
+[node name="RailingPanel8m" parent="Exterior/Storey4" unique_id=589418916 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 15, -18)
+
+[node name="GasMeter" parent="Exterior/Storey4" unique_id=546530382 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.45, 16, -16.15)
+
+[node name="AcOutdoorUnit" parent="Exterior/Storey4" unique_id=783408394 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.98, 15, -1.6)
+
+[node name="CartonLarge" parent="Exterior/Storey4" unique_id=176885195 instance=ExtResource("49_osky0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 15, -16.45)
+
+[node name="OuterConcrete8mDoorWindowD2" parent="Exterior/Storey4" unique_id=1401306121 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 15, -2)
+
+[node name="OuterConcrete8mDoorWindowE2" parent="Exterior/Storey4" unique_id=784690342 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 15, -16)
+
+[node name="WindowBalconyShutC" parent="Exterior/Storey4" unique_id=294274685 instance=ExtResource("67_cfdk6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 15.05, -2)
+
+[node name="Window200x130ShutC" parent="Exterior/Storey4" unique_id=909652640 instance=ExtResource("68_25k77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 15.95, -2)
+
+[node name="Window160x110ShutC" parent="Exterior/Storey4" unique_id=329854920 instance=ExtResource("69_vm31j")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 16, -16)
+
+[node name="FrontDoor2" parent="Exterior/Storey4" unique_id=669289836 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.5, 15.05, -16)
+
+[node name="Slab8x14p32" parent="Exterior/Storey4" unique_id=1904268463 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 15, -1.85)
+
+[node name="Slab8x1p853" parent="Exterior/Storey4" unique_id=240422045 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 15, 0)
+
+[node name="Slab8x1p854" parent="Exterior/Storey4" unique_id=396061021 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 15, -16.15)
+
+[node name="RailingBars8m" parent="Exterior/Storey4" unique_id=1973491812 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 15, 0)
+
+[node name="RailingPanel8m2" parent="Exterior/Storey4" unique_id=143308440 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 15, -18)
+
+[node name="GasMeter2" parent="Exterior/Storey4" unique_id=1932026875 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.45, 16, -16.15)
+
+[node name="WallLight" parent="Exterior/Storey4" unique_id=208316949 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.55, 17.1, -16.15)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Storey4" unique_id=2066167163 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.98, 15, -1.6)
+
+[node name="LaundryLine" parent="Exterior/Storey4" unique_id=52149861 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.1, 17.3, -0.75)
+
+[node name="OuterConcrete8mDoorWindowD3" parent="Exterior/Storey4" unique_id=409753135 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 15, -2)
+
+[node name="OuterConcrete8mDoorWindowE3" parent="Exterior/Storey4" unique_id=505134666 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 15, -16)
+
+[node name="WindowBalconyShutB" parent="Exterior/Storey4" unique_id=1857663222 instance=ExtResource("44_weyb4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.7, 15.05, -2)
+
+[node name="Window200x130ShutB" parent="Exterior/Storey4" unique_id=1644144893 instance=ExtResource("45_x4lcw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.2, 15.95, -2)
+
+[node name="Window160x110ShutB" parent="Exterior/Storey4" unique_id=1057785075 instance=ExtResource("46_5hncb")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.5, 16, -16)
+
+[node name="FrontDoor3" parent="Exterior/Storey4" unique_id=497933711 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.5, 15.05, -16)
+
+[node name="Slab8x14p33" parent="Exterior/Storey4" unique_id=1427521984 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 15, -1.85)
+
+[node name="Slab8x1p855" parent="Exterior/Storey4" unique_id=819783642 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 15, 0)
+
+[node name="Slab8x1p856" parent="Exterior/Storey4" unique_id=1348156275 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 15, -16.15)
+
+[node name="RailingPanel8m3" parent="Exterior/Storey4" unique_id=1179014287 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 15, 0)
+
+[node name="RailingPanel8m4" parent="Exterior/Storey4" unique_id=1304837069 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 15, -18)
+
+[node name="GasMeter3" parent="Exterior/Storey4" unique_id=1755987570 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27.45, 16, -16.15)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Storey4" unique_id=866072574 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.98, 15, -1.6)
+
+[node name="OuterConcrete8mDoorWindowD4" parent="Exterior/Storey4" unique_id=338516909 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 15, -2)
+
+[node name="OuterConcrete8mDoorWindowE4" parent="Exterior/Storey4" unique_id=572708919 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 15, -16)
+
+[node name="WindowBalcony2" parent="Exterior/Storey4" unique_id=1197298913 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.7, 15.05, -2)
+
+[node name="Window200x1302" parent="Exterior/Storey4" unique_id=1774763368 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.2, 15.95, -2)
+
+[node name="Window160x1102" parent="Exterior/Storey4" unique_id=359201149 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 16, -16)
+
+[node name="FrontDoor4" parent="Exterior/Storey4" unique_id=26737286 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.5, 15.05, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p34" parent="Exterior/Storey4" unique_id=1250336142 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 15, -1.85)
+
+[node name="Slab8x1p857" parent="Exterior/Storey4" unique_id=722366212 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 15, 0)
+
+[node name="Slab8x1p858" parent="Exterior/Storey4" unique_id=2036048719 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 15, -16.15)
+
+[node name="RailingGlass8m2" parent="Exterior/Storey4" unique_id=555825677 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 15, 0)
+
+[node name="RailingPanel8m5" parent="Exterior/Storey4" unique_id=84069146 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 15, -18)
+
+[node name="GasMeter4" parent="Exterior/Storey4" unique_id=1836122670 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 35.45, 16, -16.15)
+
+[node name="WallLight2" parent="Exterior/Storey4" unique_id=1519393286 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 33.55, 17.1, -16.15)
+
+[node name="PlantLarge" parent="Exterior/Storey4" unique_id=1025088688 instance=ExtResource("50_7v3x4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.2, 15, -0.8)
+
+[node name="Slab4x6p15" parent="Exterior/Storey4" unique_id=871678914 instance=ExtResource("51_yy7hf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 15, -1.85)
+
+[node name="Slab4x1p85" parent="Exterior/Storey4" unique_id=397274405 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 15, 0)
+
+[node name="Slab4x1p852" parent="Exterior/Storey4" unique_id=1155171266 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 15, -16.15)
+
+[node name="RailingBars4m" parent="Exterior/Storey4" unique_id=160451901 instance=ExtResource("53_jkhn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 15, 0)
+
+[node name="RailingPanel4m" parent="Exterior/Storey4" unique_id=103249865 instance=ExtResource("54_ng0d5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 15, -18)
+
+[node name="OuterConcrete4mB" parent="Exterior/Storey4" unique_id=251928292 instance=ExtResource("65_oe42n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 15, -2)
+
+[node name="RiserLouvre" parent="Exterior/Storey4" unique_id=511876977 instance=ExtResource("56_gjcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 15.4, -1.85)
+
+[node name="BalconyWall" parent="Exterior/Storey4" unique_id=2111890662 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 15, -0.985)
+
+[node name="BalconyWall2" parent="Exterior/Storey4" unique_id=146337217 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 15, -0.985)
+
+[node name="BalconyWall3" parent="Exterior/Storey4" unique_id=533452522 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 15, -0.985)
+
+[node name="BalconyWall4" parent="Exterior/Storey4" unique_id=1545062547 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 15, -0.985)
+
+[node name="BalconyWall5" parent="Exterior/Storey4" unique_id=1812135198 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 15, -0.985)
+
+[node name="BalconyWall6" parent="Exterior/Storey4" unique_id=12575220 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 15, -0.985)
+
+[node name="GalleryEnd" parent="Exterior/Storey4" unique_id=778426559 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 15, -17.015)
+
+[node name="GalleryEnd2" parent="Exterior/Storey4" unique_id=1516777065 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 15, -17.015)
+
+[node name="OuterConcrete14p5mC" parent="Exterior/Storey4" unique_id=1860164183 instance=ExtResource("66_hyv66")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 14.8, -16.15)
+
+[node name="OuterConcrete14p5mC2" parent="Exterior/Storey4" unique_id=191449781 instance=ExtResource("66_hyv66")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 14.8, -1.85)
+
+[node name="Storey5" type="Node3D" parent="Exterior" unique_id=704727152]
+
+[node name="OuterConcrete8mDoorWindowB" parent="Exterior/Storey5" unique_id=1082304738 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC" parent="Exterior/Storey5" unique_id=1282125013 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 18.5, -16)
+
+[node name="WindowBalconyShutB" parent="Exterior/Storey5" unique_id=760777385 instance=ExtResource("44_weyb4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 18.55, -2)
+
+[node name="Window200x130ShutB" parent="Exterior/Storey5" unique_id=2061517832 instance=ExtResource("45_x4lcw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 19.45, -2)
+
+[node name="Window160x110ShutB" parent="Exterior/Storey5" unique_id=191184367 instance=ExtResource("46_5hncb")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.5, 19.5, -16)
+
+[node name="FrontDoor" parent="Exterior/Storey5" unique_id=1193765079 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.5, 18.55, -16)
+
+[node name="Slab8x14p3" parent="Exterior/Storey5" unique_id=2079297719 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.5, -1.85)
+
+[node name="Slab8x1p85" parent="Exterior/Storey5" unique_id=6924485 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.5, 0)
+
+[node name="Slab8x1p852" parent="Exterior/Storey5" unique_id=320970787 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.5, -16.15)
+
+[node name="RailingPanel8m" parent="Exterior/Storey5" unique_id=2045990539 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 18.5, 0)
+
+[node name="RailingPanel8m2" parent="Exterior/Storey5" unique_id=1717171548 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 18.5, -18)
+
+[node name="GasMeter" parent="Exterior/Storey5" unique_id=299764483 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.45, 19.5, -16.15)
+
+[node name="WallLight" parent="Exterior/Storey5" unique_id=775381656 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.55, 20.6, -16.15)
+
+[node name="AcOutdoorUnit" parent="Exterior/Storey5" unique_id=2129683178 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.98, 18.5, -1.6)
+
+[node name="PlantLarge" parent="Exterior/Storey5" unique_id=884422017 instance=ExtResource("50_7v3x4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 18.5, -0.8)
+
+[node name="OuterConcrete8mDoorWindowB2" parent="Exterior/Storey5" unique_id=622328004 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 18.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC2" parent="Exterior/Storey5" unique_id=358348137 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 18.5, -16)
+
+[node name="WindowBalcony" parent="Exterior/Storey5" unique_id=1003956623 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 18.55, -2)
+
+[node name="Window200x130" parent="Exterior/Storey5" unique_id=1292987593 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 19.45, -2)
+
+[node name="Window160x110" parent="Exterior/Storey5" unique_id=1274163577 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 19.5, -16)
+
+[node name="FrontDoor2" parent="Exterior/Storey5" unique_id=1704812775 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.5, 18.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p32" parent="Exterior/Storey5" unique_id=280482216 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 18.5, -1.85)
+
+[node name="Slab8x1p853" parent="Exterior/Storey5" unique_id=1311574550 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 18.5, 0)
+
+[node name="Slab8x1p854" parent="Exterior/Storey5" unique_id=1500508038 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 18.5, -16.15)
+
+[node name="RailingGlass8m" parent="Exterior/Storey5" unique_id=1271731363 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 18.5, 0)
+
+[node name="RailingPanel8m3" parent="Exterior/Storey5" unique_id=200967710 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 18.5, -18)
+
+[node name="GasMeter2" parent="Exterior/Storey5" unique_id=171196159 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.45, 19.5, -16.15)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Storey5" unique_id=1551651179 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.98, 18.5, -1.6)
+
+[node name="CartonLarge" parent="Exterior/Storey5" unique_id=1809799565 instance=ExtResource("49_osky0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 18.5, -16.45)
+
+[node name="OuterConcrete8mDoorWindowB3" parent="Exterior/Storey5" unique_id=1996107278 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 18.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC3" parent="Exterior/Storey5" unique_id=1158436861 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 18.5, -16)
+
+[node name="WindowBalcony2" parent="Exterior/Storey5" unique_id=1199831590 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.7, 18.55, -2)
+
+[node name="Window200x1302" parent="Exterior/Storey5" unique_id=1101028838 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.2, 19.45, -2)
+
+[node name="Window160x1102" parent="Exterior/Storey5" unique_id=859099501 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.5, 19.5, -16)
+
+[node name="FrontDoor3" parent="Exterior/Storey5" unique_id=192175351 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.5, 18.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p33" parent="Exterior/Storey5" unique_id=281464539 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 18.5, -1.85)
+
+[node name="Slab8x1p855" parent="Exterior/Storey5" unique_id=454726479 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 18.5, 0)
+
+[node name="Slab8x1p856" parent="Exterior/Storey5" unique_id=668521072 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 18.5, -16.15)
+
+[node name="RailingBars8m" parent="Exterior/Storey5" unique_id=117983398 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 18.5, 0)
+
+[node name="RailingPanel8m4" parent="Exterior/Storey5" unique_id=740444810 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 18.5, -18)
+
+[node name="GasMeter3" parent="Exterior/Storey5" unique_id=565849171 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27.45, 19.5, -16.15)
+
+[node name="WallLight2" parent="Exterior/Storey5" unique_id=638682078 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 25.55, 20.6, -16.15)
+
+[node name="LaundryLine" parent="Exterior/Storey5" unique_id=455139410 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.1, 20.8, -0.75)
+
+[node name="OuterConcrete8mDoorWindowB4" parent="Exterior/Storey5" unique_id=1086200731 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 18.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC4" parent="Exterior/Storey5" unique_id=1106402651 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 18.5, -16)
+
+[node name="WindowBalconyShutLit" parent="Exterior/Storey5" unique_id=1272187197 instance=ExtResource("70_hifj7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.7, 18.55, -2)
+
+[node name="Window200x130ShutLit" parent="Exterior/Storey5" unique_id=1421683976 instance=ExtResource("71_lj4jf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.2, 19.45, -2)
+
+[node name="Window160x110ShutLit" parent="Exterior/Storey5" unique_id=685228050 instance=ExtResource("72_talnh")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 19.5, -16)
+
+[node name="FrontDoor4" parent="Exterior/Storey5" unique_id=2104394087 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.5, 18.55, -16)
+
+[node name="Slab8x14p34" parent="Exterior/Storey5" unique_id=941812888 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 18.5, -1.85)
+
+[node name="Slab8x1p857" parent="Exterior/Storey5" unique_id=1480225902 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 18.5, 0)
+
+[node name="Slab8x1p858" parent="Exterior/Storey5" unique_id=332599994 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 18.5, -16.15)
+
+[node name="RailingPanel8m5" parent="Exterior/Storey5" unique_id=1280045570 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 18.5, 0)
+
+[node name="RailingPanel8m6" parent="Exterior/Storey5" unique_id=1849193921 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 18.5, -18)
+
+[node name="GasMeter4" parent="Exterior/Storey5" unique_id=1953423891 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 35.45, 19.5, -16.15)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Storey5" unique_id=2087754892 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.98, 18.5, -1.6)
+
+[node name="Slab4x6p15" parent="Exterior/Storey5" unique_id=877831002 instance=ExtResource("51_yy7hf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 18.5, -1.85)
+
+[node name="Slab4x1p85" parent="Exterior/Storey5" unique_id=560824355 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 18.5, 0)
+
+[node name="Slab4x1p852" parent="Exterior/Storey5" unique_id=1971500577 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 18.5, -16.15)
+
+[node name="RailingBars4m" parent="Exterior/Storey5" unique_id=789102144 instance=ExtResource("53_jkhn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 18.5, 0)
+
+[node name="RailingPanel4m" parent="Exterior/Storey5" unique_id=1518048564 instance=ExtResource("54_ng0d5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 18.5, -18)
+
+[node name="OuterConcrete4m" parent="Exterior/Storey5" unique_id=858677566 instance=ExtResource("55_31whx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 18.5, -2)
+
+[node name="RiserLouvre" parent="Exterior/Storey5" unique_id=1977402899 instance=ExtResource("56_gjcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 18.9, -1.85)
+
+[node name="BalconyWall" parent="Exterior/Storey5" unique_id=785272611 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 18.5, -0.985)
+
+[node name="BalconyWall2" parent="Exterior/Storey5" unique_id=2143274845 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 18.5, -0.985)
+
+[node name="BalconyWall3" parent="Exterior/Storey5" unique_id=1733617006 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 18.5, -0.985)
+
+[node name="BalconyWall4" parent="Exterior/Storey5" unique_id=1471956583 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 18.5, -0.985)
+
+[node name="BalconyWall5" parent="Exterior/Storey5" unique_id=1194349217 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 18.5, -0.985)
+
+[node name="BalconyWall6" parent="Exterior/Storey5" unique_id=685787138 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 18.5, -0.985)
+
+[node name="GalleryEnd" parent="Exterior/Storey5" unique_id=532716140 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 18.5, -17.015)
+
+[node name="GalleryEnd2" parent="Exterior/Storey5" unique_id=1727607947 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 18.5, -17.015)
+
+[node name="OuterConcrete14p5mB" parent="Exterior/Storey5" unique_id=812251163 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 18.3, -16.15)
+
+[node name="OuterConcrete14p5mB2" parent="Exterior/Storey5" unique_id=350989858 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 18.3, -1.85)
+
+[node name="Storey6" type="Node3D" parent="Exterior" unique_id=1684898926]
+
+[node name="OuterConcrete8mDoorWindowD" parent="Exterior/Storey6" unique_id=403908066 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22, -2)
+
+[node name="OuterConcrete8mDoorWindowE" parent="Exterior/Storey6" unique_id=422392457 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 22, -16)
+
+[node name="WindowBalcony" parent="Exterior/Storey6" unique_id=165850703 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 22.05, -2)
+
+[node name="Window200x130" parent="Exterior/Storey6" unique_id=42895501 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 22.95, -2)
+
+[node name="Window160x110" parent="Exterior/Storey6" unique_id=1103355679 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.5, 23, -16)
+
+[node name="FrontDoor" parent="Exterior/Storey6" unique_id=303807316 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.5, 22.05, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p3" parent="Exterior/Storey6" unique_id=1523359492 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22, -1.85)
+
+[node name="Slab8x1p85" parent="Exterior/Storey6" unique_id=242172316 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22, 0)
+
+[node name="Slab8x1p852" parent="Exterior/Storey6" unique_id=605731039 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22, -16.15)
+
+[node name="RailingBars8m" parent="Exterior/Storey6" unique_id=1866813533 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22, 0)
+
+[node name="RailingPanel8m" parent="Exterior/Storey6" unique_id=781704541 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 22, -18)
+
+[node name="GasMeter" parent="Exterior/Storey6" unique_id=511760927 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.45, 23, -16.15)
+
+[node name="AcOutdoorUnit" parent="Exterior/Storey6" unique_id=108025821 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.98, 22, -1.6)
+
+[node name="LaundryLine" parent="Exterior/Storey6" unique_id=642118265 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, 24.3, -0.75)
+
+[node name="OuterConcrete8mDoorWindowD2" parent="Exterior/Storey6" unique_id=121269192 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 22, -2)
+
+[node name="OuterConcrete8mDoorWindowE2" parent="Exterior/Storey6" unique_id=571029038 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 22, -16)
+
+[node name="WindowBalconyShutLit" parent="Exterior/Storey6" unique_id=772616956 instance=ExtResource("70_hifj7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 22.05, -2)
+
+[node name="Window200x130ShutLit" parent="Exterior/Storey6" unique_id=281847934 instance=ExtResource("71_lj4jf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 22.95, -2)
+
+[node name="Window160x110ShutLit" parent="Exterior/Storey6" unique_id=33504299 instance=ExtResource("72_talnh")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 23, -16)
+
+[node name="FrontDoor2" parent="Exterior/Storey6" unique_id=1365914200 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.5, 22.05, -16)
+
+[node name="Slab8x14p32" parent="Exterior/Storey6" unique_id=1278598289 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 22, -1.85)
+
+[node name="Slab8x1p853" parent="Exterior/Storey6" unique_id=483895196 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 22, 0)
+
+[node name="Slab8x1p854" parent="Exterior/Storey6" unique_id=1570067474 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 22, -16.15)
+
+[node name="RailingPanel8m2" parent="Exterior/Storey6" unique_id=1350017598 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 22, 0)
+
+[node name="RailingPanel8m3" parent="Exterior/Storey6" unique_id=471316549 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 22, -18)
+
+[node name="GasMeter2" parent="Exterior/Storey6" unique_id=1377545449 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.45, 23, -16.15)
+
+[node name="WallLight" parent="Exterior/Storey6" unique_id=1520633886 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.55, 24.1, -16.15)
+
+[node name="OuterConcrete8mDoorWindowD3" parent="Exterior/Storey6" unique_id=826581642 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 22, -2)
+
+[node name="OuterConcrete8mDoorWindowE3" parent="Exterior/Storey6" unique_id=1428256446 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 22, -16)
+
+[node name="WindowBalcony2" parent="Exterior/Storey6" unique_id=35399897 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.7, 22.05, -2)
+
+[node name="Window200x1302" parent="Exterior/Storey6" unique_id=481162421 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.2, 22.95, -2)
+
+[node name="Window160x1102" parent="Exterior/Storey6" unique_id=945739616 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.5, 23, -16)
+
+[node name="FrontDoor3" parent="Exterior/Storey6" unique_id=974780503 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.5, 22.05, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p33" parent="Exterior/Storey6" unique_id=1128717345 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 22, -1.85)
+
+[node name="Slab8x1p855" parent="Exterior/Storey6" unique_id=1464905866 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 22, 0)
+
+[node name="Slab8x1p856" parent="Exterior/Storey6" unique_id=1377255277 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 22, -16.15)
+
+[node name="RailingGlass8m" parent="Exterior/Storey6" unique_id=1049783030 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 22, 0)
+
+[node name="RailingPanel8m4" parent="Exterior/Storey6" unique_id=426741149 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 22, -18)
+
+[node name="GasMeter3" parent="Exterior/Storey6" unique_id=2062541602 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27.45, 23, -16.15)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Storey6" unique_id=1980427827 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.98, 22, -1.6)
+
+[node name="PlantLarge" parent="Exterior/Storey6" unique_id=1210924752 instance=ExtResource("50_7v3x4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.2, 22, -0.8)
+
+[node name="CartonLarge" parent="Exterior/Storey6" unique_id=1306461863 instance=ExtResource("49_osky0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.6, 22, -16.45)
+
+[node name="OuterConcrete8mDoorWindowD4" parent="Exterior/Storey6" unique_id=2123556992 instance=ExtResource("60_gthfy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 22, -2)
+
+[node name="OuterConcrete8mDoorWindowE4" parent="Exterior/Storey6" unique_id=1747088920 instance=ExtResource("61_rku23")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 22, -16)
+
+[node name="WindowBalconyShutC" parent="Exterior/Storey6" unique_id=1801693210 instance=ExtResource("67_cfdk6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.7, 22.05, -2)
+
+[node name="Window200x130ShutC" parent="Exterior/Storey6" unique_id=1418015665 instance=ExtResource("68_25k77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.2, 22.95, -2)
+
+[node name="Window160x110ShutC" parent="Exterior/Storey6" unique_id=1964188036 instance=ExtResource("69_vm31j")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 23, -16)
+
+[node name="FrontDoor4" parent="Exterior/Storey6" unique_id=676563385 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.5, 22.05, -16)
+
+[node name="Slab8x14p34" parent="Exterior/Storey6" unique_id=152071242 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 22, -1.85)
+
+[node name="Slab8x1p857" parent="Exterior/Storey6" unique_id=256000743 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 22, 0)
+
+[node name="Slab8x1p858" parent="Exterior/Storey6" unique_id=1596550530 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 22, -16.15)
+
+[node name="RailingBars8m2" parent="Exterior/Storey6" unique_id=1830529527 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 22, 0)
+
+[node name="RailingPanel8m5" parent="Exterior/Storey6" unique_id=667539724 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 22, -18)
+
+[node name="GasMeter4" parent="Exterior/Storey6" unique_id=981570058 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 35.45, 23, -16.15)
+
+[node name="WallLight2" parent="Exterior/Storey6" unique_id=209042630 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 33.55, 24.1, -16.15)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Storey6" unique_id=1705135295 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.98, 22, -1.6)
+
+[node name="LaundryLine2" parent="Exterior/Storey6" unique_id=965012595 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.1, 24.3, -0.75)
+
+[node name="Slab4x6p15" parent="Exterior/Storey6" unique_id=807730251 instance=ExtResource("51_yy7hf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 22, -1.85)
+
+[node name="Slab4x1p85" parent="Exterior/Storey6" unique_id=312105727 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 22, 0)
+
+[node name="Slab4x1p852" parent="Exterior/Storey6" unique_id=979727579 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 22, -16.15)
+
+[node name="RailingBars4m" parent="Exterior/Storey6" unique_id=522386549 instance=ExtResource("53_jkhn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 22, 0)
+
+[node name="RailingPanel4m" parent="Exterior/Storey6" unique_id=441940477 instance=ExtResource("54_ng0d5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 22, -18)
+
+[node name="OuterConcrete4mB" parent="Exterior/Storey6" unique_id=1270446087 instance=ExtResource("65_oe42n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 22, -2)
+
+[node name="RiserLouvre" parent="Exterior/Storey6" unique_id=1523294272 instance=ExtResource("56_gjcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 22.4, -1.85)
+
+[node name="BalconyWall" parent="Exterior/Storey6" unique_id=234336530 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 22, -0.985)
+
+[node name="BalconyWall2" parent="Exterior/Storey6" unique_id=1246109044 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 22, -0.985)
+
+[node name="BalconyWall3" parent="Exterior/Storey6" unique_id=580449673 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 22, -0.985)
+
+[node name="BalconyWall4" parent="Exterior/Storey6" unique_id=1589108550 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 22, -0.985)
+
+[node name="BalconyWall5" parent="Exterior/Storey6" unique_id=1863852796 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 22, -0.985)
+
+[node name="BalconyWall6" parent="Exterior/Storey6" unique_id=1482195838 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 22, -0.985)
+
+[node name="GalleryEnd" parent="Exterior/Storey6" unique_id=810136794 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 22, -17.015)
+
+[node name="GalleryEnd2" parent="Exterior/Storey6" unique_id=1486474170 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 22, -17.015)
+
+[node name="OuterConcrete14p5mC" parent="Exterior/Storey6" unique_id=875428816 instance=ExtResource("66_hyv66")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 21.8, -16.15)
+
+[node name="OuterConcrete14p5mC2" parent="Exterior/Storey6" unique_id=1950887059 instance=ExtResource("66_hyv66")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 21.8, -1.85)
+
+[node name="Storey7" type="Node3D" parent="Exterior" unique_id=972748773]
+
+[node name="OuterConcrete8mDoorWindowB" parent="Exterior/Storey7" unique_id=640228497 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC" parent="Exterior/Storey7" unique_id=1760156217 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 25.5, -16)
+
+[node name="WindowBalconyShutA" parent="Exterior/Storey7" unique_id=82125296 instance=ExtResource("62_ao2l0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7, 25.55, -2)
+
+[node name="Window200x130ShutA" parent="Exterior/Storey7" unique_id=643210202 instance=ExtResource("63_tnl4y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 26.45, -2)
+
+[node name="Window160x110ShutA" parent="Exterior/Storey7" unique_id=1467828115 instance=ExtResource("64_k4upq")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.5, 26.5, -16)
+
+[node name="FrontDoor" parent="Exterior/Storey7" unique_id=1343525970 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 6.5, 25.55, -16)
+
+[node name="Slab8x14p3" parent="Exterior/Storey7" unique_id=1928242482 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.5, -1.85)
+
+[node name="Slab8x1p85" parent="Exterior/Storey7" unique_id=1679403001 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.5, 0)
+
+[node name="Slab8x1p852" parent="Exterior/Storey7" unique_id=192268738 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.5, -16.15)
+
+[node name="RailingGlass8m" parent="Exterior/Storey7" unique_id=1111846511 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 25.5, 0)
+
+[node name="RailingPanel8m" parent="Exterior/Storey7" unique_id=587884091 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8, 25.5, -18)
+
+[node name="GasMeter" parent="Exterior/Storey7" unique_id=459241904 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7.45, 26.5, -16.15)
+
+[node name="WallLight" parent="Exterior/Storey7" unique_id=1954141119 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.55, 27.6, -16.15)
+
+[node name="OuterConcrete8mDoorWindowB2" parent="Exterior/Storey7" unique_id=1992226314 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC2" parent="Exterior/Storey7" unique_id=547617505 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 25.5, -16)
+
+[node name="WindowBalcony" parent="Exterior/Storey7" unique_id=1050802485 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 25.55, -2)
+
+[node name="Window200x130" parent="Exterior/Storey7" unique_id=63472327 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 26.45, -2)
+
+[node name="Window160x110" parent="Exterior/Storey7" unique_id=469386777 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10.5, 26.5, -16)
+
+[node name="FrontDoor2" parent="Exterior/Storey7" unique_id=1243974703 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14.5, 25.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p32" parent="Exterior/Storey7" unique_id=1734000367 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, -1.85)
+
+[node name="Slab8x1p853" parent="Exterior/Storey7" unique_id=1354334596 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, 0)
+
+[node name="Slab8x1p854" parent="Exterior/Storey7" unique_id=1925916355 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, -16.15)
+
+[node name="RailingBars8m" parent="Exterior/Storey7" unique_id=1789111968 instance=ExtResource("47_tt3hu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, 0)
+
+[node name="RailingPanel8m2" parent="Exterior/Storey7" unique_id=1543075606 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16, 25.5, -18)
+
+[node name="GasMeter2" parent="Exterior/Storey7" unique_id=92235635 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 15.45, 26.5, -16.15)
+
+[node name="AcOutdoorUnit" parent="Exterior/Storey7" unique_id=972694126 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.98, 25.5, -1.6)
+
+[node name="LaundryLine" parent="Exterior/Storey7" unique_id=47342908 instance=ExtResource("48_lvlsg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.1, 27.8, -0.75)
+
+[node name="OuterConcrete8mDoorWindowB3" parent="Exterior/Storey7" unique_id=1272299051 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 25.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC3" parent="Exterior/Storey7" unique_id=575998033 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 25.5, -16)
+
+[node name="WindowBalconyShutC" parent="Exterior/Storey7" unique_id=1099863815 instance=ExtResource("67_cfdk6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.7, 25.55, -2)
+
+[node name="Window200x130ShutC" parent="Exterior/Storey7" unique_id=1358827152 instance=ExtResource("68_25k77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.2, 26.45, -2)
+
+[node name="Window160x110ShutC" parent="Exterior/Storey7" unique_id=306405304 instance=ExtResource("69_vm31j")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.5, 26.5, -16)
+
+[node name="FrontDoor3" parent="Exterior/Storey7" unique_id=1345628586 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.5, 25.55, -16)
+
+[node name="Slab8x14p33" parent="Exterior/Storey7" unique_id=190428743 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 25.5, -1.85)
+
+[node name="Slab8x1p855" parent="Exterior/Storey7" unique_id=780426497 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 25.5, 0)
+
+[node name="Slab8x1p856" parent="Exterior/Storey7" unique_id=1662607242 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 25.5, -16.15)
+
+[node name="RailingPanel8m3" parent="Exterior/Storey7" unique_id=1156247582 instance=ExtResource("42_cif18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 25.5, 0)
+
+[node name="RailingPanel8m4" parent="Exterior/Storey7" unique_id=495096412 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 25.5, -18)
+
+[node name="GasMeter3" parent="Exterior/Storey7" unique_id=499547213 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27.45, 26.5, -16.15)
+
+[node name="WallLight2" parent="Exterior/Storey7" unique_id=2115327285 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 25.55, 27.6, -16.15)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Storey7" unique_id=706524574 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.98, 25.5, -1.6)
+
+[node name="OuterConcrete8mDoorWindowB4" parent="Exterior/Storey7" unique_id=1122094903 instance=ExtResource("33_mtc5w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, -2)
+
+[node name="OuterConcrete8mDoorWindowC4" parent="Exterior/Storey7" unique_id=1218564856 instance=ExtResource("34_k8fm3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 25.5, -16)
+
+[node name="WindowBalcony2" parent="Exterior/Storey7" unique_id=333015055 instance=ExtResource("35_ta1o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.7, 25.55, -2)
+
+[node name="Window200x1302" parent="Exterior/Storey7" unique_id=354745172 instance=ExtResource("36_nx6ed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.2, 26.45, -2)
+
+[node name="Window160x1102" parent="Exterior/Storey7" unique_id=1594895460 instance=ExtResource("37_qa3vf")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 26.5, -16)
+
+[node name="FrontDoor4" parent="Exterior/Storey7" unique_id=220808676 instance=ExtResource("38_pjioi")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 34.5, 25.55, -16)
+open_angle = -95.0
+
+[node name="Slab8x14p34" parent="Exterior/Storey7" unique_id=1713285066 instance=ExtResource("39_2r2u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, -1.85)
+
+[node name="Slab8x1p857" parent="Exterior/Storey7" unique_id=963090955 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, 0)
+
+[node name="Slab8x1p858" parent="Exterior/Storey7" unique_id=2064939547 instance=ExtResource("40_olxec")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, -16.15)
+
+[node name="RailingGlass8m2" parent="Exterior/Storey7" unique_id=1715376186 instance=ExtResource("41_abeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, 0)
+
+[node name="RailingPanel8m5" parent="Exterior/Storey7" unique_id=538736295 instance=ExtResource("42_cif18")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 36, 25.5, -18)
+
+[node name="GasMeter4" parent="Exterior/Storey7" unique_id=1869542083 instance=ExtResource("43_toxyp")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 35.45, 26.5, -16.15)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Storey7" unique_id=388543799 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.98, 25.5, -1.6)
+
+[node name="CartonLarge" parent="Exterior/Storey7" unique_id=859310748 instance=ExtResource("49_osky0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.6, 25.5, -16.45)
+
+[node name="Slab4x6p15" parent="Exterior/Storey7" unique_id=1017784729 instance=ExtResource("51_yy7hf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 25.5, -1.85)
+
+[node name="Slab4x1p85" parent="Exterior/Storey7" unique_id=2025160985 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 25.5, 0)
+
+[node name="Slab4x1p852" parent="Exterior/Storey7" unique_id=818574646 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 25.5, -16.15)
+
+[node name="RailingBars4m" parent="Exterior/Storey7" unique_id=253406176 instance=ExtResource("53_jkhn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 25.5, 0)
+
+[node name="RailingPanel4m" parent="Exterior/Storey7" unique_id=2070752467 instance=ExtResource("54_ng0d5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 25.5, -18)
+
+[node name="OuterConcrete4m" parent="Exterior/Storey7" unique_id=475936056 instance=ExtResource("55_31whx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 25.5, -2)
+
+[node name="RiserLouvre" parent="Exterior/Storey7" unique_id=1764929175 instance=ExtResource("56_gjcnn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 25.9, -1.85)
+
+[node name="BalconyWall" parent="Exterior/Storey7" unique_id=1499433209 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 25.5, -0.985)
+
+[node name="BalconyWall2" parent="Exterior/Storey7" unique_id=1129658565 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, -0.985)
+
+[node name="BalconyWall3" parent="Exterior/Storey7" unique_id=2040613292 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 25.5, -0.985)
+
+[node name="BalconyWall4" parent="Exterior/Storey7" unique_id=159161811 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 25.5, -0.985)
+
+[node name="BalconyWall5" parent="Exterior/Storey7" unique_id=681204295 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, -0.985)
+
+[node name="BalconyWall6" parent="Exterior/Storey7" unique_id=2023958406 instance=ExtResource("57_lncr6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 25.5, -0.985)
+
+[node name="GalleryEnd" parent="Exterior/Storey7" unique_id=1396785186 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 25.5, -17.015)
+
+[node name="GalleryEnd2" parent="Exterior/Storey7" unique_id=464396762 instance=ExtResource("58_prgfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 25.5, -17.015)
+
+[node name="OuterConcrete14p5mB" parent="Exterior/Storey7" unique_id=64649066 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 25.3, -16.15)
+
+[node name="OuterConcrete14p5mB2" parent="Exterior/Storey7" unique_id=821431054 instance=ExtResource("59_omq6y")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 25.3, -1.85)
+
+[node name="Stairs" type="Node3D" parent="Exterior" unique_id=653920289]
+
+[node name="WallConcrete8m" parent="Exterior/Stairs" unique_id=207020657 instance=ExtResource("73_n2q56")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 0, -8.15)
+
+[node name="WallConcrete8mB" parent="Exterior/Stairs" unique_id=725406205 instance=ExtResource("74_30om7")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 0, -16.15)
+
+[node name="WallConcrete4mOpeningB" parent="Exterior/Stairs" unique_id=465660253 instance=ExtResource("75_kefs3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 0, -8)
+
+[node name="FloorConcrete4x8p15" parent="Exterior/Stairs" unique_id=1357962139 instance=ExtResource("76_y1a33")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -8)
+
+[node name="StairFlight2p2313Ground" parent="Exterior/Stairs" unique_id=439351996 instance=ExtResource("77_1451x")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 0.05, -13)
+
+[node name="StairFlight2p2313" parent="Exterior/Stairs" unique_id=1495523496 instance=ExtResource("78_gspra")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 2.275, -9.36)
+
+[node name="Landing3p7x1p21" parent="Exterior/Stairs" unique_id=615251371 instance=ExtResource("79_i5ucw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 2.275, -8.15)
+
+[node name="WallConcrete8mC" parent="Exterior/Stairs" unique_id=2026183579 instance=ExtResource("80_u12qw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 4.3, -8.15)
+
+[node name="WallConcrete8mD" parent="Exterior/Stairs" unique_id=1738556218 instance=ExtResource("81_lcu8h")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 4.3, -16.15)
+
+[node name="WallConcrete4mB" parent="Exterior/Stairs" unique_id=885942643 instance=ExtResource("82_ckpfa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 4.3, -8)
+
+[node name="Landing3p7x3p15" parent="Exterior/Stairs" unique_id=1343218947 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 4.5, -13)
+
+[node name="StairFlight1p7510" parent="Exterior/Stairs" unique_id=2019884456 instance=ExtResource("84_uear6")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 4.5, -13)
+
+[node name="StairFlight1p75102" parent="Exterior/Stairs" unique_id=1913496219 instance=ExtResource("84_uear6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 6.25, -10.2)
+
+[node name="Landing3p7x2p05" parent="Exterior/Stairs" unique_id=1574385413 instance=ExtResource("85_ylm3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 6.25, -8.15)
+
+[node name="WallLight" parent="Exterior/Stairs" unique_id=1421526951 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 6.8, -14.6)
+
+[node name="WallConcrete8mC2" parent="Exterior/Stairs" unique_id=1912840145 instance=ExtResource("80_u12qw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 7.8, -8.15)
+
+[node name="WallConcrete8mD2" parent="Exterior/Stairs" unique_id=1456472389 instance=ExtResource("81_lcu8h")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 7.8, -16.15)
+
+[node name="WallConcrete4mB2" parent="Exterior/Stairs" unique_id=1289572791 instance=ExtResource("82_ckpfa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 7.8, -8)
+
+[node name="Landing3p7x3p152" parent="Exterior/Stairs" unique_id=401965524 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 8, -13)
+
+[node name="StairFlight1p75103" parent="Exterior/Stairs" unique_id=852708214 instance=ExtResource("84_uear6")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 8, -13)
+
+[node name="StairFlight1p75104" parent="Exterior/Stairs" unique_id=2024723515 instance=ExtResource("84_uear6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 9.75, -10.2)
+
+[node name="Landing3p7x2p052" parent="Exterior/Stairs" unique_id=987426678 instance=ExtResource("85_ylm3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 9.75, -8.15)
+
+[node name="WallLight2" parent="Exterior/Stairs" unique_id=1558112376 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 10.3, -14.6)
+
+[node name="WallConcrete8mC3" parent="Exterior/Stairs" unique_id=1646741331 instance=ExtResource("80_u12qw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 11.3, -8.15)
+
+[node name="WallConcrete8mD3" parent="Exterior/Stairs" unique_id=958263259 instance=ExtResource("81_lcu8h")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 11.3, -16.15)
+
+[node name="WallConcrete4mB3" parent="Exterior/Stairs" unique_id=1173658131 instance=ExtResource("82_ckpfa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 11.3, -8)
+
+[node name="Landing3p7x3p153" parent="Exterior/Stairs" unique_id=21158597 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 11.5, -13)
+
+[node name="StairFlight1p75105" parent="Exterior/Stairs" unique_id=355662297 instance=ExtResource("84_uear6")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 11.5, -13)
+
+[node name="StairFlight1p75106" parent="Exterior/Stairs" unique_id=1542508317 instance=ExtResource("84_uear6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 13.25, -10.2)
+
+[node name="Landing3p7x2p053" parent="Exterior/Stairs" unique_id=2097836605 instance=ExtResource("85_ylm3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 13.25, -8.15)
+
+[node name="WallLight3" parent="Exterior/Stairs" unique_id=266288822 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 13.8, -14.6)
+
+[node name="WallConcrete8mC4" parent="Exterior/Stairs" unique_id=236616498 instance=ExtResource("80_u12qw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 14.8, -8.15)
+
+[node name="WallConcrete8mD4" parent="Exterior/Stairs" unique_id=1163435576 instance=ExtResource("81_lcu8h")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 14.8, -16.15)
+
+[node name="WallConcrete4mB4" parent="Exterior/Stairs" unique_id=388005403 instance=ExtResource("82_ckpfa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 14.8, -8)
+
+[node name="Landing3p7x3p154" parent="Exterior/Stairs" unique_id=1417807549 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 15, -13)
+
+[node name="StairFlight1p75107" parent="Exterior/Stairs" unique_id=273139359 instance=ExtResource("84_uear6")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 15, -13)
+
+[node name="StairFlight1p75108" parent="Exterior/Stairs" unique_id=930300884 instance=ExtResource("84_uear6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 16.75, -10.2)
+
+[node name="Landing3p7x2p054" parent="Exterior/Stairs" unique_id=141763613 instance=ExtResource("85_ylm3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 16.75, -8.15)
+
+[node name="WallLight4" parent="Exterior/Stairs" unique_id=549013155 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 17.3, -14.6)
+
+[node name="WallConcrete8mC5" parent="Exterior/Stairs" unique_id=1602709143 instance=ExtResource("80_u12qw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 18.3, -8.15)
+
+[node name="WallConcrete8mD5" parent="Exterior/Stairs" unique_id=261603557 instance=ExtResource("81_lcu8h")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 18.3, -16.15)
+
+[node name="WallConcrete4mB5" parent="Exterior/Stairs" unique_id=957644483 instance=ExtResource("82_ckpfa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 18.3, -8)
+
+[node name="Landing3p7x3p155" parent="Exterior/Stairs" unique_id=1054866937 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 18.5, -13)
+
+[node name="StairFlight1p75109" parent="Exterior/Stairs" unique_id=786190840 instance=ExtResource("84_uear6")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 18.5, -13)
+
+[node name="StairFlight1p751010" parent="Exterior/Stairs" unique_id=1665611720 instance=ExtResource("84_uear6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 20.25, -10.2)
+
+[node name="Landing3p7x2p055" parent="Exterior/Stairs" unique_id=8778077 instance=ExtResource("85_ylm3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 20.25, -8.15)
+
+[node name="WallLight5" parent="Exterior/Stairs" unique_id=634788295 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 20.8, -14.6)
+
+[node name="WallConcrete8mC6" parent="Exterior/Stairs" unique_id=558016116 instance=ExtResource("80_u12qw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 21.8, -8.15)
+
+[node name="WallConcrete8mD6" parent="Exterior/Stairs" unique_id=647140062 instance=ExtResource("81_lcu8h")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 21.8, -16.15)
+
+[node name="WallConcrete4mB6" parent="Exterior/Stairs" unique_id=1426207933 instance=ExtResource("82_ckpfa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 21.8, -8)
+
+[node name="Landing3p7x3p156" parent="Exterior/Stairs" unique_id=47279111 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 22, -13)
+
+[node name="StairFlight1p751011" parent="Exterior/Stairs" unique_id=1416869099 instance=ExtResource("84_uear6")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 22, -13)
+
+[node name="StairFlight1p751012" parent="Exterior/Stairs" unique_id=1513276583 instance=ExtResource("84_uear6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 23.75, -10.2)
+
+[node name="Landing3p7x2p056" parent="Exterior/Stairs" unique_id=1853326794 instance=ExtResource("85_ylm3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 23.75, -8.15)
+
+[node name="WallLight6" parent="Exterior/Stairs" unique_id=890602405 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 24.3, -14.6)
+
+[node name="WallConcrete8mC7" parent="Exterior/Stairs" unique_id=1203458015 instance=ExtResource("80_u12qw")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 25.3, -8.15)
+
+[node name="WallConcrete8mD7" parent="Exterior/Stairs" unique_id=671510362 instance=ExtResource("81_lcu8h")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 25.3, -16.15)
+
+[node name="WallConcrete4mB7" parent="Exterior/Stairs" unique_id=1251366563 instance=ExtResource("82_ckpfa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 25.3, -8)
+
+[node name="Landing3p7x3p157" parent="Exterior/Stairs" unique_id=1998824339 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 25.5, -13)
+
+[node name="StairFlight1p751013" parent="Exterior/Stairs" unique_id=935844151 instance=ExtResource("84_uear6")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 17.025, 25.5, -13)
+
+[node name="StairFlight1p751014" parent="Exterior/Stairs" unique_id=302846340 instance=ExtResource("84_uear6")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 18.975, 27.25, -10.2)
+
+[node name="Landing3p7x2p057" parent="Exterior/Stairs" unique_id=90118354 instance=ExtResource("85_ylm3v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 27.25, -8.15)
+
+[node name="WallLight7" parent="Exterior/Stairs" unique_id=1346399244 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 27.8, -14.6)
+
+[node name="WallLight8" parent="Exterior/Stairs" unique_id=1740083608 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 2.3, -14.6)
+
+[node name="Roof" type="Node3D" parent="Exterior" unique_id=478476939]
+
+[node name="Slab8p15x18" parent="Exterior/Roof" unique_id=868797850 instance=ExtResource("86_ec05q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 29, 0)
+
+[node name="Slab8x18" parent="Exterior/Roof" unique_id=1127767989 instance=ExtResource("87_qqklt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 29, 0)
+
+[node name="Slab4x8" parent="Exterior/Roof" unique_id=1279401999 instance=ExtResource("88_twfxq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 29, 0)
+
+[node name="Slab8x182" parent="Exterior/Roof" unique_id=1676492546 instance=ExtResource("87_qqklt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 29, 0)
+
+[node name="Slab8p15x182" parent="Exterior/Roof" unique_id=1100571277 instance=ExtResource("86_ec05q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 29, 0)
+
+[node name="Landing3p7x3p15" parent="Exterior/Roof" unique_id=1807737718 instance=ExtResource("83_tqccj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 29, -13)
+
+[node name="Slab4x1p85" parent="Exterior/Roof" unique_id=1622104850 instance=ExtResource("52_2470l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 29, -16.15)
+
+[node name="FloorRoof7p95x17p6" parent="Exterior/Roof" unique_id=1995093123 instance=ExtResource("89_0e5hs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 29, -0.2)
+
+[node name="FloorRoof7p85x17p6" parent="Exterior/Roof" unique_id=798572154 instance=ExtResource("90_kxtpo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 29, -0.2)
+
+[node name="FloorRoof4p3x7p65" parent="Exterior/Roof" unique_id=513935740 instance=ExtResource("91_cawui")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.85, 29, -0.2)
+
+[node name="FloorRoof4p3x1p65" parent="Exterior/Roof" unique_id=568259448 instance=ExtResource("92_jbfpf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.85, 29, -16.15)
+
+[node name="FloorRoof7p85x17p62" parent="Exterior/Roof" unique_id=652341080 instance=ExtResource("90_kxtpo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.15, 29, -0.2)
+
+[node name="FloorRoof7p95x17p62" parent="Exterior/Roof" unique_id=1656820277 instance=ExtResource("89_0e5hs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 29, -0.2)
+
+[node name="RoofParapet" parent="Exterior/Roof" unique_id=147823971 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3875, 29, -0.1)
+
+[node name="RoofParapet2" parent="Exterior/Roof" unique_id=420197540 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3875, 29, -17.9)
+
+[node name="RoofParapet3" parent="Exterior/Roof" unique_id=1378323876 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.4625, 29, -0.1)
+
+[node name="RoofParapet4" parent="Exterior/Roof" unique_id=722286437 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.4625, 29, -17.9)
+
+[node name="RoofParapet5" parent="Exterior/Roof" unique_id=988037129 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5375, 29, -0.1)
+
+[node name="RoofParapet6" parent="Exterior/Roof" unique_id=278508932 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5375, 29, -17.9)
+
+[node name="RoofParapet7" parent="Exterior/Roof" unique_id=1595736634 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.6125, 29, -0.1)
+
+[node name="RoofParapet8" parent="Exterior/Roof" unique_id=1744900957 instance=ExtResource("93_rvm40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.6125, 29, -17.9)
+
+[node name="RoofParapetSide" parent="Exterior/Roof" unique_id=422170566 instance=ExtResource("94_n4hd7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 29, -4.6)
+
+[node name="RoofParapetSide2" parent="Exterior/Roof" unique_id=804771348 instance=ExtResource("94_n4hd7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 29, -13.4)
+
+[node name="RoofParapetSide3" parent="Exterior/Roof" unique_id=565200221 instance=ExtResource("94_n4hd7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.05, 29, -4.6)
+
+[node name="RoofParapetSide4" parent="Exterior/Roof" unique_id=879389209 instance=ExtResource("94_n4hd7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.05, 29, -13.4)
+
+[node name="WallConcrete8mE" parent="Exterior/Roof" unique_id=1818695393 instance=ExtResource("95_hf3kv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 28.8, -8.15)
+
+[node name="WallConcrete8mWindow" parent="Exterior/Roof" unique_id=1393827014 instance=ExtResource("96_u7n13")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 28.8, -15.85)
+
+[node name="WallConcrete4mC" parent="Exterior/Roof" unique_id=2130073865 instance=ExtResource("97_64b8v")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 28.8, -8)
+
+[node name="WallConcrete4mD" parent="Exterior/Roof" unique_id=1636861235 instance=ExtResource("98_qa56b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.15, 29, -16)
+
+[node name="OuterConcrete8p5m" parent="Exterior/Roof" unique_id=1150698904 instance=ExtResource("99_5met2")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 16, 29, -16.15)
+
+[node name="OuterConcrete8p5mDoor" parent="Exterior/Roof" unique_id=453841578 instance=ExtResource("100_lwtfe")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20, 29, -7.85)
+
+[node name="OuterConcrete4mC" parent="Exterior/Roof" unique_id=581242729 instance=ExtResource("101_7acxk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 29, -8)
+
+[node name="OuterConcrete4mC2" parent="Exterior/Roof" unique_id=373807367 instance=ExtResource("101_7acxk")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 29, -16)
+
+[node name="Slab4p6x8p6" parent="Exterior/Roof" unique_id=657632390 instance=ExtResource("102_3g1y4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.7, 32, -7.7)
+
+[node name="RoofDoor" parent="Exterior/Roof" unique_id=1788201729 instance=ExtResource("14_i6ouu")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20, 29.05, -14.6)
+open_angle = -95.0
+
+[node name="RailingBars1p85m" parent="Exterior/Roof" unique_id=1067458977 instance=ExtResource("103_odtod")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 18, 29, -13.12)
+
+[node name="WallLight" parent="Exterior/Roof" unique_id=2122850574 instance=ExtResource("24_rka3v")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.15, 31.2, -14.6)
+
+[node name="WaterTank" parent="Exterior/Roof" unique_id=886189637 instance=ExtResource("104_ukwi4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 29.05, -11)
+
+[node name="WaterTank2" parent="Exterior/Roof" unique_id=763214071 instance=ExtResource("104_ukwi4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.2, 29.05, -11)
+
+[node name="WaterTank3" parent="Exterior/Roof" unique_id=109809723 instance=ExtResource("104_ukwi4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.5, 29.05, -12.5)
+
+[node name="RoofPlant" parent="Exterior/Roof" unique_id=50261178 instance=ExtResource("105_jkd6c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 29.05, -12.5)
+
+[node name="AcOutdoorUnit" parent="Exterior/Roof" unique_id=283584253 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 29.05, -2.2)
+
+[node name="AcOutdoorUnit2" parent="Exterior/Roof" unique_id=1453677009 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 29.05, -2.2)
+
+[node name="AcOutdoorUnit3" parent="Exterior/Roof" unique_id=1783332475 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 29.05, -2.2)
+
+[node name="AcOutdoorUnit4" parent="Exterior/Roof" unique_id=745736788 instance=ExtResource("25_duvoh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 29.05, -2.2)
+
+[node name="RadioMast" parent="Exterior/Roof" unique_id=1243897032 instance=ExtResource("106_v758r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.5, 29.05, -13.5)
+
+[node name="Sandbags" parent="Exterior/Roof" unique_id=1064289105 instance=ExtResource("107_4ctne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.5, 29.05, -3.5)
+
+[node name="SupplyCrate" parent="Exterior/Roof" unique_id=87137042 instance=ExtResource("108_7jm6d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.8, 29.05, -3.4)
+
+[node name="Interior" type="Node3D" parent="." unique_id=1719618823]
+
+[node name="Ground" type="Node3D" parent="Interior" unique_id=574177123]
+
+[node name="Diner" parent="Interior/Ground" unique_id=877079840 instance=ExtResource("109_ep4yh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="EntranceHall" parent="Interior/Ground" unique_id=27619888 instance=ExtResource("110_aec4p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -2)
+
+[node name="ToolShop" parent="Interior/Ground" unique_id=1773490014 instance=ExtResource("111_oth1o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -2)
+
+[node name="Garage" parent="Interior/Ground" unique_id=434342538 instance=ExtResource("112_uephi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, -2)
+
+[node name="Storey1" type="Node3D" parent="Interior" unique_id=1909002545]
+
+[node name="Flat101" parent="Interior/Storey1" unique_id=1878916994 instance=ExtResource("113_8vwbv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, -2)
+
+[node name="Flat103" parent="Interior/Storey1" unique_id=1891003962 instance=ExtResource("114_gt5d8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 4.5, -2)
+
+[node name="Flat104" parent="Interior/Storey1" unique_id=2034425854 instance=ExtResource("115_xtkdn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 4.5, -2)
+
+[node name="Storey2" type="Node3D" parent="Interior" unique_id=1604829541]
+
+[node name="Flat202" parent="Interior/Storey2" unique_id=1101834766 instance=ExtResource("116_3f4dl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, -2)
+
+[node name="Flat203" parent="Interior/Storey2" unique_id=821143086 instance=ExtResource("113_8vwbv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 8, -2)
+
+[node name="Storey3" type="Node3D" parent="Interior" unique_id=1591841256]
+
+[node name="Flat301" parent="Interior/Storey3" unique_id=1877249487 instance=ExtResource("117_jyvau")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.5, -2)
+
+[node name="Flat302" parent="Interior/Storey3" unique_id=1109028415 instance=ExtResource("114_gt5d8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 11.5, -2)
+
+[node name="Flat304" parent="Interior/Storey3" unique_id=598068131 instance=ExtResource("116_3f4dl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 11.5, -2)
+
+[node name="Storey4" type="Node3D" parent="Interior" unique_id=1763858419]
+
+[node name="Flat401" parent="Interior/Storey4" unique_id=442110383 instance=ExtResource("115_xtkdn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, -2)
+
+[node name="Flat404" parent="Interior/Storey4" unique_id=476904795 instance=ExtResource("113_8vwbv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 15, -2)
+
+[node name="Storey5" type="Node3D" parent="Interior" unique_id=901888517]
+
+[node name="Flat502" parent="Interior/Storey5" unique_id=1303141425 instance=ExtResource("113_8vwbv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 18.5, -2)
+
+[node name="Flat503" parent="Interior/Storey5" unique_id=640686266 instance=ExtResource("116_3f4dl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 18.5, -2)
+
+[node name="Storey6" type="Node3D" parent="Interior" unique_id=744990950]
+
+[node name="Flat601" parent="Interior/Storey6" unique_id=2023557805 instance=ExtResource("114_gt5d8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22, -2)
+
+[node name="Flat603" parent="Interior/Storey6" unique_id=1345740023 instance=ExtResource("115_xtkdn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 22, -2)
+
+[node name="Storey7" type="Node3D" parent="Interior" unique_id=627275916]
+
+[node name="Flat702" parent="Interior/Storey7" unique_id=2081167267 instance=ExtResource("115_xtkdn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, -2)
+
+[node name="Flat704" parent="Interior/Storey7" unique_id=1824393728 instance=ExtResource("117_jyvau")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, -2)

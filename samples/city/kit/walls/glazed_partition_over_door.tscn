@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/glazed_partition_over_door.res" id="1_agge8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cxg2i"]
+size = Vector3(1, 1.5, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ta7nk"]
+size = Vector3(0.04, 2.1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1k6c6"]
+size = Vector3(0.04, 2.1, 0.1)
+
+[node name="GlazedPartitionOverDoor" type="StaticBody3D" unique_id=1686466932]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=232754639]
+mesh = ExtResource("1_agge8")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=919141098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, 0)
+shape = SubResource("BoxShape3D_cxg2i")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1116403516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.48, 1.05, 0)
+shape = SubResource("BoxShape3D_ta7nk")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=402451314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 1.05, 0)
+shape = SubResource("BoxShape3D_1k6c6")

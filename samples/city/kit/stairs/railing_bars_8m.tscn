@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/stairs/meshes/railing_bars_8m.res" id="1_0wyec"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nvokp"]
+size = Vector3(8, 1.1, 0.12)
+
+[node name="RailingBars8m" type="StaticBody3D" unique_id=1513714564]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=577798856]
+mesh = ExtResource("1_0wyec")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=217689533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.55, -0.06)
+shape = SubResource("BoxShape3D_nvokp")

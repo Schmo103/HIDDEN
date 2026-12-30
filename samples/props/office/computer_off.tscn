@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/computer_off.res" id="1_jetao"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g63tk"]
+size = Vector3(0.42, 0.48, 0.42)
+
+[node name="ComputerOff" type="StaticBody3D" unique_id=325971635]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=855109992]
+visibility_range_end = 32.0
+mesh = ExtResource("1_jetao")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1695408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, -0.1)
+shape = SubResource("BoxShape3D_g63tk")

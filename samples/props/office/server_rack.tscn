@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/server_rack.res" id="1_o0hhf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eg5pp"]
+size = Vector3(0.62, 2.05, 0.84)
+
+[node name="ServerRack" type="StaticBody3D" unique_id=338491773]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=481899969]
+visibility_range_end = 51.0
+mesh = ExtResource("1_o0hhf")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1633412661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.025, 0)
+shape = SubResource("BoxShape3D_eg5pp")

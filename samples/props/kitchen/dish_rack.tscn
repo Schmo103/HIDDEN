@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/dish_rack.res" id="1_xxlyx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4rrr8"]
+size = Vector3(0.447605, 0.2171795, 0.32751477)
+
+[node name="DishRack" type="StaticBody3D" unique_id=1522889918]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1725746026]
+cast_shadow = 0
+visibility_range_end = 26.0
+mesh = ExtResource("1_xxlyx")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1273071197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00019718707, 0.124639004, 0.00019335747)
+shape = SubResource("BoxShape3D_4rrr8")

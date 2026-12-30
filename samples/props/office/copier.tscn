@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/copier.res" id="1_l04rw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x4wc8"]
+size = Vector3(0.7, 1.05, 0.64)
+
+[node name="Copier" type="StaticBody3D" unique_id=1116734731]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=577049432]
+visibility_range_end = 39.0
+mesh = ExtResource("1_l04rw")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1776367608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.525, 0)
+shape = SubResource("BoxShape3D_x4wc8")

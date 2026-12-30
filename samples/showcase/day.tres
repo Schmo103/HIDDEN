@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="LightingPreset" format=3]
+
+[ext_resource type="Script" path="res://samples/showcase/lighting_preset.gd" id="1_ntf33"]
+[ext_resource type="Material" path="res://samples/materials/sky_day.tres" id="2_pvqet"]
+
+[resource]
+script = ExtResource("1_ntf33")
+sky = ExtResource("2_pvqet")
+sun_rotation = Vector3(-27, 68, 0)
+sun_colour = Color(1, 0.83, 0.6, 1)
+sun_energy = 1.25
+shadow_colour = Color(0.55, 0.6, 0.86, 1)
+shadow_light = 0.7
+fog_colour = Color(0.66, 0.74, 0.82, 1)
+fog_density = 0.0022

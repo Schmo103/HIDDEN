@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/stacking_chair_red.res" id="1_bkrc6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qviu4"]
+size = Vector3(0.44, 0.46, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qnmcf"]
+size = Vector3(0.42, 0.4, 0.06)
+
+[node name="StackingChairRed" type="StaticBody3D" unique_id=480604854]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=764622054]
+visibility_range_end = 33.0
+mesh = ExtResource("1_bkrc6")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1549195542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_qviu4")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1492499692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.66, -0.22)
+shape = SubResource("BoxShape3D_qnmcf")

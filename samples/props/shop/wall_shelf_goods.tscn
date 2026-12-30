@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/shop/meshes/wall_shelf_goods.res" id="1_0o3ob"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3s0uv"]
+size = Vector3(1.5, 2.1, 0.45)
+
+[node name="WallShelfGoods" type="StaticBody3D" unique_id=1587804897]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=904471277]
+visibility_range_end = 55.0
+mesh = ExtResource("1_0o3ob")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2031501927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
+shape = SubResource("BoxShape3D_3s0uv")

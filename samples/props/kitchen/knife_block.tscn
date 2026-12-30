@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/knife_block.res" id="1_ey81r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xrmm7"]
+size = Vector3(0.1, 0.2945628, 0.17452282)
+
+[node name="KnifeBlock" type="StaticBody3D" unique_id=1526587440]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=989432593]
+cast_shadow = 0
+visibility_range_end = 23.0
+mesh = ExtResource("1_ey81r")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1941392936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1345269, -0.019999996)
+shape = SubResource("BoxShape3D_xrmm7")

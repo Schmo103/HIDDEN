@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/street_24m/street_24m_mesh.res" id="1_gjnwh"]
+[ext_resource type="Shape3D" path="res://samples/city/street_24m/street_24m_collision.res" id="2_oemhh"]
+
+[node name="Street24m" type="Node3D" unique_id=184193340]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=832174958]
+mesh = ExtResource("1_gjnwh")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=775142816]
+
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1664712408]
+shape = ExtResource("2_oemhh")

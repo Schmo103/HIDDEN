@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_plaster_12m_door_window.res" id="1_p6vw1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cpamf"]
+size = Vector3(3.05, 4.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wgraj"]
+size = Vector3(1.6, 1.95, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4gv4v"]
+size = Vector3(1.6, 1.25, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2ybs6"]
+size = Vector3(3.7, 4.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5gf2r"]
+size = Vector3(1, 2.1, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m054u"]
+size = Vector3(2.35, 4.2, 0.15)
+
+[node name="WallPlaster12mDoorWindow" type="StaticBody3D" unique_id=1633386079]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1037235879]
+visibility_range_end = 85.0
+mesh = ExtResource("1_p6vw1")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1692857282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.525, 2.1, 0.075)
+shape = SubResource("BoxShape3D_cpamf")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1061601892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.85, 0.975, 0.075)
+shape = SubResource("BoxShape3D_wgraj")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=757775681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.85, 3.575, 0.075)
+shape = SubResource("BoxShape3D_4gv4v")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1042939711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 2.1, 0.075)
+shape = SubResource("BoxShape3D_2ybs6")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=592658267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.85, 3.15, 0.075)
+shape = SubResource("BoxShape3D_5gf2r")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=1833606598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.525, 2.1, 0.075)
+shape = SubResource("BoxShape3D_m054u")

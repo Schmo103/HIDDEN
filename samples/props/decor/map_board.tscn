@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/map_board.res" id="1_aqkth"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gf7tb"]
+size = Vector3(1.6, 1.1999999, 0.024)
+
+[node name="MapBoard" type="StaticBody3D" unique_id=89576669]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1764328493]
+visibility_range_end = 46.0
+mesh = ExtResource("1_aqkth")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1111977333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.012)
+shape = SubResource("BoxShape3D_gf7tb")

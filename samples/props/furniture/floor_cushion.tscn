@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/floor_cushion.res" id="1_17450"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uamd1"]
+size = Vector3(0.58, 0.155, 0.58)
+
+[node name="FloorCushion" type="StaticBody3D" unique_id=292452296]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1245283069]
+visibility_range_end = 30.0
+mesh = ExtResource("1_17450")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1113171163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+shape = SubResource("BoxShape3D_uamd1")

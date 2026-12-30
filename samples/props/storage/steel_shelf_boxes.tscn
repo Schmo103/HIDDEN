@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/steel_shelf_boxes.res" id="1_b1teb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rdl1u"]
+size = Vector3(1.62, 2.05, 0.5)
+
+[node name="SteelShelfBoxes" type="StaticBody3D" unique_id=1452672190]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=259391854]
+visibility_range_end = 55.0
+mesh = ExtResource("1_b1teb")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=537771406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.025, 0)
+shape = SubResource("BoxShape3D_rdl1u")

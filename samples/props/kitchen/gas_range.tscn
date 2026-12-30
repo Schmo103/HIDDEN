@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/gas_range.res" id="1_kidmj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w4y0i"]
+size = Vector3(0.62, 0.9, 0.62)
+
+[node name="GasRange" type="StaticBody3D" unique_id=1701743149]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=21507519]
+visibility_range_end = 36.0
+mesh = ExtResource("1_kidmj")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=190931647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_w4y0i")

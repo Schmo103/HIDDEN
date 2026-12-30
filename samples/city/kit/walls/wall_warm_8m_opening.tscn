@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_warm_8m_opening.res" id="1_lwrav"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p2y4l"]
+size = Vector3(0.85, 3.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mop1q"]
+size = Vector3(3, 0.7, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bcrg4"]
+size = Vector3(3.85, 3.2, 0.15)
+
+[node name="WallWarm8mOpening" type="StaticBody3D" unique_id=1011659225]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=27635878]
+visibility_range_end = 85.0
+mesh = ExtResource("1_lwrav")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=304279397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.425, 1.6, 0.075)
+shape = SubResource("BoxShape3D_p2y4l")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1216170402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.35, 2.85, 0.075)
+shape = SubResource("BoxShape3D_mop1q")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=756872353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.775, 1.6, 0.075)
+shape = SubResource("BoxShape3D_bcrg4")

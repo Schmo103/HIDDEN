@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/television.res" id="1_65ctv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tsma4"]
+size = Vector3(0.86, 0.68, 0.32)
+
+[node name="Television" type="StaticBody3D" unique_id=1728813652]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1712333047]
+visibility_range_end = 37.0
+mesh = ExtResource("1_65ctv")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1193622819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, -0.08)
+shape = SubResource("BoxShape3D_tsma4")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/oil_drum_yellow.res" id="1_g0ht3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3otbf"]
+size = Vector3(0.586, 0.9, 0.5817274)
+
+[node name="OilDrumYellow" type="StaticBody3D" unique_id=336274424]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=460353069]
+visibility_range_end = 35.0
+mesh = ExtResource("1_g0ht3")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=582456042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_3otbf")

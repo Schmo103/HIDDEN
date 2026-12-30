@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/blueprints.res" id="1_qb7qa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qxi2l"]
+size = Vector3(0.6310632, 0.04700002, 0.5419743)
+
+[node name="Blueprints" type="StaticBody3D" unique_id=836916856]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1168617157]
+visibility_range_end = 30.0
+mesh = ExtResource("1_qb7qa")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1006348426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005531609, 0.02350001, -0.050987154)
+shape = SubResource("BoxShape3D_qxi2l")

@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lobby/meshes/tree_indoor.res" id="1_l5dd8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iapjb"]
+size = Vector3(0.8, 0.6, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0hgk2"]
+size = Vector3(0.2, 1.6, 0.2)
+
+[node name="TreeIndoor" type="StaticBody3D" unique_id=1183440419]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1873109813]
+visibility_range_end = 60.0
+mesh = ExtResource("1_l5dd8")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1319648159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("BoxShape3D_iapjb")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=473261269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+shape = SubResource("BoxShape3D_0hgk2")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/steel_range.res" id="1_nsu4t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fug1i"]
+size = Vector3(1.24, 0.9, 0.8)
+
+[node name="SteelRange" type="StaticBody3D" unique_id=826345056]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=380842725]
+visibility_range_end = 44.0
+mesh = ExtResource("1_nsu4t")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=501813676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_fug1i")

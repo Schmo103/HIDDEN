@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://samples/materials/painted.gdshader" id="1_m7h05"]
+[ext_resource type="Texture2D" path="res://samples/aliens/listener/listener_albedo.png" id="2_astwp"]
+[ext_resource type="Texture2D" path="res://samples/aliens/listener/listener_emit.png" id="3_piphw"]
+[ext_resource type="Texture2D" path="res://samples/aliens/listener/listener_normal.png" id="4_vdych"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_m7h05")
+shader_parameter/albedo_texture = ExtResource("2_astwp")
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/normal_texture = ExtResource("4_vdych")
+shader_parameter/normal_strength = 0.4
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/world_mapping = false
+shader_parameter/glow_texture = ExtResource("3_piphw")
+shader_parameter/glow_strength = 3.5
+shader_parameter/step_softness = 0.05
+shader_parameter/lamp_softness = 0.4
+shader_parameter/middle_tone = 0.55
+shader_parameter/highlight = 0.0

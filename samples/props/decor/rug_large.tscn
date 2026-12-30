@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/rug_large.res" id="1_83fef"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_txfws"]
+size = Vector3(2.75, 0.02, 2)
+
+[node name="RugLarge" type="StaticBody3D" unique_id=1182598451]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=366031668]
+visibility_range_end = 60.0
+mesh = ExtResource("1_83fef")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1526747278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+shape = SubResource("BoxShape3D_txfws")

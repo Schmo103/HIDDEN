@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/paper_tray.res" id="1_4qyie"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_thtx1"]
+size = Vector3(0.26, 0.11400001, 0.34)
+
+[node name="PaperTray" type="StaticBody3D" unique_id=206687720]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1055595426]
+cast_shadow = 0
+visibility_range_end = 24.0
+mesh = ExtResource("1_4qyie")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1561364998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.057000004, 0)
+shape = SubResource("BoxShape3D_thtx1")

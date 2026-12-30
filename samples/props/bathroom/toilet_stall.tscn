@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/toilet_stall.res" id="1_el1et"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8husp"]
+size = Vector3(0.04, 1.95, 1.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_387gu"]
+size = Vector3(0.04, 1.95, 1.5)
+
+[node name="ToiletStall" type="StaticBody3D" unique_id=272145723]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=915912751]
+visibility_range_end = 56.0
+mesh = ExtResource("1_el1et")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=960492936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.075, 0)
+shape = SubResource("BoxShape3D_8husp")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1648728960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.075, 0)
+shape = SubResource("BoxShape3D_387gu")

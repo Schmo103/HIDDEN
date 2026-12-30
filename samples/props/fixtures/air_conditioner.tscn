@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/air_conditioner.res" id="1_531bm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_56t4w"]
+size = Vector3(0.86, 0.28, 0.20500001)
+
+[node name="AirConditioner" type="StaticBody3D" unique_id=2040794787]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=932861793]
+visibility_range_end = 31.0
+mesh = ExtResource("1_531bm")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1949820670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0.112500004)
+shape = SubResource("BoxShape3D_56t4w")

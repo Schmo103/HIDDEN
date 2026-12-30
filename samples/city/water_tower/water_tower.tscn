@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/water_tower/water_tower_mesh.res" id="1_xulp4"]
+[ext_resource type="Shape3D" path="res://samples/city/water_tower/water_tower_collision.res" id="2_vfvi2"]
+
+[node name="WaterTower" type="Node3D" unique_id=1678651931]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1547182806]
+mesh = ExtResource("1_xulp4")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=944937656]
+
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=576350910]
+shape = ExtResource("2_vfvi2")

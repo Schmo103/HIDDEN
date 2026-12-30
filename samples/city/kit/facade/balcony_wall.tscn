@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/facade/meshes/balcony_wall.res" id="1_5o4bl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mja5v"]
+size = Vector3(0.15, 3.3, 1.73)
+
+[node name="BalconyWall" type="StaticBody3D" unique_id=271656404]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=155403535]
+mesh = ExtResource("1_5o4bl")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=968721447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0)
+shape = SubResource("BoxShape3D_mja5v")

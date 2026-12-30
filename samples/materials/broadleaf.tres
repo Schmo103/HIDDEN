@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://samples/materials/foliage.gdshader" id="1_p75ql"]
+[ext_resource type="Texture2D" path="res://samples/materials/textures/broadleaf_albedo.png" id="2_jm8fd"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_p75ql")
+shader_parameter/albedo_texture = ExtResource("2_jm8fd")
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/cutout = 0.4
+shader_parameter/light_through = 0.45
+shader_parameter/wind_strength = 0.08
+shader_parameter/wind_speed = 1.4
+shader_parameter/bend_height = 9.0

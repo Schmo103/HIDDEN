@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/calendar.res" id="1_pymsv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b0xj3"]
+size = Vector3(0.35, 0.5414142, 0.02)
+
+[node name="Calendar" type="StaticBody3D" unique_id=1607222074]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2089944113]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("1_pymsv")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1346666354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.030707106, 0.008)
+shape = SubResource("BoxShape3D_b0xj3")

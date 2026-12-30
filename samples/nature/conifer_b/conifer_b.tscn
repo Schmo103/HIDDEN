@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/nature/conifer_b/conifer_b_mesh.res" id="1_xecnn"]
+[ext_resource type="ArrayMesh" path="res://samples/nature/conifer_b/conifer_b_leaves.res" id="2_l3dyo"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rm1t7"]
+height = 4.0
+radius = 0.35
+
+[node name="ConiferB" type="Node3D" unique_id=1092786525]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=765123982]
+mesh = ExtResource("1_xecnn")
+
+[node name="Leaves" type="MeshInstance3D" parent="." unique_id=1468672976]
+mesh = ExtResource("2_l3dyo")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=1533648633]
+
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1168846810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("CylinderShape3D_rm1t7")

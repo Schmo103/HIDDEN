@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/stock_pot.res" id="1_vmp7k"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pvb6a"]
+size = Vector3(0.52014655, 0.458, 0.4473993)
+
+[node name="StockPot" type="StaticBody3D" unique_id=1054362460]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1851533528]
+visibility_range_end = 30.0
+mesh = ExtResource("1_vmp7k")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=343607908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.229, 0)
+shape = SubResource("BoxShape3D_pvb6a")

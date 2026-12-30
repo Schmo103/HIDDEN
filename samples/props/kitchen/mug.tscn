@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/mug.res" id="1_mmgkn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i2d5s"]
+size = Vector3(0.11101027, 0.095, 0.08)
+
+[node name="Mug" type="StaticBody3D" unique_id=1069092594]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1663302051]
+cast_shadow = 0
+visibility_range_end = 20.0
+mesh = ExtResource("1_mmgkn")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1837514653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015505135, 0.0475, 0)
+shape = SubResource("BoxShape3D_i2d5s")

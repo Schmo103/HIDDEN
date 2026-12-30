@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/water_cooler.res" id="1_6kwn4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tcomw"]
+size = Vector3(0.32, 1.315, 0.385)
+
+[node name="WaterCooler" type="StaticBody3D" unique_id=1340142286]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=891120708]
+visibility_range_end = 38.0
+mesh = ExtResource("1_6kwn4")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1259423481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6575, 0.0325)
+shape = SubResource("BoxShape3D_tcomw")

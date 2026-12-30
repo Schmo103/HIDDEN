@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/bookshelf_low.res" id="1_6v64f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_at76y"]
+size = Vector3(1.2, 0.86, 0.34)
+
+[node name="BookshelfLow" type="StaticBody3D" unique_id=950856180]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=201295891]
+visibility_range_end = 39.0
+mesh = ExtResource("1_6v64f")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=38144819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+shape = SubResource("BoxShape3D_at76y")

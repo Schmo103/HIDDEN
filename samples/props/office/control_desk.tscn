@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/control_desk.res" id="1_4vxo5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_duy0o"]
+size = Vector3(1.8, 0.8, 0.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jih13"]
+size = Vector3(1.8, 0.55, 0.32)
+
+[node name="ControlDesk" type="StaticBody3D" unique_id=1984242672]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1665232611]
+visibility_range_end = 51.0
+mesh = ExtResource("1_4vxo5")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1024865607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+shape = SubResource("BoxShape3D_duy0o")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=791571209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.075, -0.28)
+shape = SubResource("BoxShape3D_jih13")

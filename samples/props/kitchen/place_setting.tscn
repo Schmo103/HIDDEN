@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/place_setting.res" id="1_1t5ic"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x0jcg"]
+size = Vector3(0.29000002, 0.035263762, 0.33845693)
+
+[node name="PlaceSetting" type="StaticBody3D" unique_id=1348287346]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=656217821]
+cast_shadow = 0
+visibility_range_end = 24.0
+mesh = ExtResource("1_1t5ic")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1950117565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0069999993, 0.017631881, -0.06577155)
+shape = SubResource("BoxShape3D_x0jcg")

@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_green_5m_opening.res" id="1_d172u"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_me65u"]
+size = Vector3(0.85, 3.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iibpf"]
+size = Vector3(3, 0.7, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fs3yg"]
+size = Vector3(0.85, 3.2, 0.15)
+
+[node name="WallGreen5mOpening" type="StaticBody3D" unique_id=357310641]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1930251073]
+visibility_range_end = 85.0
+mesh = ExtResource("1_d172u")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1860798913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.425, 1.6, 0.075)
+shape = SubResource("BoxShape3D_me65u")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=2021205899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.35, 2.85, 0.075)
+shape = SubResource("BoxShape3D_iibpf")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=156864203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.275, 1.6, 0.075)
+shape = SubResource("BoxShape3D_fs3yg")

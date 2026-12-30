@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_office_12m_door.res" id="1_jfnuj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nff8h"]
+size = Vector3(9.35, 4.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0hj81"]
+size = Vector3(1, 2.1, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y7av0"]
+size = Vector3(1.35, 4.2, 0.15)
+
+[node name="WallOffice12mDoor" type="StaticBody3D" unique_id=669233496]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=808426517]
+visibility_range_end = 85.0
+mesh = ExtResource("1_jfnuj")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=223168713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.675, 2.1, 0.075)
+shape = SubResource("BoxShape3D_nff8h")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=17612444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.85, 3.15, 0.075)
+shape = SubResource("BoxShape3D_0hj81")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=179440660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.025, 2.1, 0.075)
+shape = SubResource("BoxShape3D_y7av0")

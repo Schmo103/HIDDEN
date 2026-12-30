@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/blade_sign_hotel.res" id="1_f5xnj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xumsu"]
+size = Vector3(0.26400006, 4, 1.47)
+
+[node name="BladeSignHotel" type="StaticBody3D" unique_id=2095736744]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=305112569]
+visibility_range_end = 60.0
+mesh = ExtResource("1_f5xnj")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1784690574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.735)
+shape = SubResource("BoxShape3D_xumsu")

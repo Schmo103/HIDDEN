@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_floorboards_3x6_c.res" id="1_w6qu7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5o0ea"]
+size = Vector3(3, 0.05, 6)
+
+[node name="FloorFloorboards3x6C" type="StaticBody3D" unique_id=951378510]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=194228734]
+visibility_range_end = 85.0
+mesh = ExtResource("1_w6qu7")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1273176641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.025, -3)
+shape = SubResource("BoxShape3D_5o0ea")
