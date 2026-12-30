@@ -76,6 +76,7 @@ interact={
 3d_physics/layer_2="Characters"
 3d_physics/layer_3="Loose props"
 3d_physics/layer_4="Buttons"
+3d_physics/layer_5="Underground"
 
 [physics]
 

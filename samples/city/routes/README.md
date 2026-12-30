@@ -15,4 +15,5 @@ The routes themselves are the scenes in this folder. The sample valley places on
 - A wall with a vent needs a hole: use the `_vent` walls in `../kit/walls/`.
 - A port that leads nowhere gets a `vent_louvre` on the outside.
 - Lay the kit pieces of a tunnel on render layer 3, which the sun ignores. They already are.
-- Give every underground route an `UndergroundArea`, so the haze of the valley stays out.
+- Give every underground route an `Area3D` on physics layer 5, "Underground". While the camera is in it,
+  `LightingRig` switches off the sun and the haze of the valley.

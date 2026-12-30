@@ -28,7 +28,7 @@ shoves loose props and rams doors.
 
 ## Physics layers
 
-1 World, 2 Characters, 3 Loose props, 4 Buttons.
+1 World, 2 Characters, 3 Loose props, 4 Buttons, 5 Underground.
 
 ## Playing online
 
