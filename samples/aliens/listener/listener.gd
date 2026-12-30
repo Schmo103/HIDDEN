@@ -2,7 +2,7 @@ class_name Listener
 extends Node3D
 ## A tall alien sealed in a black cloak that walks on spider legs.
 ## It follows a Path3D. When its target comes near it stares, and when the target
-## comes too close it stops dead, waits, and tears its cloak open.
+## comes too close it stops dead, waits, and tears its cloak and its jaws open.
 
 @export_group("Walking")
 ## The loop to walk. Leave empty to stand still.
@@ -41,12 +41,24 @@ extends Node3D
 @export var close_time := 1.4
 @export var writhe_speed := 1.6
 
-## How far back in the hood the mask waits, unseen, while the cloak is shut.
-const MASK_HIDDEN_DEPTH := 0.2
+@export_group("Skull")
+## The skull starts to lean out of the hood's shadow when the target is this near.
+@export var skull_distance := 9.0
+## How far the jaws drop when the cloak is fully open.
+@export_range(0.0, 90.0, 1.0, "radians_as_degrees") var jaw_drop := deg_to_rad(24.0)
+## How far the two halves of the jaw split apart sideways.
+@export_range(0.0, 90.0, 1.0, "radians_as_degrees") var jaw_split := deg_to_rad(16.0)
+
+## How far back in the hood the skull waits, unseen, while nobody is near.
+const SKULL_HIDDEN_DEPTH := 0.2
+const CHATTER_ANGLE := deg_to_rad(5.0)
+const BREATHS_PER_SECOND := 0.45
 
 @onready var body: Node3D = $Body
 @onready var head: Node3D = $Body/Head
-@onready var mask: Node3D = $Body/Head/Mask
+@onready var skull: Node3D = $Body/Head/Skull
+@onready var jaw_left: Node3D = $Body/Head/Skull/JawLeft
+@onready var jaw_right: Node3D = $Body/Head/Skull/JawRight
 @onready var cloak: MeshInstance3D = $Body/Cloak
 @onready var underneath: MeshInstance3D = $Body/Underneath
 @onready var tentacles: MeshInstance3D = $Body/Tentacles
@@ -63,6 +75,7 @@ var _seconds_close := 0.0
 var _head_goal := Quaternion.IDENTITY
 var _head_tilt := 0.0
 var _next_head_move := 0.0
+var _skull_shown := 0.0
 
 
 func _ready() -> void:
@@ -83,8 +96,10 @@ func _physics_process(delta: float) -> void:
 		_walk(delta)
 	_move_legs(delta)
 	_move_head(delta)
+	_move_skull(delta)
 	if openness > 0.0:
 		_writhe()
+		_breathe()
 
 
 func _react_to_target(delta: float) -> void:
@@ -171,6 +186,29 @@ func _pick_head_goal() -> Quaternion:
 	return Quaternion.from_euler(Vector3(nod, turn, _head_tilt))
 
 
+## Slides the skull out of the dark as the target comes near. The jaws chatter in short
+## bursts, then drop and split apart as the cloak opens.
+func _move_skull(delta: float) -> void:
+	var nearness := smoothstep(skull_distance, open_distance, _distance_to_target())
+	_skull_shown = move_toward(_skull_shown, maxf(nearness, openness), delta)
+	skull.visible = _skull_shown > 0.0
+	skull.position.z = -SKULL_HIDDEN_DEPTH * (1.0 - _skull_shown)
+
+	var is_chattering := sin(_time * 1.7) + sin(_time * 2.9) > 0.7
+	var chatter := absf(sin(_time * 38.0)) * CHATTER_ANGLE if is_chattering else 0.0
+	var drop := openness * jaw_drop + chatter
+	var split := openness * jaw_split
+	jaw_left.rotation = Vector3(drop, -split, 0.0)
+	jaw_right.rotation = Vector3(drop * 0.8, split, 0.0)
+
+
+## A slow breath in and out, with a shiver at the top.
+func _breathe() -> void:
+	var breath := 0.5 + 0.5 * sin(_time * TAU * BREATHS_PER_SECOND)
+	var shiver := 0.06 * sin(_time * 31.0) * breath
+	underneath.set("blend_shapes/breathe", breath + shiver)
+
+
 func _writhe() -> void:
 	var amount := smoothstep(0.3, 1.0, openness)
 	tentacles.set("blend_shapes/writhe_a", sin(_time * writhe_speed) * amount)
@@ -183,8 +221,6 @@ func _show_openness() -> void:
 	var is_open := openness > 0.0
 	cloak.set("blend_shapes/open", amount)
 	tentacles.set("blend_shapes/reach", amount)
-	mask.position.z = -MASK_HIDDEN_DEPTH * (1.0 - amount)
-	mask.visible = is_open
 	underneath.visible = is_open
 	tentacles.visible = is_open
 	chest_glow.visible = is_open
