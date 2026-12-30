@@ -1,6 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/towel_rail.res" id="1_d1637"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
+[ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y48iw"]
 size = Vector3(0.61769086, 0.522, 0.085)
@@ -14,3 +19,13 @@ mesh = ExtResource("1_d1637")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=2101205298]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.7990036e-05, -0.239, 0.0425)
 shape = SubResource("BoxShape3D_y48iw")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "towel rail"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_cloth"): 2,
+ExtResource("part_metal_pipe"): 1,
+ExtResource("part_screws"): 4
+})
+hold_seconds = 1.5

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://items/household/pet_dish.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_data")
+name = "Pet dish"
+description = "Someone left in a hurry."
+weight = 0.4
+max_stack = 2
+shape = "X"
+icon = ExtResource("2_icon")
+icon_angle = Vector3(40, 0, 0)
+scene = "res://samples/props/decor/pet_dish.tscn"

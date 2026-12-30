@@ -3,6 +3,10 @@
 [ext_resource type="Script" path="res://samples/player/player.gd" id="1_jddku"]
 [ext_resource type="Script" path="res://interaction/body_pusher.gd" id="2_push"]
 [ext_resource type="Script" path="res://interaction/interactor.gd" id="3_reach"]
+[ext_resource type="Script" path="res://inventory/inventory.gd" id="4_inventory"]
+[ext_resource type="PackedScene" path="res://inventory/ui/inventory_screen.tscn" id="5_screen"]
+[ext_resource type="Script" path="res://inventory/ui/notices.gd" id="6_notices"]
+[ext_resource type="Theme" path="res://inventory/ui/theme.tres" id="7_theme"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jwt7a"]
 radius = 0.32
@@ -43,6 +47,10 @@ target_position = Vector3(0, 1.17, 0)
 script = ExtResource("2_push")
 character = NodePath("..")
 
+[node name="Inventory" type="Node" parent="." node_paths=PackedStringArray("hands")]
+script = ExtResource("4_inventory")
+hands = NodePath("../Head/Camera")
+
 [node name="Head" type="Node3D" parent="." unique_id=1516815569]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0)
 
@@ -50,13 +58,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0)
 fov = 72.0
 far = 900.0
 
-[node name="Interactor" type="RayCast3D" parent="Head/Camera" node_paths=PackedStringArray("user", "prompt_label")]
+[node name="Interactor" type="RayCast3D" parent="Head/Camera" node_paths=PackedStringArray("user", "prompt_label", "hold_bar")]
 target_position = Vector3(0, 0, -2.4)
 collision_mask = 13
 collide_with_areas = true
 script = ExtResource("3_reach")
 user = NodePath("../../..")
 prompt_label = NodePath("../../../Hud/Prompt")
+hold_bar = NodePath("../../../Hud/HoldBar")
 
 [node name="Torch" type="SpotLight3D" parent="Head/Camera" unique_id=1248737862]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.2, 0)
@@ -89,6 +98,44 @@ anchor_top = 0.82
 anchor_right = 0.5
 anchor_bottom = 0.82
 grow_horizontal = 2
+theme = ExtResource("7_theme")
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
 horizontal_alignment = 1
+
+[node name="HoldBar" type="ProgressBar" parent="Hud"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -90.0
+offset_top = 82.0
+offset_right = 90.0
+offset_bottom = 88.0
+grow_horizontal = 2
+theme = ExtResource("7_theme")
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="Notices" type="VBoxContainer" parent="Hud" node_paths=PackedStringArray("inventory")]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -40.0
+offset_right = -28.0
+offset_bottom = -28.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("7_theme")
+script = ExtResource("6_notices")
+inventory = NodePath("../../Inventory")
+
+[node name="InventoryScreen" parent="Hud" node_paths=PackedStringArray("inventory") instance=ExtResource("5_screen")]
+visible = false
+inventory = NodePath("../../Inventory")

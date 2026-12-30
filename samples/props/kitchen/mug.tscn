@@ -2,6 +2,8 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/mug.res" id="1_mmgkn"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/kitchen/mug.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_i2d5s"]
 size = Vector3(0.11101027, 0.095, 0.08)
@@ -21,3 +23,7 @@ mesh = ExtResource("1_mmgkn")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1837514653]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015505135, 0.0475, 0)
 shape = SubResource("BoxShape3D_i2d5s")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

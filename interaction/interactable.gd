@@ -11,6 +11,8 @@ signal rammed(by: Node3D)
 
 ## What pressing the key does, for example "Open".
 @export var prompt := "Use"
+## How long the key has to be held down. 0 works at once.
+@export_range(0.0, 20.0, 0.1, "suffix:s") var hold_seconds := 0.0
 
 
 ## Returns the Interactable of a body or area, or null when it has none.

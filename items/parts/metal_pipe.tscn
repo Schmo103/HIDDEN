@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_a7hkk"]
+[ext_resource type="ArrayMesh" path="res://items/parts/meshes/metal_pipe.res" id="2_7dx4b"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oij21"]
+size = Vector3(0.9, 0.058495678, 0.05999999)
+
+[node name="MetalPipe" type="RigidBody3D" unique_id=984557821]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("1_a7hkk")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=619210138]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_7dx4b")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1658608006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.028000006, 0)
+shape = SubResource("BoxShape3D_oij21")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

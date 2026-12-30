@@ -2,6 +2,13 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/computer_off.res" id="1_jetao"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
+[ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g63tk"]
 size = Vector3(0.42, 0.48, 0.42)
@@ -20,3 +27,15 @@ mesh = ExtResource("1_jetao")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1695408]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, -0.1)
 shape = SubResource("BoxShape3D_g63tk")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "computer"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_electronics"): 5,
+ExtResource("part_wire"): 2,
+ExtResource("part_plastic"): 3,
+ExtResource("part_glass"): 1,
+ExtResource("part_screws"): 8
+})
+hold_seconds = 2.0

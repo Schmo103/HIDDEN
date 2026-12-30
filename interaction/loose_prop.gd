@@ -22,8 +22,7 @@ func wake() -> void:
 	freeze = false
 	contact_monitor = true
 	max_contacts_reported = 6
-	for prop in _props_on_top():
-		prop.wake()
+	wake_props_on(self)
 
 
 ## Pushes it towards a velocity, as hard as somebody with this mass can.
@@ -39,19 +38,18 @@ func shove(velocity: Vector3, pusher_mass: float, at: Vector3) -> void:
 	apply_impulse(missing * mass, at - global_position)
 
 
-func _props_on_top() -> Array[LooseProp]:
-	var props: Array[LooseProp] = []
+## Wakes everything that stands on a body, for example because the body is about to disappear.
+static func wake_props_on(body: CollisionObject3D) -> void:
 	var query := PhysicsShapeQueryParameters3D.new()
 	query.collision_mask = PROP_LAYER
-	query.exclude = [get_rid()]
-	for owner_id in get_shape_owners():
-		query.shape = shape_owner_get_shape(owner_id, 0)
-		query.transform = global_transform * shape_owner_get_transform(owner_id)
+	query.exclude = [body.get_rid()]
+	for owner_id in body.get_shape_owners():
+		query.shape = body.shape_owner_get_shape(owner_id, 0)
+		query.transform = body.global_transform * body.shape_owner_get_transform(owner_id)
 		query.transform.origin.y += RESTING_GAP
-		for hit in get_world_3d().direct_space_state.intersect_shape(query):
-			if hit.collider is LooseProp and hit.collider.global_position.y > global_position.y + 0.02:
-				props.append(hit.collider)
-	return props
+		for hit in body.get_world_3d().direct_space_state.intersect_shape(query):
+			if hit.collider is LooseProp and hit.collider.global_position.y > body.global_position.y + 0.02:
+				hit.collider.wake()
 
 
 func _on_body_entered(body: Node) -> void:

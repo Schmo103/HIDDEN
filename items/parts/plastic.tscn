@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_5fg28"]
+[ext_resource type="ArrayMesh" path="res://items/parts/meshes/plastic.res" id="2_m0qqn"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_274q3"]
+size = Vector3(0.2396814, 0.06725264, 0.1919735)
+
+[node name="Plastic" type="RigidBody3D" unique_id=1432939335]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("1_5fg28")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=154915087]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_m0qqn")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=315757752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0027419925, 0.03362632, -0.006898895)
+shape = SubResource("BoxShape3D_274q3")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

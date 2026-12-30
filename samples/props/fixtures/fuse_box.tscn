@@ -1,6 +1,12 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/fuse_box.res" id="1_22n4y"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_m776i"]
 size = Vector3(0.5, 1.6000001, 0.207)
@@ -14,3 +20,14 @@ mesh = ExtResource("1_22n4y")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1910715661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8000001, 0.1035)
 shape = SubResource("BoxShape3D_m776i")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "fuse box"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_scrap_metal"): 3,
+ExtResource("part_electronics"): 5,
+ExtResource("part_wire"): 5,
+ExtResource("part_screws"): 8
+})
+hold_seconds = 3.0

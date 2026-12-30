@@ -1,6 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/air_conditioner.res" id="1_531bm"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
+[ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_56t4w"]
 size = Vector3(0.86, 0.28, 0.20500001)
@@ -14,3 +21,15 @@ mesh = ExtResource("1_531bm")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1949820670]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0.112500004)
 shape = SubResource("BoxShape3D_56t4w")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "air conditioner"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_plastic"): 3,
+ExtResource("part_scrap_metal"): 1,
+ExtResource("part_electronics"): 2,
+ExtResource("part_wire"): 2,
+ExtResource("part_screws"): 8
+})
+hold_seconds = 3.0

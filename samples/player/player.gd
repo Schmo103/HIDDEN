@@ -1,6 +1,6 @@
 class_name Player
 extends CharacterBody3D
-## First-person character: walk, sprint, crouch, crawl, jump, climb ladders and a torch.
+## First-person character: walk, sprint, crouch, crawl, jump, climb ladders, a torch and an inventory.
 ## The keys are actions in Project Settings > Input Map.
 
 @export_group("Movement")
@@ -35,6 +35,10 @@ extends CharacterBody3D
 @onready var shape: CollisionShape3D = $Shape
 @onready var headroom: ShapeCast3D = $Headroom
 @onready var pusher: BodyPusher = $BodyPusher
+@onready var inventory: Inventory = $Inventory
+@onready var interactor: Interactor = $Head/Camera/Interactor
+@onready var hud: CanvasLayer = $Hud
+@onready var inventory_screen: InventoryScreen = $Hud/InventoryScreen
 @onready var spawn_point := global_transform
 
 ## Looking further down than this turns climbing up into climbing down.
@@ -83,6 +87,10 @@ func _unhandled_input(event: InputEvent) -> void:
 func set_active(active: bool) -> void:
 	set_physics_process(active)
 	set_process_unhandled_input(active)
+	interactor.set_process_unhandled_input(active)
+	inventory_screen.close()
+	hud.visible = active
+	hud.process_mode = PROCESS_MODE_INHERIT if active else PROCESS_MODE_DISABLED
 	velocity = Vector3.ZERO
 	if active:
 		camera.make_current()
@@ -152,7 +160,12 @@ func _climb(direction: Vector3) -> void:
 		velocity.y = -climb_speed * absf(towards_rungs)
 
 
+## Slower when carrying a lot.
 func _current_speed() -> float:
+	return _stance_speed() * inventory.speed_factor()
+
+
+func _stance_speed() -> float:
 	if is_crawling():
 		return crawl_speed
 	if is_crouching():

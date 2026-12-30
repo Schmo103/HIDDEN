@@ -1,6 +1,12 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/mirror_cabinet.res" id="1_2cyfh"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
+[ext_resource type="Resource" path="res://items/supplies/bandage.tres" id="part_bandage"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_pr6jk"]
 size = Vector3(0.66, 0.79999995, 0.18499999)
@@ -14,3 +20,14 @@ mesh = ExtResource("1_2cyfh")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1050317985]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36999997, -0.042499997)
 shape = SubResource("BoxShape3D_pr6jk")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "mirror cabinet"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_glass"): 2,
+ExtResource("part_wood"): 1,
+ExtResource("part_screws"): 6,
+ExtResource("part_bandage"): 1
+})
+hold_seconds = 2.0

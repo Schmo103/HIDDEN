@@ -2,6 +2,10 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/nightstand.res" id="1_8qers"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_nrrim"]
 size = Vector3(0.5, 0.545, 0.459)
@@ -20,3 +24,12 @@ mesh = ExtResource("1_8qers")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1739792210]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2725, 0.014499992)
 shape = SubResource("BoxShape3D_nrrim")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "nightstand"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_wood"): 5,
+ExtResource("part_screws"): 8
+})
+hold_seconds = 2.0

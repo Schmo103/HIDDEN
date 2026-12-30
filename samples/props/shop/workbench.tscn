@@ -1,6 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/shop/meshes/workbench.res" id="1_66yfh"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ikknc"]
 size = Vector3(2, 0.13, 0.75)
@@ -21,3 +26,13 @@ shape = SubResource("BoxShape3D_ikknc")
 [node name="Shape2" type="CollisionShape3D" parent="." unique_id=921799255]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
 shape = SubResource("BoxShape3D_66y0d")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "workbench"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_wood"): 14,
+ExtResource("part_scrap_metal"): 3,
+ExtResource("part_screws"): 30
+})
+hold_seconds = 5.0

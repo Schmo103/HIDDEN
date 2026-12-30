@@ -1,6 +1,12 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/toilet_stall.res" id="1_el1et"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
+[ext_resource type="Resource" path="res://items/parts/ceramic.tres" id="part_ceramic"]
+[ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8husp"]
 size = Vector3(0.04, 1.95, 1.5)
@@ -21,3 +27,14 @@ shape = SubResource("BoxShape3D_8husp")
 [node name="Shape2" type="CollisionShape3D" parent="." unique_id=1648728960]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.075, 0)
 shape = SubResource("BoxShape3D_387gu")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "toilet stall"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_plastic"): 6,
+ExtResource("part_ceramic"): 4,
+ExtResource("part_metal_pipe"): 1,
+ExtResource("part_screws"): 12
+})
+hold_seconds = 5.0

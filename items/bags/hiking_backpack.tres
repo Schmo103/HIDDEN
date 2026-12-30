@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="BagData" format=3]
+
+[ext_resource type="Script" path="res://inventory/bag_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://items/bags/hiking_backpack.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_data")
+columns = 7
+rows = 8
+name = "Hiking backpack"
+description = "Room for a few days outside. Put it on by picking it up."
+weight = 1.8
+shape = ".XX.
+XXXX
+XXXX
+XXXX
+XXXX"
+icon = ExtResource("2_icon")
+icon_angle = Vector3(8, -22, 0)
+scene = "res://items/bags/hiking_backpack.tscn"

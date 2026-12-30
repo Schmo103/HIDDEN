@@ -2,6 +2,8 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/floor_cushion.res" id="1_17450"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/household/floor_cushion.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uamd1"]
 size = Vector3(0.58, 0.155, 0.58)
@@ -20,3 +22,7 @@ mesh = ExtResource("1_17450")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1113171163]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
 shape = SubResource("BoxShape3D_uamd1")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

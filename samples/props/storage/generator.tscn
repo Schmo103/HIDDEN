@@ -2,6 +2,13 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/generator.res" id="1_5ond4"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://items/parts/rubber.tres" id="part_rubber"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qgy7m"]
 size = Vector3(0.8, 0.64, 0.56)
@@ -20,3 +27,15 @@ mesh = ExtResource("1_5ond4")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=151338181]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0)
 shape = SubResource("BoxShape3D_qgy7m")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "generator"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_scrap_metal"): 10,
+ExtResource("part_electronics"): 3,
+ExtResource("part_wire"): 6,
+ExtResource("part_rubber"): 2,
+ExtResource("part_screws"): 20
+})
+hold_seconds = 5.0

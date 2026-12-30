@@ -2,6 +2,11 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/carton_small.res" id="1_cpqbh"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/paper.tres" id="part_paper"]
+[ext_resource type="Resource" path="res://items/supplies/batteries.tres" id="part_batteries"]
+[ext_resource type="Resource" path="res://items/supplies/instant_noodles.tres" id="part_instant_noodles"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ginop"]
 size = Vector3(0.4, 0.28, 0.32)
@@ -21,3 +26,13 @@ mesh = ExtResource("1_cpqbh")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1117395370]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
 shape = SubResource("BoxShape3D_ginop")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "box"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_paper"): 3,
+ExtResource("part_batteries"): 2,
+ExtResource("part_instant_noodles"): 2
+})
+hold_seconds = 1.0

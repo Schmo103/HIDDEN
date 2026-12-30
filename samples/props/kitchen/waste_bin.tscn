@@ -2,6 +2,10 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/waste_bin.res" id="1_tx51k"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
+[ext_resource type="Resource" path="res://items/parts/paper.tres" id="part_paper"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fuis6"]
 size = Vector3(0.344, 0.45, 0.34049857)
@@ -21,3 +25,12 @@ mesh = ExtResource("1_tx51k")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1811887276]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.225, 0)
 shape = SubResource("BoxShape3D_fuis6")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "waste bin"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_plastic"): 2,
+ExtResource("part_paper"): 2
+})
+hold_seconds = 1.0

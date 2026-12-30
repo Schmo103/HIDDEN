@@ -1,6 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/picture_family.res" id="1_lffm3"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
+[ext_resource type="Resource" path="res://items/parts/paper.tres" id="part_paper"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4mjk0"]
 size = Vector3(0.42, 0.32, 0.024)
@@ -15,3 +20,13 @@ mesh = ExtResource("1_lffm3")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1172893163]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.012)
 shape = SubResource("BoxShape3D_4mjk0")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "picture"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_wood"): 1,
+ExtResource("part_glass"): 1,
+ExtResource("part_paper"): 1
+})
+hold_seconds = 1.0

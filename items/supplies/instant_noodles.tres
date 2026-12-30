@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://items/supplies/instant_noodles.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_data")
+name = "Instant noodles"
+description = "Tastes better with hot water."
+weight = 0.1
+max_stack = 3
+shape = "X"
+icon = ExtResource("2_icon")
+icon_angle = Vector3(18, 0, 0)
+scene = "res://items/supplies/instant_noodles.tscn"

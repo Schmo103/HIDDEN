@@ -1,6 +1,10 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/lighting/meshes/wall_light.res" id="1_fq3qj"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_u0frv"]
 size = Vector3(0.15203977, 0.2, 0.17484082)
@@ -25,3 +29,12 @@ distance_fade_begin = 26.0
 distance_fade_length = 8.0
 omni_range = 4.5
 omni_attenuation = 0.8
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "wall light"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_glass"): 1,
+ExtResource("part_wire"): 1
+})
+hold_seconds = 1.0
