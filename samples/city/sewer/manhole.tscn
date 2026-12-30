@@ -28,7 +28,6 @@ size = Vector3(0.82, 0.05, 0.82)
 [node name="Manhole" type="StaticBody3D" unique_id=1476585292]
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1075863292]
-layers = 4
 mesh = ExtResource("1_cs2eo")
 
 [node name="Shape" type="CollisionShape3D" parent="." unique_id=1006987321]
