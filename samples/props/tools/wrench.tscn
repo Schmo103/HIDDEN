@@ -1,11 +1,19 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/tools/meshes/wrench.res" id="1_c1s8j"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/tools/wrench.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ha0gp"]
 size = Vector3(0.06800224, 0.31752262, 0.02)
 
-[node name="Wrench" type="StaticBody3D" unique_id=1850104821]
+[node name="Wrench" type="RigidBody3D" unique_id=1850104821]
+collision_layer = 4
+collision_mask = 7
+mass = 0.4
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=697759224]
 cast_shadow = 0
@@ -15,3 +23,7 @@ mesh = ExtResource("1_c1s8j")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=500364774]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1424364, 0.012)
 shape = SubResource("BoxShape3D_ha0gp")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

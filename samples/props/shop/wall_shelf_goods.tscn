@@ -1,6 +1,12 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/shop/meshes/wall_shelf_goods.res" id="1_0o3ob"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
+[ext_resource type="Resource" path="res://items/supplies/canned_food.tres" id="part_canned_food"]
+[ext_resource type="Resource" path="res://items/supplies/batteries.tres" id="part_batteries"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_3s0uv"]
 size = Vector3(1.5, 2.1, 0.45)
@@ -14,3 +20,14 @@ mesh = ExtResource("1_0o3ob")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=2031501927]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
 shape = SubResource("BoxShape3D_3s0uv")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "shelf"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_wood"): 8,
+ExtResource("part_screws"): 16,
+ExtResource("part_canned_food"): 2,
+ExtResource("part_batteries"): 4
+})
+hold_seconds = 4.0

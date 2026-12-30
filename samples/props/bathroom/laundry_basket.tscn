@@ -2,6 +2,10 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/laundry_basket.res" id="1_4afwa"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
+[ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uwhgg"]
 size = Vector3(0.53, 0.5731313, 0.53)
@@ -20,3 +24,12 @@ mesh = ExtResource("1_4afwa")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=980683872]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28656566, 0)
 shape = SubResource("BoxShape3D_uwhgg")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "laundry basket"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_plastic"): 2,
+ExtResource("part_cloth"): 3
+})
+hold_seconds = 1.0

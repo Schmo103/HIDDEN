@@ -2,6 +2,8 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/jerry_can.res" id="1_au1cf"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/equipment/jerry_can.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bgkl8"]
 size = Vector3(0.34389776, 0.475, 0.16201)
@@ -21,3 +23,7 @@ mesh = ExtResource("1_au1cf")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1242731731]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0019488782, 0.2375, 0.0010050014)
 shape = SubResource("BoxShape3D_bgkl8")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

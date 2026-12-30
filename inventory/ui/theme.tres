@@ -1,0 +1,55 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="FontFile" path="res://inventory/ui/fonts/BarlowCondensed-Medium.ttf" id="1_medium"]
+[ext_resource type="FontFile" path="res://inventory/ui/fonts/BarlowCondensed-Bold.ttf" id="2_bold"]
+
+[sub_resource type="StyleBoxFlat" id="Panel"]
+content_margin_left = 28.0
+content_margin_top = 22.0
+content_margin_right = 28.0
+content_margin_bottom = 22.0
+bg_color = Color(0.067, 0.098, 0.122, 0.94)
+border_width_top = 3
+border_color = Color(0.35, 0.58, 0.58, 1)
+
+[sub_resource type="StyleBoxFlat" id="BarBack"]
+bg_color = Color(0.13, 0.18, 0.22, 1)
+
+[sub_resource type="StyleBoxFlat" id="BarFill"]
+bg_color = Color(0.35, 0.58, 0.58, 1)
+
+[sub_resource type="StyleBoxFlat" id="HeavyFill"]
+bg_color = Color(0.851, 0.635, 0.267, 1)
+
+[resource]
+default_font = ExtResource("1_medium")
+default_font_size = 20
+GridView/colors/cell = Color(0.13, 0.18, 0.22, 1)
+GridView/colors/cell_blocked = Color(0.45, 0.24, 0.36, 1)
+GridView/colors/cell_free = Color(0.24, 0.52, 0.46, 1)
+GridView/constants/cell_size = 52
+HeavyBar/base_type = &"ProgressBar"
+HeavyBar/styles/fill = SubResource("HeavyFill")
+Heading/base_type = &"Label"
+Heading/colors/font_color = Color(0.56, 0.74, 0.74, 1)
+Heading/fonts/font = ExtResource("2_bold")
+Heading/font_sizes/font_size = 20
+ItemName/base_type = &"Label"
+ItemName/fonts/font = ExtResource("2_bold")
+ItemName/font_sizes/font_size = 28
+ItemView/colors/count = Color(0.94, 0.91, 0.83, 1)
+ItemView/colors/count_outline = Color(0.05, 0.08, 0.1, 1)
+ItemView/colors/edge = Color(0.42, 0.56, 0.6, 1)
+ItemView/colors/plate = Color(0.22, 0.31, 0.36, 1)
+ItemView/colors/plate_blocked = Color(0.45, 0.24, 0.36, 1)
+ItemView/colors/plate_free = Color(0.2, 0.46, 0.41, 1)
+ItemView/colors/plate_hover = Color(0.31, 0.44, 0.49, 1)
+ItemView/font_sizes/count = 20
+ItemView/fonts/count = ExtResource("2_bold")
+Label/colors/font_color = Color(0.94, 0.91, 0.83, 1)
+PanelContainer/styles/panel = SubResource("Panel")
+ProgressBar/styles/background = SubResource("BarBack")
+ProgressBar/styles/fill = SubResource("BarFill")
+Quiet/base_type = &"Label"
+Quiet/colors/font_color = Color(0.62, 0.67, 0.68, 1)
+Quiet/font_sizes/font_size = 18

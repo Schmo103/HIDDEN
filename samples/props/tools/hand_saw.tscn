@@ -1,11 +1,19 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/tools/meshes/hand_saw.res" id="1_uspkd"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/tools/hand_saw.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_d67on"]
 size = Vector3(0.15, 0.5, 0.026)
 
-[node name="HandSaw" type="StaticBody3D" unique_id=1610896249]
+[node name="HandSaw" type="RigidBody3D" unique_id=1610896249]
+collision_layer = 4
+collision_mask = 7
+mass = 0.6
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=58050519]
 cast_shadow = 0
@@ -15,3 +23,7 @@ mesh = ExtResource("1_uspkd")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1036927666]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015000001, -0.25, 0.012)
 shape = SubResource("BoxShape3D_d67on")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

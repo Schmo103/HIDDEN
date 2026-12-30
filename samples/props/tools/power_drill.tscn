@@ -2,6 +2,8 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/tools/meshes/power_drill.res" id="1_icyku"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/tools/power_drill.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hmpco"]
 size = Vector3(0.32, 0.2241225, 0.07)
@@ -21,3 +23,7 @@ mesh = ExtResource("1_icyku")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1789385785]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049999997, 0.11206125, 0)
 shape = SubResource("BoxShape3D_hmpco")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

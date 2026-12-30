@@ -1,6 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/meeting_table.res" id="1_1lsw3"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_l6lhu"]
 size = Vector3(3.2, 0.11, 1.3)
@@ -28,3 +33,13 @@ shape = SubResource("BoxShape3D_8brev")
 [node name="Shape3" type="CollisionShape3D" parent="." unique_id=1539769510]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0.32, 0)
 shape = SubResource("BoxShape3D_rmvoy")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "meeting table"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_wood"): 20,
+ExtResource("part_metal_pipe"): 4,
+ExtResource("part_screws"): 20
+})
+hold_seconds = 5.0

@@ -2,6 +2,8 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/ham_radio.res" id="1_hns5w"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/equipment/ham_radio.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_oi7fa"]
 size = Vector3(0.75, 0.33999997, 0.37)
@@ -20,3 +22,7 @@ mesh = ExtResource("1_hns5w")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=798699719]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.095, 0.16999999, 0.015000001)
 shape = SubResource("BoxShape3D_oi7fa")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

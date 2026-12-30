@@ -1,6 +1,10 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/curtain_rail.res" id="1_nsbp7"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_34ma1"]
 size = Vector3(3.62, 0.056000005, 0.118)
@@ -14,3 +18,12 @@ mesh = ExtResource("1_nsbp7")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=190384436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.059)
 shape = SubResource("BoxShape3D_34ma1")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "curtain rail"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_metal_pipe"): 2,
+ExtResource("part_screws"): 6
+})
+hold_seconds = 1.5

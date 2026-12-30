@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_8grtc"]
+[ext_resource type="ArrayMesh" path="res://items/parts/meshes/stuffing.res" id="2_bbtr6"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/parts/stuffing.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7nt5d"]
+size = Vector3(0.275, 0.19600001, 0.215)
+
+[node name="Stuffing" type="RigidBody3D" unique_id=1249213754]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("1_8grtc")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=533959801]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_bbtr6")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=888678142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0024999976, 0.085200004, 0.0075000003)
+shape = SubResource("BoxShape3D_7nt5d")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

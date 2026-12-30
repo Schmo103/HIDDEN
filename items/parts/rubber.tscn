@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_m3fa4"]
+[ext_resource type="ArrayMesh" path="res://items/parts/meshes/rubber.res" id="2_xn8c3"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/parts/rubber.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_28wm8"]
+size = Vector3(0.23348473, 0.07399999, 0.19281554)
+
+[node name="Rubber" type="RigidBody3D" unique_id=457300126]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("1_m3fa4")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1813511345]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_xn8c3")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1268679652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00025763363, 0.037999995, -0.00045453757)
+shape = SubResource("BoxShape3D_28wm8")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

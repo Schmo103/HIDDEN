@@ -2,6 +2,12 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/bar_stool.res" id="1_b5i6f"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
+[ext_resource type="Resource" path="res://items/parts/stuffing.tres" id="part_stuffing"]
+[ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fnjfh"]
 size = Vector3(0.4, 0.748, 0.3959286)
@@ -20,3 +26,14 @@ mesh = ExtResource("1_b5i6f")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=558984226]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.374, 0)
 shape = SubResource("BoxShape3D_fnjfh")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "bar stool"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_metal_pipe"): 2,
+ExtResource("part_stuffing"): 2,
+ExtResource("part_cloth"): 1,
+ExtResource("part_screws"): 4
+})
+hold_seconds = 1.5

@@ -1,6 +1,9 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/poster_mountain.res" id="1_rn025"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/paper.tres" id="part_paper"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_j44d5"]
 size = Vector3(0.56, 0.79, 0.02)
@@ -14,3 +17,11 @@ mesh = ExtResource("1_rn025")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=2042024552]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0057500005)
 shape = SubResource("BoxShape3D_j44d5")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "poster"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_paper"): 1
+})
+hold_seconds = 0.5

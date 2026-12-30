@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_mt2wx"]
+[ext_resource type="ArrayMesh" path="res://items/supplies/meshes/bandage.res" id="2_xp8rq"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/supplies/bandage.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gx8rb"]
+size = Vector3(0.07199999, 0.080000006, 0.13)
+
+[node name="Bandage" type="RigidBody3D" unique_id=2024793556]
+collision_layer = 4
+collision_mask = 7
+mass = 0.5
+freeze = true
+script = ExtResource("1_mt2wx")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=898511979]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_xp8rq")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=954781939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7252903e-09, 0.040000003, 0.025000002)
+shape = SubResource("BoxShape3D_gx8rb")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

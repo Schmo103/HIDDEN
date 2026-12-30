@@ -2,6 +2,15 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/fridge.res" id="1_r0lr5"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
+[ext_resource type="Resource" path="res://items/parts/rubber.tres" id="part_rubber"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
+[ext_resource type="Resource" path="res://items/supplies/canned_food.tres" id="part_canned_food"]
+[ext_resource type="Resource" path="res://items/supplies/water_bottle.tres" id="part_water_bottle"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4c8ad"]
 size = Vector3(0.68, 1.76, 0.68)
@@ -20,3 +29,17 @@ mesh = ExtResource("1_r0lr5")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=511349099]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88, 0)
 shape = SubResource("BoxShape3D_4c8ad")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "fridge"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_scrap_metal"): 8,
+ExtResource("part_rubber"): 2,
+ExtResource("part_wire"): 3,
+ExtResource("part_electronics"): 1,
+ExtResource("part_screws"): 16,
+ExtResource("part_canned_food"): 2,
+ExtResource("part_water_bottle"): 1
+})
+hold_seconds = 5.0

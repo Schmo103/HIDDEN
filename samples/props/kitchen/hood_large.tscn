@@ -1,6 +1,12 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/hood_large.res" id="1_33xkl"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hraf0"]
 size = Vector3(2.6, 1.3019999, 1)
@@ -14,3 +20,14 @@ mesh = ExtResource("1_33xkl")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1804813224]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6489999, 0)
 shape = SubResource("BoxShape3D_hraf0")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "extractor hood"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_scrap_metal"): 8,
+ExtResource("part_electronics"): 1,
+ExtResource("part_wire"): 2,
+ExtResource("part_screws"): 16
+})
+hold_seconds = 4.0

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_jmbuv"]
+[ext_resource type="ArrayMesh" path="res://items/supplies/meshes/rope.res" id="2_sfh7r"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/supplies/rope.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5neio"]
+size = Vector3(0.2869863, 0.13631561, 0.26886958)
+
+[node name="Rope" type="RigidBody3D" unique_id=1222440292]
+collision_layer = 4
+collision_mask = 7
+mass = 0.5
+freeze = true
+script = ExtResource("1_jmbuv")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=111325893]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_sfh7r")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=205823607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0009576678, 0.058244213, -6.1675906e-05)
+shape = SubResource("BoxShape3D_5neio")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

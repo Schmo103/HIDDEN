@@ -2,6 +2,8 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/knife_block.res" id="1_ey81r"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/kitchen/knife_block.tres" id="item"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xrmm7"]
 size = Vector3(0.1, 0.2945628, 0.17452282)
@@ -21,3 +23,7 @@ mesh = ExtResource("1_ey81r")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1941392936]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1345269, -0.019999996)
 shape = SubResource("BoxShape3D_xrmm7")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

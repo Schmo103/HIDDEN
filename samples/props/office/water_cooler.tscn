@@ -2,6 +2,12 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/water_cooler.res" id="1_6kwn4"]
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
+[ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
+[ext_resource type="Resource" path="res://items/supplies/water_bottle.tres" id="part_water_bottle"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tcomw"]
 size = Vector3(0.32, 1.315, 0.385)
@@ -20,3 +26,14 @@ mesh = ExtResource("1_6kwn4")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1259423481]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6575, 0.0325)
 shape = SubResource("BoxShape3D_tcomw")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "water cooler"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_plastic"): 4,
+ExtResource("part_metal_pipe"): 1,
+ExtResource("part_electronics"): 1,
+ExtResource("part_water_bottle"): 2
+})
+hold_seconds = 2.0

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_8uiuk"]
+[ext_resource type="ArrayMesh" path="res://items/parts/meshes/glass.res" id="2_mdqd4"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/parts/glass.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7stwb"]
+size = Vector3(0.246308, 0.044916905, 0.20234206)
+
+[node name="Glass" type="RigidBody3D" unique_id=2037406293]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("1_8uiuk")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1884981722]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_mdqd4")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=822808995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0031540021, 0.022458453, 0.0014253482)
+shape = SubResource("BoxShape3D_7stwb")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")

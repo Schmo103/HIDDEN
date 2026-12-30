@@ -1,0 +1,108 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://samples/props/office/canteen_table.tscn" id="1_mxemo"]
+[ext_resource type="PackedScene" path="res://items/bags/hiking_backpack.tscn" id="2_8xi0w"]
+[ext_resource type="PackedScene" path="res://items/bags/shoulder_bag.tscn" id="3_wotxu"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/toolbox.tscn" id="4_bmfvq"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/first_aid_box.tscn" id="5_p74co"]
+[ext_resource type="PackedScene" path="res://items/supplies/water_bottle.tscn" id="6_gug46"]
+[ext_resource type="PackedScene" path="res://items/supplies/canned_food.tscn" id="7_l8ylu"]
+[ext_resource type="PackedScene" path="res://items/supplies/instant_noodles.tscn" id="8_gf3c2"]
+[ext_resource type="PackedScene" path="res://items/supplies/batteries.tscn" id="9_0fgbs"]
+[ext_resource type="PackedScene" path="res://items/supplies/bandage.tscn" id="10_hmw7k"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/flashlight.tscn" id="11_exxw3"]
+[ext_resource type="PackedScene" path="res://items/supplies/rope.tscn" id="12_rkoq7"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/crowbar.tscn" id="13_ylbfd"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/hammer.tscn" id="14_s3b3j"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/axe.tscn" id="15_nsquh"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/jerry_can.tscn" id="16_u8hd6"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/supply_crate.tscn" id="17_tgxfv"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/carton_small.tscn" id="18_8khkd"]
+[ext_resource type="PackedScene" path="res://samples/props/furniture/armchair.tscn" id="19_2dhhq"]
+[ext_resource type="PackedScene" path="res://samples/props/furniture/stool.tscn" id="20_a137x"]
+[ext_resource type="PackedScene" path="res://samples/props/furniture/television.tscn" id="21_ry7kc"]
+
+[node name="StartingGear" type="Node3D" unique_id=1504681244]
+
+[node name="Table" parent="." unique_id=1614630768 instance=ExtResource("1_mxemo")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.7, 0, 0)
+
+[node name="HikingBackpack" parent="." unique_id=2086565499 instance=ExtResource("2_8xi0w")]
+transform = Transform3D(0.42261824, 0, -0.9063078, 0, 1, 0, 0.9063078, 0, 0.42261824, -0.35, 0, 0.55)
+
+[node name="ShoulderBag" parent="." unique_id=1405066924 instance=ExtResource("3_wotxu")]
+transform = Transform3D(0.34202015, 0, -0.9396926, 0, 1, 0, 0.9396926, 0, 0.34202015, 0.72, 0.745, 0.95)
+
+[node name="Toolbox" parent="." unique_id=756037066 instance=ExtResource("4_bmfvq")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.8, 0.745, 0.42)
+
+[node name="FirstAidBox" parent="." unique_id=1571757480 instance=ExtResource("5_p74co")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.88, 0.745, 0)
+
+[node name="WaterBottle1" parent="." unique_id=1333585746 instance=ExtResource("6_gug46")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.62, 0.745, 0.12)
+
+[node name="WaterBottle2" parent="." unique_id=524654363 instance=ExtResource("6_gug46")]
+transform = Transform3D(0.17364822, 0, -0.9848077, 0, 1, 0, 0.9848077, 0, 0.17364822, 0.6, 0.745, 0)
+
+[node name="CannedFood" parent="." unique_id=1560481493 instance=ExtResource("7_l8ylu")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.6, 0.745, -0.14)
+
+[node name="Collectable" parent="CannedFood" index="2"]
+count = 3
+
+[node name="InstantNoodles" parent="." unique_id=1267048157 instance=ExtResource("8_gf3c2")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.78, 0.745, -0.24)
+
+[node name="Collectable" parent="InstantNoodles" index="2"]
+count = 2
+
+[node name="Batteries" parent="." unique_id=857671769 instance=ExtResource("9_0fgbs")]
+transform = Transform3D(0.25881907, 0, -0.9659258, 0, 1, 0, 0.9659258, 0, 0.25881907, 0.5, 0.745, -0.3)
+
+[node name="Collectable" parent="Batteries" index="2"]
+count = 4
+
+[node name="Bandage" parent="." unique_id=2024793556 instance=ExtResource("10_hmw7k")]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, 0.66, 0.745, -0.38)
+
+[node name="Collectable" parent="Bandage" index="2"]
+count = 3
+
+[node name="Torch" parent="." unique_id=1359041648 instance=ExtResource("11_exxw3")]
+transform = Transform3D(0.34202015, 0, 0.9396926, 0, 1, 0, -0.9396926, 0, 0.34202015, 0.46, 0.745, 0.3)
+
+[node name="Rope" parent="." unique_id=1222440292 instance=ExtResource("12_rkoq7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 0.745, -0.6)
+
+[node name="Crowbar" parent="." unique_id=48030082 instance=ExtResource("13_ylbfd")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.45, 0.745, -1.1)
+
+[node name="Hammer" parent="." unique_id=250786691 instance=ExtResource("14_s3b3j")]
+transform = Transform3D(0.9659258, -0.25881904, -1.131334e-08, 0, -4.371139e-08, 1, -0.25881904, -0.9659258, -4.222196e-08, 0.72, 0.745, -1.12)
+
+[node name="Axe" parent="." unique_id=1559533424 instance=ExtResource("15_nsquh")]
+transform = Transform3D(-0.1736482, -0.9848077, -4.304731e-08, 0, -4.371139e-08, 1, -0.9848077, 0.1736482, 7.590404e-09, 0.35, 0, 1.35)
+
+[node name="JerryCan" parent="." unique_id=437730048 instance=ExtResource("16_u8hd6")]
+transform = Transform3D(0.34202015, 0, -0.9396926, 0, 1, 0, 0.9396926, 0, 0.34202015, 0.75, 0, 1.6)
+
+[node name="SupplyCrate" parent="." unique_id=87137042 instance=ExtResource("17_tgxfv")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.6, 0, 2.35)
+
+[node name="Box" parent="." unique_id=1527260296 instance=ExtResource("18_8khkd")]
+transform = Transform3D(0.17364822, 0, -0.9848077, 0, 1, 0, 0.9848077, 0, 0.17364822, 0.6, 0.555, 2.35)
+
+[node name="Armchair" parent="." unique_id=889571172 instance=ExtResource("19_2dhhq")]
+transform = Transform3D(0.25881907, 0, -0.9659258, 0, 1, 0, 0.9659258, 0, 0.25881907, 0.6, 0, -2)
+
+[node name="Stool" parent="." unique_id=939312574 instance=ExtResource("20_a137x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0, -2.95)
+
+[node name="Television" parent="." unique_id=1728813652 instance=ExtResource("21_ry7kc")]
+transform = Transform3D(0.17364822, 0, -0.9848077, 0, 1, 0, 0.9848077, 0, 0.17364822, 0.75, 0, -3.7)
+
+[editable path="CannedFood"]
+[editable path="InstantNoodles"]
+[editable path="Batteries"]
+[editable path="Bandage"]

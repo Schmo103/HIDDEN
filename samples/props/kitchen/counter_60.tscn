@@ -1,6 +1,10 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/counter_60.res" id="1_hcoq7"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_2mhtn"]
 size = Vector3(0.6, 0.86, 0.64)
@@ -14,3 +18,12 @@ mesh = ExtResource("1_hcoq7")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1931428341]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
 shape = SubResource("BoxShape3D_2mhtn")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "counter"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_wood"): 6,
+ExtResource("part_screws"): 10
+})
+hold_seconds = 3.0

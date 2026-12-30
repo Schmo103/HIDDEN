@@ -1,6 +1,10 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/lobby/meshes/planter_box.res" id="1_q5if8"]
+[ext_resource type="Script" path="res://inventory/breakable.gd" id="break"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
+[ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
+[ext_resource type="Resource" path="res://items/parts/ceramic.tres" id="part_ceramic"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4nlmv"]
 size = Vector3(1.8, 0.55, 0.6)
@@ -14,3 +18,12 @@ mesh = ExtResource("1_q5if8")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1220125563]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.275, 0)
 shape = SubResource("BoxShape3D_4nlmv")
+
+[node name="Breakable" type="Node" parent="."]
+script = ExtResource("break")
+label = "planter"
+parts = Dictionary[ExtResource("item"), int]({
+ExtResource("part_wood"): 6,
+ExtResource("part_ceramic"): 6
+})
+hold_seconds = 4.0

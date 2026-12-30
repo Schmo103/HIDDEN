@@ -225,6 +225,7 @@
 [ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_0_-2.res" id="222_skkyk"]
 [ext_resource type="MultiMesh" path="res://samples/showcase/planting/lilies_leaves_2_3.res" id="223_8pkdm"]
 [ext_resource type="PackedScene" path="res://samples/player/player.tscn" id="224_iej5m"]
+[ext_resource type="PackedScene" path="res://samples/showcase/starting_gear.tscn" id="230_gear"]
 [ext_resource type="Script" path="res://samples/player/player.gd" id="225_sppbs"]
 [ext_resource type="Script" path="res://samples/showcase/viewer.gd" id="226_1eo6w"]
 [ext_resource type="Resource" path="res://samples/showcase/night.tres" id="227_10wks"]
@@ -1591,6 +1592,9 @@ far = 900.0
 transform = Transform3D(0.640184, -0.0653362, 0.765438, 0, 0.996377, 0.0850487, -0.768221, -0.0544468, 0.637865, -18.2, -13.8, -47)
 fov = 72.0
 far = 900.0
+
+[node name="StartingGear" type="Node3D" parent="." instance=ExtResource("230_gear")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.15, 8)
 
 [node name="Player" type="CharacterBody3D" parent="." unique_id=1508587142 instance=ExtResource("224_iej5m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0.05, 12)

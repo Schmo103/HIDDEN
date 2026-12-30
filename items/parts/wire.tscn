@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="1_ruqr2"]
+[ext_resource type="ArrayMesh" path="res://items/parts/meshes/wire.res" id="2_383ft"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6wien"]
+size = Vector3(0.21980347, 0.07, 0.18910348)
+
+[node name="Wire" type="RigidBody3D" unique_id=885108161]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("1_ruqr2")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=94432807]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("2_383ft")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1961880492]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015901737, 0.035, -0.008055508)
+shape = SubResource("BoxShape3D_6wien")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("collect")
+item = ExtResource("item")
