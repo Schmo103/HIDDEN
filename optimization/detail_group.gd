@@ -1,3 +1,4 @@
+@tool
 class_name DetailGroup
 extends Node3D
 ## Hides every mesh and light below it once the camera is far enough away.
@@ -5,6 +6,9 @@ extends Node3D
 ## Only drawing is affected: collision, scripts and interaction keep working on hidden things.
 ## Nodes added while the game runs join the group by themselves, and removed ones need no cleanup.
 ## A DetailGroup inside another one looks after its own nodes.
+##
+## The editor hides things too, but only in buildings placed in another scene. The building that is
+## open shows everything.
 
 @export var level: DetailLevel
 
@@ -19,6 +23,8 @@ var _far_model_dropped := false
 
 
 func _ready() -> void:
+	if Engine.is_editor_hint() and not PlacedScene.holds(self):
+		return
 	if level == null:
 		push_warning("%s has no DetailLevel, so it is always drawn." % get_path())
 		return

@@ -9,7 +9,7 @@ extends DetailGroup
 
 func _ready() -> void:
 	arrange()
-	if not Engine.is_editor_hint() and level:
+	if level:
 		super()
 
 

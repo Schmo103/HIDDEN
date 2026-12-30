@@ -333,7 +333,7 @@ func _show_drawing(pointer: MapPointer) -> void:
 			_show_grid(Vector2.ZERO)
 			var other := _building_under(pointer)
 			if other:
-				preview.box(MeshBounds.of(other), other.global_transform)
+				preview.box(session.box_of(other), other.global_transform)
 		return
 	var point: Variant = _drag_end(pointer) if _start != null else _point_under(pointer)
 	if point == null:
@@ -502,7 +502,7 @@ func _wall_under(pointer: MapPointer) -> MapWall:
 func _show_target(pointer: MapPointer) -> void:
 	_target = session.piece_at(pointer.node)
 	if _target and building.is_ancestor_of(_target):
-		session.preview.box(MeshBounds.of(_target), _target.global_transform,
+		session.preview.box(session.box_of(_target), _target.global_transform,
 			MapPreview.BAD if mode == Mode.ERASE else MapPreview.GOOD)
 	else:
 		_target = null
@@ -579,7 +579,7 @@ func _pick_up() -> void:
 func _show_building_under(pointer: MapPointer) -> void:
 	var other := _building_under(pointer)
 	if other:
-		session.preview.box(MeshBounds.of(other), other.global_transform)
+		session.preview.box(session.box_of(other), other.global_transform)
 
 
 ## Saves the building as a scene of its own, with everything it needs to be drawn cheaply from afar.

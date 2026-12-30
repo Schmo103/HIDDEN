@@ -48,7 +48,7 @@ func moved(pointer: MapPointer) -> void:
 			preview.piece.global_transform = _place_for(pointer)
 			preview.box(_box, preview.piece.global_transform)
 	elif _target:
-		preview.box(MeshBounds.of(_target), _target.global_transform, MapPreview.QUIET)
+		preview.box(session.box_of(_target), _target.global_transform, MapPreview.QUIET)
 	preview.finish()
 
 
@@ -127,7 +127,7 @@ func _next_to_neighbours(place: Transform3D) -> Transform3D:
 	var box := place * _box
 	var best := Vector3.INF
 	for other in _neighbours(place.origin):
-		var area := other.global_transform * MeshBounds.of(other)
+		var area := other.global_transform * session.box_of(other)
 		if not area.grow(NEIGHBOUR_DISTANCE).intersects(box):
 			continue
 		for axis in 3:

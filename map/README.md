@@ -8,7 +8,7 @@ A map is a scene with a `GameMap` at its root and one node for each layer:
 | Layer | Holds |
 | --- | --- |
 | `Land` | the ground, drawn by Terrain3D. Its files are in the map's `land/` folder |
-| `Plants` | one `PlantLayer` for each kind, drawn in chunks. Its files are in `plants/` |
+| `Plants` | one `PlantLayer` for each kind, drawn in blocks. Its files are in `plants/` |
 | `Roads` | `MapRoad`, a path that the road follows |
 | `Buildings` | finished buildings, and `MapBuilding` for those drawn in the map |
 | `Tunnels` | `TunnelRoute`, which makes everything inside it dark |

@@ -1,3 +1,4 @@
+@tool
 class_name IndoorGroup
 extends Node3D
 ## A room or a flat. Its contents cast sun shadows only while the camera is in or near it,
@@ -18,6 +19,12 @@ var _time_to_check := 0.0
 
 
 func _ready() -> void:
+	if Engine.is_editor_hint():
+		# Rooms placed in another scene leave these shadows out for good. Nothing walks around in them.
+		set_process(false)
+		if PlacedScene.holds(self):
+			_set_sun_shadows(false)
+		return
 	_bounds = _measure()
 	_set_sun_shadows(false)
 	# Rooms take turns, so they never all check in the same frame.

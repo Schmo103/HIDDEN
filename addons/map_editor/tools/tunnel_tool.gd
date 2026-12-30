@@ -49,7 +49,6 @@ func hint() -> String:
 
 
 func enter() -> void:
-	PieceEnds.forget()
 	_show_land()
 	_find_open_ends()
 	_pick_up()
@@ -75,7 +74,7 @@ func moved(pointer: MapPointer) -> void:
 			var foot := preview.piece.global_position
 			preview.line(foot, foot + Vector3.UP * depth, MapPreview.QUIET)
 	elif _target:
-		preview.box(MeshBounds.of(_target), _target.global_transform, MapPreview.QUIET)
+		preview.box(session.box_of(_target), _target.global_transform, MapPreview.QUIET)
 	preview.finish()
 
 

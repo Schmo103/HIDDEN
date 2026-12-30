@@ -1,8 +1,8 @@
 @tool
 class_name PlantLayer
 extends Node3D
-## All plants of one kind on a map. They are drawn in chunks, so far ones and those behind the camera
-## cost nothing, and trees and rocks can be bumped into.
+## All plants of one kind on a map. They are drawn in square blocks, so far ones and those behind the
+## camera cost nothing, and trees and rocks can be bumped into.
 
 @export var kind: PlantKind:
 	set(value):
@@ -21,10 +21,15 @@ const CLEAR_MARGIN := 1.5
 ## Growing a whole map spreads small plants thinner instead of making more than this.
 const MOST_GROWN := 150000
 
+## Plants seen from further away than this are drawn in blocks this many chunks wide. Whole forests are
+## in view at once, and fewer blocks are quicker to draw. Small plants hide sooner in small blocks.
+const FAR_VIEW := 200.0
+const FAR_BLOCK := 4
+
 ## The map editor reads this to know which plants to write when the map is saved.
 var has_unsaved_changes := false
 
-var _chunk_nodes: Dictionary[Vector2i, Array] = {}
+var _block_nodes: Dictionary[Vector2i, Array] = {}
 ## One plant, kept outside the scene, to copy meshes and shapes from.
 var _model: Node3D
 
@@ -42,29 +47,31 @@ func _notification(what: int) -> void:
 
 
 func rebuild_all() -> void:
-	has_unsaved_changes = true
 	_read_scene()
-	for chunk: Vector2i in _chunk_nodes.keys():
-		_remove_chunk(chunk)
-	for chunk: Vector2i in placements.chunks:
-		rebuild_chunk(chunk)
+	for block: Vector2i in _block_nodes.keys():
+		_remove_block(block)
+	rebuild_chunks(placements.chunks.keys())
 
 
+## Draws these chunks again, with the rest of their blocks.
 func rebuild_chunks(chunks: Array[Vector2i]) -> void:
-	for chunk in chunks:
-		rebuild_chunk(chunk)
-
-
-func rebuild_chunk(chunk: Vector2i) -> void:
 	has_unsaved_changes = true
-	_remove_chunk(chunk)
-	var plants := placements.chunks.get(chunk, PackedFloat32Array()) as PackedFloat32Array
+	var blocks: Dictionary[Vector2i, bool] = {}
+	for chunk in chunks:
+		blocks[Vector2i((Vector2(chunk) / _block_width()).floor())] = true
+	for block in blocks:
+		_rebuild_block(block)
+
+
+func _rebuild_block(block: Vector2i) -> void:
+	_remove_block(block)
+	var plants := _plants_in(block)
 	if plants.is_empty() or kind == null:
 		return
-	# Chunks sit at their own middle, because that is where the view distance is measured.
-	var middle := Vector3(
-		(chunk.x + 0.5) * PlantPlacements.CHUNK_SIZE, plants[1], (chunk.y + 0.5) * PlantPlacements.CHUNK_SIZE)
-	var places := _places(plants, middle)
+	# Blocks sit at their own middle, because that is where the view distance is measured.
+	var middle := (Vector2(block) + Vector2.ONE / 2.0) * _block_width() * PlantPlacements.CHUNK_SIZE
+	var place := Vector3(middle.x, plants[1], middle.y)
+	var places := _places(plants, place)
 	var nodes: Array[Node3D] = []
 	for model: MeshInstance3D in _model_parts("MeshInstance3D"):
 		nodes.append(_make_multimesh(model, places))
@@ -72,9 +79,22 @@ func rebuild_chunk(chunk: Vector2i) -> void:
 	if not Engine.is_editor_hint() and not shapes.is_empty():
 		nodes.append(_make_body(shapes, places))
 	for node in nodes:
-		node.position = middle
+		node.position = place
 		add_child(node, false, INTERNAL_MODE_BACK)
-	_chunk_nodes[chunk] = nodes
+	_block_nodes[block] = nodes
+
+
+func _block_width() -> int:
+	return FAR_BLOCK if kind and kind.view_distance > FAR_VIEW else 1
+
+
+func _plants_in(block: Vector2i) -> PackedFloat32Array:
+	var plants := PackedFloat32Array()
+	var width := _block_width()
+	for x in width:
+		for z in width:
+			plants.append_array(placements.chunks.get(block * width + Vector2i(x, z), PackedFloat32Array()))
+	return plants
 
 
 ## Replaces some chunks at once. Undo and redo use this.
@@ -85,7 +105,7 @@ func set_chunks(changed: Dictionary[Vector2i, PackedFloat32Array], clearings: Pa
 			placements.chunks.erase(chunk)
 		else:
 			placements.chunks[chunk] = changed[chunk]
-		rebuild_chunk(chunk)
+	rebuild_chunks(changed.keys())
 
 
 ## Grows plants on the whole land by the rules of their kind. Plants placed by hand stay, clearings
@@ -108,16 +128,15 @@ func grow(land: Terrain3D, keep_clear: Array[AABB]) -> void:
 
 ## Puts the plants of these chunks back on the land after it was sculpted.
 func settle(land: Terrain3D, chunks: Array[Vector2i]) -> void:
-	for chunk in chunks:
-		if not placements.chunks.has(chunk):
-			continue
+	var planted := chunks.filter(func(chunk: Vector2i) -> bool: return placements.chunks.has(chunk))
+	for chunk: Vector2i in planted:
 		var plants := placements.chunks[chunk]
 		for i in range(0, plants.size(), PlantPlacements.STRIDE):
 			var height := land.data.get_height(Vector3(plants[i], 0.0, plants[i + 2]))
 			if not is_nan(height):
 				plants[i + 1] = height
 		placements.chunks[chunk] = plants
-		rebuild_chunk(chunk)
+	rebuild_chunks(planted)
 
 
 ## Sorts boxes by the chunks they touch, so that each plant is only compared with those near it.
@@ -241,7 +260,7 @@ func _make_body(shapes: Array[Node], places: Array[Transform3D]) -> StaticBody3D
 	return body
 
 
-func _remove_chunk(chunk: Vector2i) -> void:
-	for node: Node in _chunk_nodes.get(chunk, []):
+func _remove_block(block: Vector2i) -> void:
+	for node: Node in _block_nodes.get(block, []):
 		node.queue_free()
-	_chunk_nodes.erase(chunk)
+	_block_nodes.erase(block)
