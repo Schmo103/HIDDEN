@@ -117,8 +117,22 @@
 [ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_student.tscn" id="115_xtkdn"]
 [ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_supplies.tscn" id="116_3f4dl"]
 [ext_resource type="PackedScene" path="res://samples/city/apartment_block/flats/flat_moving.tscn" id="117_jyvau"]
+[ext_resource type="Script" path="res://optimization/detail_group.gd" id="901_group"]
+[ext_resource type="Resource" path="res://optimization/levels/building.tres" id="902_level"]
+[ext_resource type="Script" path="res://optimization/far_model.gd" id="903_far"]
+[ext_resource type="ArrayMesh" path="res://samples/city/apartment_block/apartment_block_far_mesh.res" id="904_farmesh"]
 
-[node name="ApartmentBlock" type="Node3D" unique_id=1329687730]
+[node name="ApartmentBlock" type="Node3D" unique_id=1329687730 node_paths=PackedStringArray("far_model")]
+script = ExtResource("901_group")
+level = ExtResource("902_level")
+far_model = NodePath("FarModel")
+
+[node name="FarModel" type="MeshInstance3D" parent="." node_paths=PackedStringArray("source")]
+visibility_range_begin = 70.0
+mesh = ExtResource("904_farmesh")
+script = ExtResource("903_far")
+source = NodePath("../Exterior")
+seen_from = 45.0
 
 [node name="Exterior" type="Node3D" parent="." unique_id=1810177986]
 

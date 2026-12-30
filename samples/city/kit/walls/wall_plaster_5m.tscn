@@ -5,6 +5,9 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_mkuuc"]
 size = Vector3(4.7, 3.2, 0.15)
 
+[sub_resource type="BoxOccluder3D" id="Occluder_1"]
+size = Vector3(4.66, 3.16, 0.11)
+
 [node name="WallPlaster5m" type="StaticBody3D" unique_id=1940680942]
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1251403442]
@@ -14,3 +17,7 @@ mesh = ExtResource("1_8qn6p")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=1075613552]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.35, 1.6, 0.075)
 shape = SubResource("BoxShape3D_mkuuc")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.35, 1.6, 0.075)
+occluder = SubResource("Occluder_1")

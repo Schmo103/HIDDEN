@@ -34,8 +34,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/tools/fire_extinguisher.tscn" id="32_8rg3b"]
 [ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_panel.tscn" id="33_janc1"]
 [ext_resource type="PackedScene" path="res://samples/props/lighting/wall_light.tscn" id="34_3q7il"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="Lobby" type="Node3D" unique_id=1380844275]
+script = ExtResource("900_indoor")
 
 [node name="Walls" type="Node3D" parent="." unique_id=97014511]
 

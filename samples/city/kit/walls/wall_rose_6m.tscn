@@ -5,6 +5,9 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_fvkcj"]
 size = Vector3(5.7, 3.2, 0.15)
 
+[sub_resource type="BoxOccluder3D" id="Occluder_1"]
+size = Vector3(5.66, 3.16, 0.11)
+
 [node name="WallRose6m" type="StaticBody3D" unique_id=1813803414]
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=829196075]
@@ -14,3 +17,7 @@ mesh = ExtResource("1_alcyo")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=2027334553]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85, 1.6, 0.075)
 shape = SubResource("BoxShape3D_fvkcj")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85, 1.6, 0.075)
+occluder = SubResource("Occluder_1")

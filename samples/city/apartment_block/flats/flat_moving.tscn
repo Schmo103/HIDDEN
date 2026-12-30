@@ -70,8 +70,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/decor/umbrella_stand.tscn" id="68_e21je"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/opening_frame_300.tscn" id="69_tffh3"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_inner.tscn" id="70_pi1tu"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="FlatMoving" type="Node3D" unique_id=1877249487]
+script = ExtResource("900_indoor")
 
 [node name="LivingRoom" type="Node3D" parent="." unique_id=69952476]
 

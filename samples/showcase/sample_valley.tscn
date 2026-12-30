@@ -229,6 +229,7 @@
 [ext_resource type="Resource" path="res://samples/showcase/night.tres" id="227_10wks"]
 [ext_resource type="Material" path="res://samples/materials/ink_lines.tres" id="228_f1oi6"]
 [ext_resource type="PackedScene" path="res://samples/city/tower_retract/tower_far.tscn" id="228_tfar1"]
+[ext_resource type="Script" path="res://optimization/render_stats.gd" id="229_stats"]
 
 [sub_resource type="Sky" id="Sky_nrx10"]
 radiance_size = 2
@@ -291,6 +292,7 @@ preset = ExtResource("2_7bcwh")
 
 [node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=2038370947]
 shadow_enabled = true
+shadow_caster_mask = 4294967293
 shadow_normal_bias = 1.5
 shadow_blur = 0.6
 directional_shadow_max_distance = 140.0
@@ -301,6 +303,7 @@ environment = SubResource("Environment_is3wx")
 [node name="Land" type="Node3D" parent="." unique_id=1570953938]
 
 [node name="Ground" type="MeshInstance3D" parent="Land" unique_id=616720805]
+cast_shadow = 0
 mesh = ExtResource("3_7p2iw")
 
 [node name="Collision" type="StaticBody3D" parent="Land/Ground" unique_id=1485490398]
@@ -1574,3 +1577,16 @@ offset_right = 20.0
 offset_bottom = 16.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
+
+[node name="RenderStats" type="Label" parent="Interface" unique_id=1720364518]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -520.0
+offset_top = 16.0
+offset_right = -20.0
+grow_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+horizontal_alignment = 2
+script = ExtResource("229_stats")

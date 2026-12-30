@@ -19,8 +19,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/storage/sandbags.tscn" id="17_wihhn"]
 [ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_tube.tscn" id="18_jcyle"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_steel.tscn" id="19_wedc4"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="Garage" type="Node3D" unique_id=434342538]
+script = ExtResource("900_indoor")
 
 [node name="Garage" type="Node3D" parent="." unique_id=502742259]
 

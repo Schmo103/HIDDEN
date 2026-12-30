@@ -57,6 +57,11 @@ torch={
 ]
 }
 
+[layer_names]
+
+3d_render/layer_1="World"
+3d_render/layer_2="Indoors, no sun shadow"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
@@ -65,3 +70,4 @@ jolt_physics_3d/limits/max_bodies=32768
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+occlusion_culling/use_occlusion_culling=true

@@ -56,8 +56,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/basin_row.tscn" id="54_hoqg6"]
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/waste_bin.tscn" id="55_50vje"]
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/bucket.tscn" id="56_cmyup"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="FloorCanteen" type="Node3D" unique_id=867148612]
+script = ExtResource("900_indoor")
 
 [node name="Walls" type="Node3D" parent="." unique_id=1130206002]
 

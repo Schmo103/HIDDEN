@@ -91,8 +91,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/decor/poster_evac.tscn" id="89_wpw7p"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/opening_frame_300.tscn" id="90_sacel"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_inner.tscn" id="91_wwpkb"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="FlatFamily" type="Node3D" unique_id=1878916994]
+script = ExtResource("900_indoor")
 
 [node name="LivingRoom" type="Node3D" parent="." unique_id=1356065114]
 

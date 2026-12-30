@@ -14,8 +14,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/fixtures/exit_sign.tscn" id="12_gfri7"]
 [ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_tube.tscn" id="13_bbfqn"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/opening_frame_260.tscn" id="14_5s3up"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="EntranceHall" type="Node3D" unique_id=27619888]
+script = ExtResource("900_indoor")
 
 [node name="EntranceHall" type="Node3D" parent="." unique_id=1222736823]
 

@@ -11,6 +11,15 @@ size = Vector3(1, 1.5, 0.15)
 [sub_resource type="BoxShape3D" id="BoxShape3D_iry50"]
 size = Vector3(3.35, 3.6, 0.15)
 
+[sub_resource type="BoxOccluder3D" id="Occluder_1"]
+size = Vector3(3.31, 3.56, 0.11)
+
+[sub_resource type="BoxOccluder3D" id="Occluder_2"]
+size = Vector3(0.96, 1.46, 0.11)
+
+[sub_resource type="BoxOccluder3D" id="Occluder_3"]
+size = Vector3(3.31, 3.56, 0.11)
+
 [node name="WallTile8mDoor" type="StaticBody3D" unique_id=2114410847]
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1580132087]
@@ -28,3 +37,15 @@ shape = SubResource("BoxShape3D_864f3")
 [node name="Shape3" type="CollisionShape3D" parent="." unique_id=1572476376]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.025, 1.8, 0.075)
 shape = SubResource("BoxShape3D_iry50")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.675, 1.8, 0.075)
+occluder = SubResource("Occluder_1")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.85, 2.85, 0.075)
+occluder = SubResource("Occluder_2")
+
+[node name="Occluder3" type="OccluderInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.025, 1.8, 0.075)
+occluder = SubResource("Occluder_3")

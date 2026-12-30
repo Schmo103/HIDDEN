@@ -68,8 +68,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/fixtures/fuse_box.tscn" id="66_hnijh"]
 [ext_resource type="PackedScene" path="res://samples/props/storage/gas_cylinder.tscn" id="67_6kmc5"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_inner.tscn" id="68_5wx2b"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="Diner" type="Node3D" unique_id=877079840]
+script = ExtResource("900_indoor")
 
 [node name="DiningRoom" type="Node3D" parent="." unique_id=1264029307]
 

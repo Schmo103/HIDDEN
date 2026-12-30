@@ -68,8 +68,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/waste_bin.tscn" id="66_cvij6"]
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/bucket.tscn" id="67_6dype"]
 [ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_tube.tscn" id="68_g4am5"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="FloorOffice" type="Node3D" unique_id=1680405888]
+script = ExtResource("900_indoor")
 
 [node name="Walls" type="Node3D" parent="." unique_id=220640321]
 

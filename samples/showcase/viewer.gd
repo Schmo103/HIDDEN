@@ -25,10 +25,7 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	stats.text = "%d fps\n%s\nV walk/fly   N day/night" % [
-		Engine.get_frames_per_second(),
-		FLY_HELP if current else WALK_HELP,
-	]
+	stats.text = "%s\nV walk/fly   N day/night" % (FLY_HELP if current else WALK_HELP)
 	if not current or not Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
 		return
 	var move := Vector3(

@@ -83,8 +83,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/decor/shoes.tscn" id="81_xbtph"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/opening_frame_300.tscn" id="82_xq48c"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_inner.tscn" id="83_jypv2"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="FlatTatami" type="Node3D" unique_id=1891003962]
+script = ExtResource("900_indoor")
 
 [node name="LivingRoom" type="Node3D" parent="." unique_id=1069525647]
 

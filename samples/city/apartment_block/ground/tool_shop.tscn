@@ -49,8 +49,10 @@
 [ext_resource type="PackedScene" path="res://samples/props/tools/fire_extinguisher.tscn" id="47_85880"]
 [ext_resource type="PackedScene" path="res://samples/props/fixtures/fuse_box.tscn" id="48_suiyr"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_steel.tscn" id="49_l1rqm"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
 
 [node name="ToolShop" type="Node3D" unique_id=1773490014]
+script = ExtResource("900_indoor")
 
 [node name="Shop" type="Node3D" parent="." unique_id=55680036]
 
