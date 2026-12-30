@@ -1,0 +1,66 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://map/game_map.gd" id="1_tmaw7"]
+[ext_resource type="Script" path="res://samples/showcase/lighting_rig.gd" id="2_oqqe0"]
+[ext_resource type="Resource" path="res://samples/showcase/day.tres" id="3_j0i5c"]
+[ext_resource type="Terrain3DMaterial" path="res://map/land/land_material.tres" id="4_ffbvq"]
+[ext_resource type="Terrain3DAssets" path="res://map/land/surfaces.tres" id="5_tmk6m"]
+[ext_resource type="Script" path="res://map/player_start.gd" id="6_rtyq4"]
+[ext_resource type="PackedScene" path="res://samples/player/player.tscn" id="7_5dgqs"]
+
+[sub_resource type="Sky" id="Sky_pcktp"]
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_8mhip"]
+background_mode = 2
+sky = SubResource("Sky_pcktp")
+ambient_light_source = 2
+ssao_enabled = true
+ssao_radius = 1.4
+ssao_intensity = 1.6
+glow_enabled = true
+glow_intensity = 0.7
+glow_hdr_threshold = 1.05
+fog_enabled = true
+fog_sky_affect = 0.0
+volumetric_fog_albedo = Color(0.75, 0.72, 0.95, 1)
+volumetric_fog_length = 90.0
+volumetric_fog_ambient_inject = 0.6
+
+[node name="Map" type="Node3D" unique_id=1419521045]
+script = ExtResource("1_tmaw7")
+
+[node name="Lighting" type="Node3D" parent="." unique_id=1052123033]
+script = ExtResource("2_oqqe0")
+preset = ExtResource("3_j0i5c")
+
+[node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=1137424049]
+light_cull_mask = 4294967291
+shadow_enabled = true
+shadow_normal_bias = 1.5
+shadow_blur = 0.6
+shadow_caster_mask = 4294967289
+directional_shadow_max_distance = 140.0
+
+[node name="World" type="WorldEnvironment" parent="Lighting" unique_id=55662613]
+environment = SubResource("Environment_8mhip")
+
+[node name="Land" type="Terrain3D" parent="." unique_id=221114446]
+material = ExtResource("4_ffbvq")
+assets = ExtResource("5_tmk6m")
+displacement_sharpness = 0.5
+
+[node name="Plants" type="Node3D" parent="." unique_id=348863817]
+
+[node name="Roads" type="Node3D" parent="." unique_id=1487904760]
+
+[node name="Buildings" type="Node3D" parent="." unique_id=1274231284]
+
+[node name="Tunnels" type="Node3D" parent="." unique_id=1321760008]
+
+[node name="Props" type="Node3D" parent="." unique_id=1119488799]
+
+[node name="PlayerStart" type="Marker3D" parent="." unique_id=1025938323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+script = ExtResource("6_rtyq4")
+player_scene = ExtResource("7_5dgqs")

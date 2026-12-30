@@ -48,7 +48,8 @@ func drop_far_model() -> void:
 func _adopt_children(parent: Node) -> void:
 	if not parent.child_entered_tree.is_connected(_adopt):
 		parent.child_entered_tree.connect(_adopt)
-	for child in parent.get_children():
+	# Walls and roads of the map editor keep the meshes they make as internal children.
+	for child in parent.get_children(true):
 		_adopt(child)
 
 

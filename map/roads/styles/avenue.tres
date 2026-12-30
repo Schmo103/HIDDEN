@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="RoadStyle" format=3]
+
+[ext_resource type="Material" path="res://samples/materials/interior/plastic.tres" id="1_vqnyg"]
+[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_ffw08"]
+[ext_resource type="Resource" path="res://map/buildings/finishes/floors/concrete.tres" id="3_eexie"]
+[ext_resource type="Script" path="res://map/roads/road_style.gd" id="4_wqpdc"]
+[ext_resource type="Material" path="res://samples/materials/asphalt.tres" id="5_lp3p0"]
+
+[sub_resource type="Resource" id="Resource_mh516"]
+script = ExtResource("2_ffw08")
+label = "Road paint"
+material = ExtResource("1_vqnyg")
+tint = Color(0.86, 0.83, 0.72, 1)
+tile_size = Vector2(1, 1)
+
+[sub_resource type="Resource" id="Resource_dx6o5"]
+script = ExtResource("2_ffw08")
+label = "Asphalt"
+material = ExtResource("5_lp3p0")
+tile_size = Vector2(8, 8)
+
+[resource]
+script = ExtResource("4_wqpdc")
+label = "Wide avenue"
+width = 15.0
+pavement_width = 5.0
+surface = SubResource("Resource_dx6o5")
+pavement = ExtResource("3_eexie")
+lines = SubResource("Resource_mh516")

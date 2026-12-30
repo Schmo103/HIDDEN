@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PlantKind" format=3]
+
+[ext_resource type="PackedScene" path="res://samples/nature/conifer_a/conifer_a.tscn" id="1_761ol"]
+[ext_resource type="Script" path="res://map/plants/plant_kind.gd" id="2_e05w0"]
+
+[resource]
+script = ExtResource("2_e05w0")
+label = "Tall conifer"
+scene = ExtResource("1_761ol")
+spacing = 6.0
+largest = 1.3
+view_distance = 600.0
+steepest_slope = 38.0
+patchiness = 0.8
+patch_size = 90.0

@@ -1,0 +1,98 @@
+[gd_resource type="Terrain3DAssets" format=3]
+
+[ext_resource type="Texture2D" path="res://map/land/textures/meadow_albedo.png" id="1_bld6x"]
+[ext_resource type="Texture2D" path="res://map/land/textures/meadow_normal.png" id="2_tcmly"]
+[ext_resource type="Texture2D" path="res://map/land/textures/rock_albedo.png" id="3_cweu2"]
+[ext_resource type="Texture2D" path="res://map/land/textures/rock_normal.png" id="4_rk1jb"]
+[ext_resource type="Texture2D" path="res://map/land/textures/dry_grass_albedo.png" id="5_30amt"]
+[ext_resource type="Texture2D" path="res://map/land/textures/dry_grass_normal.png" id="6_drret"]
+[ext_resource type="Texture2D" path="res://map/land/textures/forest_floor_albedo.png" id="7_cyykt"]
+[ext_resource type="Texture2D" path="res://map/land/textures/forest_floor_normal.png" id="8_rmiyy"]
+[ext_resource type="Texture2D" path="res://map/land/textures/dirt_albedo.png" id="9_p7rie"]
+[ext_resource type="Texture2D" path="res://map/land/textures/dirt_normal.png" id="10_k6nxl"]
+[ext_resource type="Texture2D" path="res://map/land/textures/mud_albedo.png" id="11_wldg4"]
+[ext_resource type="Texture2D" path="res://map/land/textures/mud_normal.png" id="12_mty5t"]
+[ext_resource type="Texture2D" path="res://map/land/textures/gravel_albedo.png" id="13_nalsb"]
+[ext_resource type="Texture2D" path="res://map/land/textures/gravel_normal.png" id="14_5skor"]
+[ext_resource type="Texture2D" path="res://map/land/textures/paving_albedo.png" id="15_uo62y"]
+[ext_resource type="Texture2D" path="res://map/land/textures/paving_normal.png" id="16_adjot"]
+[ext_resource type="Texture2D" path="res://map/land/textures/asphalt_albedo.png" id="17_1cbt3"]
+[ext_resource type="Texture2D" path="res://map/land/textures/asphalt_normal.png" id="18_rqwqr"]
+[ext_resource type="Texture2D" path="res://map/land/textures/concrete_albedo.png" id="19_y22fd"]
+[ext_resource type="Texture2D" path="res://map/land/textures/concrete_normal.png" id="20_fksfl"]
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_jahbm"]
+name = "Meadow"
+albedo_texture = ExtResource("1_bld6x")
+normal_texture = ExtResource("2_tcmly")
+uv_scale = 0.2
+detiling_rotation = 0.1
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_yjbvq"]
+name = "Rock"
+id = 1
+albedo_texture = ExtResource("3_cweu2")
+normal_texture = ExtResource("4_rk1jb")
+uv_scale = 0.11111111
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_pjemp"]
+name = "Dry grass"
+id = 2
+albedo_texture = ExtResource("5_30amt")
+normal_texture = ExtResource("6_drret")
+uv_scale = 0.2
+detiling_rotation = 0.1
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_rilay"]
+name = "Forest floor"
+id = 3
+albedo_texture = ExtResource("7_cyykt")
+normal_texture = ExtResource("8_rmiyy")
+uv_scale = 0.25
+detiling_rotation = 0.1
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_xga2b"]
+name = "Dirt"
+id = 4
+albedo_texture = ExtResource("9_p7rie")
+normal_texture = ExtResource("10_k6nxl")
+uv_scale = 0.2
+detiling_rotation = 0.1
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_wkxo7"]
+name = "Mud"
+id = 5
+albedo_texture = ExtResource("11_wldg4")
+normal_texture = ExtResource("12_mty5t")
+uv_scale = 0.16666667
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_3rs6j"]
+name = "Gravel"
+id = 6
+albedo_texture = ExtResource("13_nalsb")
+normal_texture = ExtResource("14_5skor")
+uv_scale = 0.2857143
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_gv7s5"]
+name = "Paving"
+id = 7
+albedo_texture = ExtResource("15_uo62y")
+normal_texture = ExtResource("16_adjot")
+uv_scale = 0.25
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_xxopm"]
+name = "Asphalt"
+id = 8
+albedo_texture = ExtResource("17_1cbt3")
+normal_texture = ExtResource("18_rqwqr")
+uv_scale = 0.125
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_ce5eh"]
+name = "Concrete"
+id = 9
+albedo_texture = ExtResource("19_y22fd")
+normal_texture = ExtResource("20_fksfl")
+uv_scale = 0.125
+
+[resource]
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_jahbm"), SubResource("Terrain3DTextureAsset_yjbvq"), SubResource("Terrain3DTextureAsset_pjemp"), SubResource("Terrain3DTextureAsset_rilay"), SubResource("Terrain3DTextureAsset_xga2b"), SubResource("Terrain3DTextureAsset_wkxo7"), SubResource("Terrain3DTextureAsset_3rs6j"), SubResource("Terrain3DTextureAsset_gv7s5"), SubResource("Terrain3DTextureAsset_xxopm"), SubResource("Terrain3DTextureAsset_ce5eh")])

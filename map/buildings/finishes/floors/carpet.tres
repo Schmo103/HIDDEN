@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Finish" format=3]
+
+[ext_resource type="Material" path="res://samples/materials/interior/carpet.tres" id="1_j2e7e"]
+[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_evr22"]
+
+[resource]
+script = ExtResource("2_evr22")
+label = "Carpet"
+material = ExtResource("1_j2e7e")
+tile_size = Vector2(2, 2)

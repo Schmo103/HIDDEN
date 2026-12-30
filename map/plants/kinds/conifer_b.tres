@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PlantKind" format=3]
+
+[ext_resource type="PackedScene" path="res://samples/nature/conifer_b/conifer_b.tscn" id="1_cf7ey"]
+[ext_resource type="Script" path="res://map/plants/plant_kind.gd" id="2_gcla6"]
+
+[resource]
+script = ExtResource("2_gcla6")
+label = "Slim conifer"
+scene = ExtResource("1_cf7ey")
+spacing = 6.0
+largest = 1.3
+view_distance = 600.0
+steepest_slope = 40.0
+patchiness = 0.8
+patch_size = 90.0

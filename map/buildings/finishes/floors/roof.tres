@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Finish" format=3]
+
+[ext_resource type="Material" path="res://samples/materials/roof.tres" id="1_hjmpu"]
+[ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_h8h4s"]
+
+[resource]
+script = ExtResource("2_h8h4s")
+label = "Roof felt"
+material = ExtResource("1_hjmpu")

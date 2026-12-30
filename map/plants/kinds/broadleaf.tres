@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PlantKind" format=3]
+
+[ext_resource type="PackedScene" path="res://samples/nature/broadleaf/broadleaf.tscn" id="1_gk8jk"]
+[ext_resource type="Script" path="res://map/plants/plant_kind.gd" id="2_kldhf"]
+
+[resource]
+script = ExtResource("2_kldhf")
+label = "Broadleaf tree"
+scene = ExtResource("1_gk8jk")
+spacing = 11.0
+largest = 1.2
+view_distance = 500.0
+steepest_slope = 25.0
+patchiness = 0.6
+patch_size = 120.0
