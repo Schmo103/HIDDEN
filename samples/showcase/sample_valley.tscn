@@ -230,6 +230,8 @@
 [ext_resource type="Material" path="res://samples/materials/ink_lines.tres" id="228_f1oi6"]
 [ext_resource type="PackedScene" path="res://samples/city/tower_retract/tower_far.tscn" id="228_tfar1"]
 [ext_resource type="Script" path="res://optimization/render_stats.gd" id="229_stats"]
+[ext_resource type="PackedScene" path="res://samples/city/routes/alley_vent.tscn" id="x_alley_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_louvre.tscn" id="x_vent_louvre"]
 
 [sub_resource type="Sky" id="Sky_nrx10"]
 radiance_size = 2
@@ -1590,3 +1592,28 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
 horizontal_alignment = 2
 script = ExtResource("229_stats")
+
+[node name="SecretRoutes" type="Node3D" parent="."]
+
+[node name="AlleyVent" parent="SecretRoutes" instance=ExtResource("x_alley_vent")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -35.5)
+
+[node name="ClosedVents" type="Node3D" parent="SecretRoutes"]
+
+[node name="Apartment2Vent1" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.000001, 0.73, -109.15)
+
+[node name="Apartment3Vent2" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 0.73, -66.850006)
+
+[node name="Tower2Vent3" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 8.7300005, -61.950005)
+
+[node name="Tower2Vent4" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 11.2300005, -61.950005)
+
+[node name="Tower2Vent5" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 16.730001, -61.950005)
+
+[node name="Tower2Vent6" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 19.230001, -61.950005)

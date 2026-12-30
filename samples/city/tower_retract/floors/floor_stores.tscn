@@ -50,6 +50,14 @@
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/waste_bin.tscn" id="48_5qo0u"]
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/bucket.tscn" id="49_o666c"]
 [ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_e_vent.tscn" id="x_wall_concrete_4m_e_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_port.tscn" id="x_vent_port"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_sleeve.tscn" id="x_vent_sleeve"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_4m.tscn" id="x_vent_duct_4m"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_2m.tscn" id="x_vent_duct_2m"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_half.tscn" id="x_vent_duct_half"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop.tscn" id="x_vent_drop"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop_end.tscn" id="x_vent_drop_end"]
 
 [node name="FloorStores" type="Node3D" unique_id=1285161118]
 script = ExtResource("900_indoor")
@@ -130,7 +138,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0.05, -24)
 [node name="WallConcrete4mWindowC3" parent="Walls" unique_id=800494816 instance=ExtResource("9_23imi")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.05, -0.15)
 
-[node name="WallConcrete4mE" parent="Walls" unique_id=1045936878 instance=ExtResource("10_4x7pu")]
+[node name="WallConcrete4mE" parent="Walls" unique_id=1045936878 instance=ExtResource("x_wall_concrete_4m_e_vent")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.05, -4)
 
 [node name="WallConcrete4mE2" parent="Walls" unique_id=2021002803 instance=ExtResource("10_4x7pu")]
@@ -560,3 +568,32 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 3.65, -18.4)
 
 [node name="CeilingLightTube2" parent="Washroom/Furniture" unique_id=1412694238 instance=ExtResource("23_nhw4l")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 3.65, -18.4)
+
+[node name="Vents" type="Node3D" parent="."]
+
+[node name="VentPort" parent="Vents" instance=ExtResource("x_vent_port")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.15, 0.58000004, -5)
+
+[node name="VentSleeve" parent="Vents" instance=ExtResource("x_vent_sleeve")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.15, 3.0800002, -5)
+
+[node name="VentDuct4m" parent="Vents" instance=ExtResource("x_vent_duct_4m")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.15, 3.0800002, -5)
+
+[node name="VentDuct2m" parent="Vents" instance=ExtResource("x_vent_duct_2m")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 4.15, 3.0800002, -5)
+
+[node name="VentDuctHalf" parent="Vents" instance=ExtResource("x_vent_duct_half")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 6.15, 3.0800002, -5)
+
+[node name="VentDrop" parent="Vents" instance=ExtResource("x_vent_drop")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.1500006, 3.0800002, -5)
+
+[node name="VentDuct4m2" parent="Vents" instance=ExtResource("x_vent_duct_4m")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.6500006, 3.0800002, -5)
+
+[node name="VentDuct4m3" parent="Vents" instance=ExtResource("x_vent_duct_4m")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 11.650001, 3.0800002, -5)
+
+[node name="VentDropEnd" parent="Vents" instance=ExtResource("x_vent_drop_end")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.150002, 3.0800002, -5)

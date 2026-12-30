@@ -89,6 +89,7 @@
 [ext_resource type="Resource" path="res://optimization/levels/building.tres" id="902_level"]
 [ext_resource type="Script" path="res://optimization/far_model.gd" id="903_far"]
 [ext_resource type="ArrayMesh" path="res://samples/city/tower_retract/tower_retract_far_mesh.res" id="904_farmesh"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_d_vent.tscn" id="x_outer_concrete_4m_d_vent"]
 
 [node name="TowerRetract" type="Node3D" unique_id=1725897457 node_paths=PackedStringArray("far_model")]
 script = ExtResource("901_group")
@@ -394,7 +395,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 8
 [node name="WindowOffice17" parent="Exterior/Floor1" unique_id=400007549 instance=ExtResource("20_2hf05")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 8.95, -2)
 
-[node name="OuterConcrete4mD" parent="Exterior/Floor1" unique_id=1131190420 instance=ExtResource("23_og12b")]
+[node name="OuterConcrete4mD" parent="Exterior/Floor1" unique_id=1131190420 instance=ExtResource("x_outer_concrete_4m_d_vent")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 8, -8)
 
 [node name="TowerPilaster15" parent="Exterior/Floor1" unique_id=1649584867 instance=ExtResource("22_fpmo7")]
@@ -845,7 +846,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 1
 [node name="WindowOffice17" parent="Exterior/Floor3" unique_id=1172391615 instance=ExtResource("20_2hf05")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 16.95, -2)
 
-[node name="OuterConcrete4mD" parent="Exterior/Floor3" unique_id=2110207701 instance=ExtResource("23_og12b")]
+[node name="OuterConcrete4mD" parent="Exterior/Floor3" unique_id=2110207701 instance=ExtResource("x_outer_concrete_4m_d_vent")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 16, -8)
 
 [node name="TowerPilaster15" parent="Exterior/Floor3" unique_id=1903995609 instance=ExtResource("22_fpmo7")]

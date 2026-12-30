@@ -121,6 +121,7 @@
 [ext_resource type="Resource" path="res://optimization/levels/building.tres" id="902_level"]
 [ext_resource type="Script" path="res://optimization/far_model.gd" id="903_far"]
 [ext_resource type="ArrayMesh" path="res://samples/city/apartment_block/apartment_block_far_mesh.res" id="904_farmesh"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_14p5m_vent.tscn" id="x_outer_concrete_14p5m_vent"]
 
 [node name="ApartmentBlock" type="Node3D" unique_id=1329687730 node_paths=PackedStringArray("far_model")]
 script = ExtResource("901_group")
@@ -218,7 +219,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29, 
 [node name="OuterConcrete14p5m" parent="Exterior/Street" unique_id=533389869 instance=ExtResource("17_47gq4")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -16.15)
 
-[node name="OuterConcrete14p5m2" parent="Exterior/Street" unique_id=235849569 instance=ExtResource("17_47gq4")]
+[node name="OuterConcrete14p5m2" parent="Exterior/Street" unique_id=235849569 instance=ExtResource("x_outer_concrete_14p5m_vent")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 0, -1.85)
 
 [node name="StreetPillar" parent="Exterior/Street" unique_id=1760467549 instance=ExtResource("18_igknn")]

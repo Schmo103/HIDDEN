@@ -7,7 +7,7 @@ extends CharacterBody3D
 @export var walk_speed := 3.4
 @export var sprint_speed := 6.5
 @export var crouch_speed := 1.7
-@export var crawl_speed := 1.3
+@export var crawl_speed := 1.8
 @export var climb_speed := 2.2
 @export var ground_acceleration := 12.0
 @export var air_acceleration := 3.0
@@ -39,8 +39,8 @@ extends CharacterBody3D
 ## Looking further down than this turns climbing up into climbing down.
 const LOOK_DOWN_PITCH := -0.6
 
-## The ladder within reach. Ladders set this themselves.
-var ladder: Ladder
+## The ladders within reach. They add and remove themselves.
+var ladders: Array[Ladder] = []
 
 var _distance_walked := 0.0
 
@@ -113,17 +113,18 @@ func _walk(direction: Vector3, delta: float) -> void:
 
 ## Standing at the foot of a ladder, only walking into it starts a climb.
 func _is_climbing(direction: Vector3) -> bool:
-	if ladder == null:
+	if ladders.is_empty():
 		return false
-	return not is_on_floor() or direction.dot(ladder.into_wall()) > 0.3
+	return not is_on_floor() or direction.dot(ladders.back().into_wall()) > 0.3
 
 
 func _climb(direction: Vector3) -> void:
+	var into_wall: Vector3 = ladders.back().into_wall()
 	if Input.is_action_just_pressed("jump"):
-		velocity = -ladder.into_wall() * walk_speed
-		ladder = null
+		velocity = -into_wall * walk_speed
+		ladders.clear()
 		return
-	var towards_rungs := direction.dot(ladder.into_wall())
+	var towards_rungs := direction.dot(into_wall)
 	var is_looking_down := head.rotation.x < LOOK_DOWN_PITCH
 	velocity = direction * crawl_speed
 	velocity.y = climb_speed * (-absf(towards_rungs) if is_looking_down else towards_rungs)
@@ -150,7 +151,13 @@ func _update_height(delta: float) -> void:
 		wanted = crawling_height
 	elif Input.is_action_pressed("crouch"):
 		wanted = crouching_height
-	var target := clampf(_free_height(), crawling_height, wanted)
+	# On a ladder nobody stands up, so a climb inside a narrow shaft stays a crawl.
+	if not ladders.is_empty() and not is_on_floor():
+		wanted = minf(wanted, capsule.height)
+	var free_height := _free_height()
+	if free_height < crouching_height:
+		wanted = crawling_height
+	var target := minf(wanted, free_height)
 	capsule.height = move_toward(capsule.height, target, 5.0 * delta)
 	shape.position.y = capsule.height / 2.0
 

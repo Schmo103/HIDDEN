@@ -20,6 +20,8 @@
 [ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_tube.tscn" id="18_jcyle"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_steel.tscn" id="19_wedc4"]
 [ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_14m_vent.tscn" id="x_wall_concrete_14m_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_port.tscn" id="x_vent_port"]
 
 [node name="Garage" type="Node3D" unique_id=434342538]
 script = ExtResource("900_indoor")
@@ -36,7 +38,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.25, 0)
 [node name="WallConcrete4m" parent="Garage/Walls" unique_id=1703548374 instance=ExtResource("3_s8wt7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.05, -14)
 
-[node name="WallConcrete14m" parent="Garage/Walls" unique_id=139833400 instance=ExtResource("4_rlg78")]
+[node name="WallConcrete14m" parent="Garage/Walls" unique_id=139833400 instance=ExtResource("x_wall_concrete_14m_vent")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.05, -13.85)
 
 [node name="WallConcrete4mOpening" parent="Garage/Walls" unique_id=1165416989 instance=ExtResource("5_vmgnk")]
@@ -48,16 +50,16 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0
 [node name="Furniture" type="Node3D" parent="Garage" unique_id=1974478476]
 
 [node name="SteelShelfBoxes" parent="Garage/Furniture" unique_id=1452672190 instance=ExtResource("7_pvvvw")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.5975, 0.05, -4.825)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.5975, 0.05, -3.075)
 
 [node name="SteelShelfSupplies" parent="Garage/Furniture" unique_id=323070212 instance=ExtResource("8_25jx2")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.5975, 0.05, -6.455)
 
 [node name="TyreStack" parent="Garage/Furniture" unique_id=31794689 instance=ExtResource("9_h8nvm")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.4923, 0.05, -2.2)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.4923, 0.05, -0.6)
 
 [node name="TyreStack2" parent="Garage/Furniture" unique_id=579050689 instance=ExtResource("9_h8nvm")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.4923, 0.05, -3.1)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.4923, 0.05, -1.5)
 
 [node name="Generator" parent="Garage/Furniture" unique_id=642514064 instance=ExtResource("10_w3a8f")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.05, -13.52)
@@ -106,3 +108,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2, 4
 [node name="WorkshopDoor" parent="Doors" unique_id=268694294 instance=ExtResource("19_wedc4")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.05, -12)
 openness = -1.0
+
+[node name="VentPort" parent="Garage" instance=ExtResource("x_vent_port")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.8500001, 0.58000004, -4.8)
