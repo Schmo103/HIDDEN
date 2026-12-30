@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/bucket.res" id="1_rs2s8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cd8by"]
+size = Vector3(0.296, 0.255, 0.296)
+
+[node name="Bucket" type="StaticBody3D" unique_id=242273454]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2137991120]
+cast_shadow = 0
+visibility_range_end = 25.0
+mesh = ExtResource("1_rs2s8")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1034733180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1275, 0)
+shape = SubResource("BoxShape3D_cd8by")

@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/bunk_bed.res" id="1_d516a"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tpa3q"]
+size = Vector3(0.9, 0.3, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uorwx"]
+size = Vector3(0.9, 0.3, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iajfj"]
+size = Vector3(0.06, 1.85, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a0jpl"]
+size = Vector3(0.06, 1.85, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6i40b"]
+size = Vector3(0.06, 1.85, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tcch3"]
+size = Vector3(0.06, 1.85, 0.06)
+
+[node name="BunkBed" type="StaticBody3D" unique_id=1082454611]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1329863228]
+visibility_range_end = 58.0
+mesh = ExtResource("1_d516a")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1051705699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_tpa3q")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=256224465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.45, 0)
+shape = SubResource("BoxShape3D_uorwx")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=101936912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.43, 0.925, 0.98)
+shape = SubResource("BoxShape3D_iajfj")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1114587729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.43, 0.925, -0.98)
+shape = SubResource("BoxShape3D_a0jpl")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1950575032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.43, 0.925, 0.98)
+shape = SubResource("BoxShape3D_6i40b")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=2007572558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.43, 0.925, -0.98)
+shape = SubResource("BoxShape3D_tcch3")

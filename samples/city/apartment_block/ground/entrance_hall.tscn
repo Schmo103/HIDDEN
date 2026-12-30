@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_terrazzo_4x6.tscn" id="1_g48te"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_4x6.tscn" id="2_ph2rt"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_4m_opening.tscn" id="3_3tguj"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_6m.tscn" id="4_3donn"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_4m_opening_b.tscn" id="5_3rcps"]
+[ext_resource type="PackedScene" path="res://samples/props/decor/noticeboard.tscn" id="6_qxiv8"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/lockers.tscn" id="7_24yqv"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/fire_extinguisher.tscn" id="8_2xpgr"]
+[ext_resource type="PackedScene" path="res://samples/props/decor/poster_evac.tscn" id="9_4u60r"]
+[ext_resource type="PackedScene" path="res://samples/props/decor/poster_mountain.tscn" id="10_dicq2"]
+[ext_resource type="PackedScene" path="res://samples/props/decor/umbrella_stand.tscn" id="11_1cee6"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/exit_sign.tscn" id="12_gfri7"]
+[ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_tube.tscn" id="13_bbfqn"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/doors/opening_frame_260.tscn" id="14_5s3up"]
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="900_indoor"]
+
+[node name="EntranceHall" type="Node3D" unique_id=27619888]
+script = ExtResource("900_indoor")
+
+[node name="EntranceHall" type="Node3D" parent="." unique_id=1222736823]
+
+[node name="Walls" type="Node3D" parent="EntranceHall" unique_id=800961425]
+
+[node name="FloorTerrazzo4x6" parent="EntranceHall/Walls" unique_id=917234568 instance=ExtResource("1_g48te")]
+
+[node name="CeilingWallPlaster4x6" parent="EntranceHall/Walls" unique_id=184722140 instance=ExtResource("2_ph2rt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.25, 0)
+
+[node name="WallOffice4mOpening" parent="EntranceHall/Walls" unique_id=2139226293 instance=ExtResource("3_3tguj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.05, -6)
+
+[node name="WallOffice6m" parent="EntranceHall/Walls" unique_id=1548837220 instance=ExtResource("4_3donn")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4, 0.05, -5.85)
+
+[node name="WallOffice4mOpeningB" parent="EntranceHall/Walls" unique_id=1547436662 instance=ExtResource("5_3rcps")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.85, 0.05, 0)
+
+[node name="WallOffice6m2" parent="EntranceHall/Walls" unique_id=856252470 instance=ExtResource("4_3donn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.05, -0.15)
+
+[node name="Furniture" type="Node3D" parent="EntranceHall" unique_id=1477847974]
+
+[node name="Noticeboard" parent="EntranceHall/Furniture" unique_id=478202120 instance=ExtResource("6_qxiv8")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.15, 1.65, -2.2)
+
+[node name="Lockers" parent="EntranceHall/Furniture" unique_id=1144136566 instance=ExtResource("7_24yqv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.39, 0.05, -4.2)
+
+[node name="FireExtinguisher" parent="EntranceHall/Furniture" unique_id=1650450515 instance=ExtResource("8_2xpgr")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.7412, 0.05, -2)
+
+[node name="PosterEvac" parent="EntranceHall/Furniture" unique_id=2081701808 instance=ExtResource("9_4u60r")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.85, 1.65, -3.6)
+
+[node name="PosterMountain" parent="EntranceHall/Furniture" unique_id=819304979 instance=ExtResource("10_dicq2")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.85, 1.65, -4.4)
+
+[node name="UmbrellaStand" parent="EntranceHall/Furniture" unique_id=468093845 instance=ExtResource("11_1cee6")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.6949, 0.05, -0.75)
+
+[node name="ExitSign" parent="EntranceHall/Furniture" unique_id=1991103530 instance=ExtResource("12_gfri7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.95, 2.55, -5.85)
+
+[node name="CeilingLightTube" parent="EntranceHall/Furniture" unique_id=1777322522 instance=ExtResource("13_bbfqn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.25, -1.6)
+
+[node name="CeilingLightTube2" parent="EntranceHall/Furniture" unique_id=47890367 instance=ExtResource("13_bbfqn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.25, -4.2)
+
+[node name="Doors" type="Node3D" parent="." unique_id=1727417778]
+
+[node name="OpeningFrame260" parent="Doors" unique_id=875920764 instance=ExtResource("14_5s3up")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.05, 0)

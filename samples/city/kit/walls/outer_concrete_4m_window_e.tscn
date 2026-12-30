@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/outer_concrete_4m_window_e.res" id="1_uo36v"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w5ge1"]
+size = Vector3(0.4, 4, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uca5w"]
+size = Vector3(3.2, 0.95, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kwkcl"]
+size = Vector3(3.2, 1.15, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_idys3"]
+size = Vector3(0.4, 4, 0.45)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_70l1k"]
+size = Vector3(3.16, 0.91, 0.41)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_klul5"]
+size = Vector3(3.16, 1.11, 0.41)
+
+[node name="OuterConcrete4mWindowE" type="StaticBody3D" unique_id=1304247707]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1170280226]
+mesh = ExtResource("1_uo36v")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=165477421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 2, 0.225)
+shape = SubResource("BoxShape3D_w5ge1")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1004467852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.475, 0.225)
+shape = SubResource("BoxShape3D_uca5w")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=472160812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 3.425, 0.225)
+shape = SubResource("BoxShape3D_kwkcl")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1704519846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 2, 0.225)
+shape = SubResource("BoxShape3D_idys3")
+
+[node name="Occluder5" type="OccluderInstance3D" parent="." unique_id=1546458094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.475, 0.225)
+occluder = SubResource("BoxOccluder3D_70l1k")
+
+[node name="Occluder6" type="OccluderInstance3D" parent="." unique_id=268942729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 3.425, 0.225)
+occluder = SubResource("BoxOccluder3D_klul5")

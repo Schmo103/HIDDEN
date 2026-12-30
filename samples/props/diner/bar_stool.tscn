@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/bar_stool.res" id="1_b5i6f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fnjfh"]
+size = Vector3(0.4, 0.748, 0.3959286)
+
+[node name="BarStool" type="StaticBody3D" unique_id=721056096]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1915875227]
+visibility_range_end = 31.0
+mesh = ExtResource("1_b5i6f")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=558984226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.374, 0)
+shape = SubResource("BoxShape3D_fnjfh")

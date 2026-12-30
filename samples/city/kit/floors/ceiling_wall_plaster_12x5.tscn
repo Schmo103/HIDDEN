@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/ceiling_wall_plaster_12x5.res" id="1_6ka6f"]
+
+[node name="CeilingWallPlaster12x5" type="Node3D" unique_id=1070051616]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1698921339]
+visibility_range_end = 85.0
+mesh = ExtResource("1_6ka6f")

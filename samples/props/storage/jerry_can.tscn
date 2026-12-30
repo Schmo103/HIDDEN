@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/jerry_can.res" id="1_au1cf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bgkl8"]
+size = Vector3(0.34389776, 0.475, 0.16201)
+
+[node name="JerryCan" type="StaticBody3D" unique_id=437730048]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=329707519]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("1_au1cf")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1242731731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0019488782, 0.2375, 0.0010050014)
+shape = SubResource("BoxShape3D_bgkl8")

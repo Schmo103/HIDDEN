@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/wall_clock.res" id="1_4q8sm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f338u"]
+size = Vector3(0.33, 0.33, 0.045000024)
+
+[node name="WallClock" type="StaticBody3D" unique_id=698209809]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=298902253]
+cast_shadow = 0
+visibility_range_end = 25.0
+mesh = ExtResource("1_4q8sm")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=412385945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0225)
+shape = SubResource("BoxShape3D_f338u")

@@ -228,7 +228,8 @@
 [ext_resource type="Script" path="res://samples/showcase/viewer.gd" id="226_1eo6w"]
 [ext_resource type="Resource" path="res://samples/showcase/night.tres" id="227_10wks"]
 [ext_resource type="Material" path="res://samples/materials/ink_lines.tres" id="228_f1oi6"]
-[ext_resource type="Script" path="res://optimization/render_stats.gd" id="228_stats"]
+[ext_resource type="PackedScene" path="res://samples/city/tower_retract/tower_far.tscn" id="228_tfar1"]
+[ext_resource type="Script" path="res://optimization/render_stats.gd" id="229_stats"]
 
 [sub_resource type="Sky" id="Sky_nrx10"]
 radiance_size = 2
@@ -251,17 +252,17 @@ volumetric_fog_ambient_inject = 0.6
 
 [sub_resource type="BoxMesh" id="BoxMesh_d4mh3"]
 material = ExtResource("5_4gm5m")
-size = Vector3(26, 1, 96)
+size = Vector3(31.5, 1, 115)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_46wvp"]
-size = Vector3(26, 1, 96)
+size = Vector3(31.5, 1, 115)
 
 [sub_resource type="BoxMesh" id="BoxMesh_gji75"]
 material = ExtResource("5_4gm5m")
-size = Vector3(26, 1, 74)
+size = Vector3(29.5, 1, 79)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q4ea8"]
-size = Vector3(26, 1, 74)
+size = Vector3(29.5, 1, 79)
 
 [sub_resource type="QuadMesh" id="QuadMesh_eps8r"]
 material = ExtResource("228_f1oi6")
@@ -291,6 +292,7 @@ preset = ExtResource("2_7bcwh")
 
 [node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=2038370947]
 shadow_enabled = true
+shadow_caster_mask = 4294967293
 shadow_normal_bias = 1.5
 shadow_blur = 0.6
 directional_shadow_max_distance = 140.0
@@ -310,7 +312,7 @@ mesh = ExtResource("3_7p2iw")
 shape = ExtResource("4_j02vs")
 
 [node name="PavingWest" type="MeshInstance3D" parent="Land" unique_id=1863875997]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.5, -0.35, -48)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.25, -0.35, -53.5)
 mesh = SubResource("BoxMesh_d4mh3")
 
 [node name="Collision" type="StaticBody3D" parent="Land/PavingWest" unique_id=1257701020]
@@ -319,7 +321,7 @@ mesh = SubResource("BoxMesh_d4mh3")
 shape = SubResource("BoxShape3D_46wvp")
 
 [node name="PavingEast" type="MeshInstance3D" parent="Land" unique_id=84812943]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.5, -0.35, -63)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.25, -0.35, -65.5)
 mesh = SubResource("BoxMesh_gji75")
 
 [node name="Collision" type="StaticBody3D" parent="Land/PavingEast" unique_id=54343107]
@@ -371,36 +373,33 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.0
 [node name="Buildings" type="Node3D" parent="." unique_id=1448911330]
 
 [node name="Apartment1" type="Node3D" parent="Buildings" unique_id=2090101359 instance=ExtResource("10_xny40")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.4, 0.12, -10)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -8.2, 0.15, 2.0)
 
 [node name="Apartment2" type="Node3D" parent="Buildings" unique_id=809036477 instance=ExtResource("10_xny40")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.4, 0.12, -27.5)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -8.2, 0.15, -73.0)
 
 [node name="Apartment3" type="Node3D" parent="Buildings" unique_id=1289626539 instance=ExtResource("10_xny40")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.4, 0.12, -78)
-
-[node name="Apartment4" type="Node3D" parent="Buildings" unique_id=159416375 instance=ExtResource("10_xny40")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12.6, 0.12, -78)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8.2, 0.15, -103.0)
 
 [node name="Tower1" type="Node3D" parent="Buildings" unique_id=633391096 instance=ExtResource("11_t23cl")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -17.8, 0.12, -53)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -10.0, 0.15, -37.5)
 
 [node name="Tower2" type="Node3D" parent="Buildings" unique_id=1056182285 instance=ExtResource("11_t23cl")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 18.2, 0.12, -46)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 10.0, 0.15, -61.5)
 
-[node name="Tower3" type="Node3D" parent="Buildings" unique_id=697734517 instance=ExtResource("11_t23cl")]
+[node name="Tower3" type="Node3D" parent="Buildings" unique_id=697734517 instance=ExtResource("228_tfar1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 1.993855, -100)
 
-[node name="Tower4" type="Node3D" parent="Buildings" unique_id=1517448456 instance=ExtResource("11_t23cl")]
+[node name="Tower4" type="Node3D" parent="Buildings" unique_id=1517448456 instance=ExtResource("228_tfar1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, -0.01, -108)
 
-[node name="Tower5" type="Node3D" parent="Buildings" unique_id=1026384370 instance=ExtResource("11_t23cl")]
+[node name="Tower5" type="Node3D" parent="Buildings" unique_id=1026384370 instance=ExtResource("228_tfar1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.4252217, -126)
 
-[node name="Tower6" type="Node3D" parent="Buildings" unique_id=2110492786 instance=ExtResource("11_t23cl")]
+[node name="Tower6" type="Node3D" parent="Buildings" unique_id=2110492786 instance=ExtResource("228_tfar1")]
 transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 22, 9.974985, -150)
 
-[node name="Tower7" type="Node3D" parent="Buildings" unique_id=1873768602 instance=ExtResource("11_t23cl")]
+[node name="Tower7" type="Node3D" parent="Buildings" unique_id=1873768602 instance=ExtResource("228_tfar1")]
 transform = Transform3D(0.9659258, 0, -0.25881904, 0, 1, 0, 0.25881904, 0, 0.9659258, -34, 15.919325, -165)
 
 [node name="WaterTower" type="Node3D" parent="Buildings" unique_id=1678651931 instance=ExtResource("12_1jrqx")]
@@ -1494,37 +1493,57 @@ fov = 72.0
 far = 900.0
 
 [node name="Diner" type="Camera3D" parent="Views" unique_id=149772879]
-transform = Transform3D(-0.25492594, -0.07626273, 0.9639485, 0, 0.996885, 0.0788685, -0.96696055, 0.020105626, -0.25413185, -8.4, 1.77, -4.85)
+transform = Transform3D(0.833214, -0.0251046, 0.552381, 0, 0.998969, 0.0454012, -0.552951, -0.0378289, 0.832355, -10.9, 1.95, 1)
 fov = 74.0
 far = 900.0
 
 [node name="Flat" type="Camera3D" parent="Views" unique_id=2002283519]
-transform = Transform3D(0.19201155, 0.15505987, -0.96906555, 0, 0.98743916, 0.15799983, 0.9813927, -0.030337792, 0.18959972, -13.999999, 5.77, -3.3000002)
+transform = Transform3D(0.876812, 0.0607102, -0.476985, 0, 0.991997, 0.126261, 0.480833, -0.110707, 0.869795, -14.6, 13.35, 1.2)
 fov = 76.0
 far = 900.0
 
 [node name="Stairwell" type="Camera3D" parent="Views" unique_id=1325566702]
-transform = Transform3D(0.09370345, -0.034962665, 0.99498606, 0, 0.99938315, 0.035117175, -0.9956001, -0.0032906004, 0.093645655, -17.65, 5.87, -7.7)
+transform = Transform3D(0.184289, 0.0752502, -0.979987, 0, 0.997065, 0.0765615, 0.982872, -0.0141094, 0.183748, -23.6, 9.95, -15)
 fov = 80.0
 far = 900.0
 
 [node name="Gallery" type="Camera3D" parent="Views" unique_id=1210639537]
-transform = Transform3D(-0.9985884, 0.0028173807, -0.053041633, 0, 0.99859244, 0.053041633, 0.053116404, 0.05296676, -0.99718267, -16.9, 5.8199997, -17.4)
+transform = Transform3D(0.999875, 0.000249214, -0.0157855, 0, 0.999875, 0.0157855, 0.0157875, -0.0157836, 0.999751, -25.4, 9.95, 1)
 fov = 70.0
 far = 900.0
 
 [node name="ToolShop" type="Camera3D" parent="Views" unique_id=2000513343]
-transform = Transform3D(-0.2793296, -0.108265825, 0.95407206, 0, 0.99362296, 0.112753965, -0.9601953, 0.03149552, -0.27754828, -8.4, 1.77, -13.200001)
+transform = Transform3D(0.806659, -0.0376855, 0.589815, 0, 0.997965, 0.0637637, -0.591017, -0.0514356, 0.805017, -10.8, 1.95, -18.9)
 fov = 74.0
 far = 900.0
 
 [node name="Office" type="Camera3D" parent="Views" unique_id=1366620461]
-transform = Transform3D(0.9160039, 0.030755468, -0.3999889, 0, 0.9970571, 0.076664515, 0.40116954, -0.07022499, 0.913308, 11.200001, 14.87, -37.3)
+transform = Transform3D(-0.918652, 0.0150328, -0.394782, 0, 0.999276, 0.0380513, 0.395068, 0.0349559, -0.917987, 10.7, 33.95, -60.8)
 fov = 74.0
 far = 900.0
 
 [node name="Lobby" type="Camera3D" parent="Views" unique_id=2006173869]
-transform = Transform3D(0.8320504, 0.0054942355, -0.5546729, 0, 0.9999509, 0.009904875, 0.55470014, -0.008241355, 0.8320095, 13.6, 1.82, -39.6)
+transform = Transform3D(-0.559857, -0.0370742, -0.827759, 0, 0.998998, -0.0447437, 0.828589, -0.0250501, -0.559297, 14.6, 1.95, -48.5)
+fov = 74.0
+far = 900.0
+
+[node name="Canteen" type="Camera3D" parent="Views"]
+transform = Transform3D(-0.918652, 0.0150328, -0.394782, 0, 0.999276, 0.0380513, 0.395068, 0.0349559, -0.917987, 10.7, 17.95, -60.8)
+fov = 74.0
+far = 900.0
+
+[node name="ControlRoom" type="Camera3D" parent="Views"]
+transform = Transform3D(0.640184, -0.0576958, 0.766052, 0, 0.997176, 0.0751031, -0.768221, -0.0480798, 0.638376, 21.2, 62.15, -39)
+fov = 74.0
+far = 900.0
+
+[node name="EntranceHall" type="Camera3D" parent="Views"]
+transform = Transform3D(0.0534947, -0.10623, 0.992902, 0, 0.994325, 0.106382, -0.998568, -0.00569089, 0.0531912, -10.6, 1.95, -16)
+fov = 74.0
+far = 900.0
+
+[node name="Rooftop" type="Camera3D" parent="Views"]
+transform = Transform3D(-0.901252, 0.0374086, -0.431677, 0, 0.996266, 0.0863353, 0.433294, 0.0778099, -0.897887, -24.7, 31.65, -32)
 fov = 74.0
 far = 900.0
 
@@ -1570,4 +1589,4 @@ grow_horizontal = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
 horizontal_alignment = 2
-script = ExtResource("228_stats")
+script = ExtResource("229_stats")

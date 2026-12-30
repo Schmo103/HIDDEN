@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/picture_city.res" id="1_l0f0n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8v4lh"]
+size = Vector3(0.6, 0.45, 0.024)
+
+[node name="PictureCity" type="StaticBody3D" unique_id=875814869]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1664874590]
+visibility_range_end = 29.0
+mesh = ExtResource("1_l0f0n")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1297030849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.012)
+shape = SubResource("BoxShape3D_8v4lh")

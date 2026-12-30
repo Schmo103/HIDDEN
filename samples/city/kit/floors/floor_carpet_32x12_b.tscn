@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_carpet_32x12_b.res" id="1_ggkjb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hrr1r"]
+size = Vector3(32, 0.05, 12)
+
+[node name="FloorCarpet32x12B" type="StaticBody3D" unique_id=323635591]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1869128010]
+visibility_range_end = 85.0
+mesh = ExtResource("1_ggkjb")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=132476703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0.025, -6)
+shape = SubResource("BoxShape3D_hrr1r")

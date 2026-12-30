@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/facade/meshes/decal_07.res" id="1_cn1n0"]
+
+[node name="Decal07" type="Node3D" unique_id=1645961214]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1909613309]
+mesh = ExtResource("1_cn1n0")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/tyre_stack.res" id="1_g7mc2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7rydf"]
+size = Vector3(0.645, 0.54, 0.63547957)
+
+[node name="TyreStack" type="StaticBody3D" unique_id=31794689]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1711732600]
+visibility_range_end = 33.0
+mesh = ExtResource("1_g7mc2")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2057401101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0024999976, 0.27, -0.00999999)
+shape = SubResource("BoxShape3D_7rydf")

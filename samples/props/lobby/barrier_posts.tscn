@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lobby/meshes/barrier_posts.res" id="1_w1wjv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k4daj"]
+size = Vector3(1.9200001, 1, 0.3151385)
+
+[node name="BarrierPosts" type="StaticBody3D" unique_id=612792047]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=62302579]
+visibility_range_end = 49.0
+mesh = ExtResource("1_w1wjv")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1760660546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_k4daj")

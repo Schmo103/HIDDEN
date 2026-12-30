@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/ceiling_panel_24x8.res" id="1_5lqgn"]
+
+[node name="CeilingPanel24x8" type="Node3D" unique_id=294348607]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1749470115]
+visibility_range_end = 85.0
+mesh = ExtResource("1_5lqgn")

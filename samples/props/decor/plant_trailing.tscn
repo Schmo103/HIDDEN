@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/plant_trailing.res" id="1_1vtxu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n561p"]
+size = Vector3(0.41025656, 0.5073707, 0.38923174)
+
+[node name="PlantTrailing" type="StaticBody3D" unique_id=452709072]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1216969431]
+visibility_range_end = 29.0
+mesh = ExtResource("1_1vtxu")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=939000803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011492312, -0.11220768, -0.011762813)
+shape = SubResource("BoxShape3D_n561p")

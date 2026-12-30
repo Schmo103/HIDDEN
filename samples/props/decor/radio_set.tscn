@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/radio_set.res" id="1_jcxgl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fwml1"]
+size = Vector3(0.45209694, 0.60545343, 0.162)
+
+[node name="RadioSet" type="StaticBody3D" unique_id=356717940]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=467209230]
+visibility_range_end = 29.0
+mesh = ExtResource("1_jcxgl")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1633033299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016048476, 0.31772673, 0.011)
+shape = SubResource("BoxShape3D_fwml1")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/binder_shelf.res" id="1_eutaw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pp06r"]
+size = Vector3(1.2, 1.95, 0.4)
+
+[node name="BinderShelf" type="StaticBody3D" unique_id=1434248037]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=422543016]
+visibility_range_end = 51.0
+mesh = ExtResource("1_eutaw")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2046847523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.975, 0)
+shape = SubResource("BoxShape3D_pp06r")

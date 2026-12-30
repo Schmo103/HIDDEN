@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/windows/meshes/window_200x130_shut_a.res" id="1_rqhhb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_17gne"]
+size = Vector3(2, 1.3, 0.06)
+
+[node name="Window200x130ShutA" type="StaticBody3D" unique_id=519959314]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=927921929]
+visibility_range_end = 85.0
+mesh = ExtResource("1_rqhhb")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=782264228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0.06)
+shape = SubResource("BoxShape3D_17gne")

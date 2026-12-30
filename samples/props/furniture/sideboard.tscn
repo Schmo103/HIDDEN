@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/sideboard.res" id="1_chjga"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0o0u3"]
+size = Vector3(1.64, 0.8, 0.508)
+
+[node name="Sideboard" type="StaticBody3D" unique_id=307708075]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1136462375]
+visibility_range_end = 45.0
+mesh = ExtResource("1_chjga")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1153508958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0.019000009)
+shape = SubResource("BoxShape3D_0o0u3")

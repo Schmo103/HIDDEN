@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/bed_single.res" id="1_f85fx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ldpgr"]
+size = Vector3(1.05, 0.56, 2.08)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4xh4w"]
+size = Vector3(1.05, 0.4, 0.05)
+
+[node name="BedSingle" type="StaticBody3D" unique_id=1556401985]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1064263723]
+visibility_range_end = 54.0
+mesh = ExtResource("1_f85fx")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=385995199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0)
+shape = SubResource("BoxShape3D_ldpgr")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1907587530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.76, -1.02)
+shape = SubResource("BoxShape3D_4xh4w")

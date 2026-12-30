@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/steel_table.res" id="1_tgfh2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x21oc"]
+size = Vector3(1.6, 0.1, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_piow4"]
+size = Vector3(1.5, 0.16, 0.6)
+
+[node name="SteelTable" type="StaticBody3D" unique_id=109978876]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1339909800]
+visibility_range_end = 46.0
+mesh = ExtResource("1_tgfh2")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=53423707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.83, 0)
+shape = SubResource("BoxShape3D_x21oc")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1283048908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+shape = SubResource("BoxShape3D_piow4")

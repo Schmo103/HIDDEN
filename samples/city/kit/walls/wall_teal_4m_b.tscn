@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_teal_4m_b.res" id="1_3je3n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yglvq"]
+size = Vector3(4, 3.6, 0.15)
+
+[sub_resource type="BoxOccluder3D" id="Occluder_1"]
+size = Vector3(3.96, 3.56, 0.11)
+
+[node name="WallTeal4mB" type="StaticBody3D" unique_id=134851628]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1563958721]
+visibility_range_end = 85.0
+mesh = ExtResource("1_3je3n")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=20956767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.8, 0.075)
+shape = SubResource("BoxShape3D_yglvq")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.8, 0.075)
+occluder = SubResource("Occluder_1")

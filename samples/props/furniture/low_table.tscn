@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/low_table.res" id="1_4ggyb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bv40x"]
+size = Vector3(1.3, 0.13, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_prtfm"]
+size = Vector3(0.08, 0.23, 0.08)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lc7kb"]
+size = Vector3(0.08, 0.23, 0.08)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bv75e"]
+size = Vector3(0.08, 0.23, 0.08)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bj241"]
+size = Vector3(0.08, 0.23, 0.08)
+
+[node name="LowTable" type="StaticBody3D" unique_id=1575222087]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=540053265]
+visibility_range_end = 40.0
+mesh = ExtResource("1_4ggyb")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1620544920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.295, 0)
+shape = SubResource("BoxShape3D_bv40x")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=802096600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.57, 0.115, 0.32)
+shape = SubResource("BoxShape3D_prtfm")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1106314004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.57, 0.115, -0.32)
+shape = SubResource("BoxShape3D_lc7kb")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=280887769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57, 0.115, 0.32)
+shape = SubResource("BoxShape3D_bv75e")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1723728009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57, 0.115, -0.32)
+shape = SubResource("BoxShape3D_bj241")

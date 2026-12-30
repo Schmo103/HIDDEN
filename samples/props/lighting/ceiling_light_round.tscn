@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lighting/meshes/ceiling_light_round.res" id="1_n7e5h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vljlf"]
+size = Vector3(0.47, 0.09, 0.47)
+
+[node name="CeilingLightRound" type="StaticBody3D" unique_id=2070217399]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1602843954]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("1_n7e5h")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1014631320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.045, 0)
+shape = SubResource("BoxShape3D_vljlf")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=2002547605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+light_color = Color(1, 0.9019608, 0.7607843, 1)
+distance_fade_enabled = true
+distance_fade_begin = 26.0
+distance_fade_length = 8.0
+omni_range = 5.5
+omni_attenuation = 0.8

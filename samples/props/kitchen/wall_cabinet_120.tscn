@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/wall_cabinet_120.res" id="1_hkoh1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v8wmb"]
+size = Vector3(1.2, 0.6, 0.387)
+
+[node name="WallCabinet120" type="StaticBody3D" unique_id=103838747]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1148728068]
+visibility_range_end = 38.0
+mesh = ExtResource("1_hkoh1")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=960749872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -0.1465)
+shape = SubResource("BoxShape3D_v8wmb")

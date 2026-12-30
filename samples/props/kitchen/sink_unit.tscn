@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/sink_unit.res" id="1_v46ii"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rmtu1"]
+size = Vector3(1.2, 0.86, 0.64)
+
+[node name="SinkUnit" type="StaticBody3D" unique_id=1238308339]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=648957261]
+visibility_range_end = 43.0
+mesh = ExtResource("1_v46ii")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=234716293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+shape = SubResource("BoxShape3D_rmtu1")

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/tools/meshes/toolbox.res" id="1_cva5b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_erd7f"]
+size = Vector3(0.47, 0.27978718, 0.238)
+
+[node name="Toolbox" type="StaticBody3D" unique_id=756037066]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1423912663]
+cast_shadow = 0
+visibility_range_end = 26.0
+mesh = ExtResource("1_cva5b")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1568695095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13989359, 0.0040000007)
+shape = SubResource("BoxShape3D_erd7f")

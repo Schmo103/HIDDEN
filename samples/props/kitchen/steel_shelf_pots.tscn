@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/steel_shelf_pots.res" id="1_hcxul"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w87ex"]
+size = Vector3(1.4, 1.8, 0.45)
+
+[node name="SteelShelfPots" type="StaticBody3D" unique_id=1205744321]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=514882483]
+visibility_range_end = 52.0
+mesh = ExtResource("1_hcxul")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=917602719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("BoxShape3D_w87ex")

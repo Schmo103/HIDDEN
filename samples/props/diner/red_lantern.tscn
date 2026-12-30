@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/red_lantern.res" id="1_ia06h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ubc01"]
+size = Vector3(0.38634387, 0.65, 0.3882057)
+
+[node name="RedLantern" type="StaticBody3D" unique_id=1401411699]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=460725438]
+visibility_range_end = 30.0
+mesh = ExtResource("1_ia06h")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=824004493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.325, 0.0028971434)
+shape = SubResource("BoxShape3D_ubc01")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=2134479407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.45, 0.1)
+light_color = Color(1, 0.6039216, 0.36078432, 1)
+light_energy = 0.5
+distance_fade_enabled = true
+distance_fade_begin = 26.0
+distance_fade_length = 8.0
+omni_range = 3.0
+omni_attenuation = 0.8

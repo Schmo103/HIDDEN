@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/noren_tools.res" id="1_6avnx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_881of"]
+size = Vector3(0.02, 0.02, 0.02)
+
+[node name="NorenTools" type="StaticBody3D" unique_id=1708194127]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=683495880]
+visibility_range_end = 49.0
+mesh = ExtResource("1_6avnx")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=853008047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.01, 0)
+shape = SubResource("BoxShape3D_881of")

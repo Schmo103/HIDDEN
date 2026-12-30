@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lobby/meshes/planter_box.res" id="1_q5if8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4nlmv"]
+size = Vector3(1.8, 0.55, 0.6)
+
+[node name="PlanterBox" type="StaticBody3D" unique_id=817190894]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1007632898]
+visibility_range_end = 55.0
+mesh = ExtResource("1_q5if8")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1220125563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.275, 0)
+shape = SubResource("BoxShape3D_4nlmv")

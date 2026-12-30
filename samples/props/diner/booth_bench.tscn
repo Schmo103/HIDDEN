@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/booth_bench.res" id="1_nejna"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kkjcq"]
+size = Vector3(1.5, 0.46, 0.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_govdk"]
+size = Vector3(1.5, 0.7, 0.18)
+
+[node name="BoothBench" type="StaticBody3D" unique_id=755061370]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1666337701]
+visibility_range_end = 46.0
+mesh = ExtResource("1_nejna")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=804833993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+shape = SubResource("BoxShape3D_kkjcq")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1141248484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81, -0.24)
+shape = SubResource("BoxShape3D_govdk")

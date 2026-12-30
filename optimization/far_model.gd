@@ -37,14 +37,23 @@ func bake() -> void:
 	var walls := SightBlocker.new(self, models)
 	var eyes := _eyes(walls.bounds)
 
-	var result := ImporterMesh.new()
+	# One surface for each material, so the whole building takes only a few draw calls.
+	var surfaces: Dictionary[Material, SurfaceTool] = {}
 	for model in models:
 		var placement := global_transform.affine_inverse() * model.global_transform
 		for i in model.mesh.get_surface_count():
-			var arrays := _visible_part(model.mesh, i, placement, walls, eyes)
-			if not arrays.is_empty():
-				result.add_surface(
-					Mesh.PRIMITIVE_TRIANGLES, arrays, [], {}, model.get_active_material(i))
+			var visible_part := _visible_part(model.mesh, i, placement, walls, eyes)
+			if visible_part:
+				var material := model.get_active_material(i)
+				if not surfaces.has(material):
+					surfaces[material] = SurfaceTool.new()
+					surfaces[material].begin(Mesh.PRIMITIVE_TRIANGLES)
+				surfaces[material].append_from(visible_part, 0, Transform3D.IDENTITY)
+
+	var result := ImporterMesh.new()
+	for material in surfaces:
+		var arrays := surfaces[material].commit_to_arrays()
+		result.add_surface(Mesh.PRIMITIVE_TRIANGLES, arrays, [], {}, material)
 	result.generate_lods(60.0, 25.0, [])
 	mesh = result.get_mesh()
 
@@ -68,10 +77,10 @@ func _eyes(bounds: AABB) -> PackedVector3Array:
 	return eyes
 
 
-## The triangles of one surface that any eye can see, as mesh arrays. Empty when there are none.
+## The triangles of one surface that any eye can see, or null when there are none.
 func _visible_part(
 		model: Mesh, index: int, placement: Transform3D,
-		walls: SightBlocker, eyes: PackedVector3Array) -> Array:
+		walls: SightBlocker, eyes: PackedVector3Array) -> ArrayMesh:
 	var placed := SurfaceTool.new()
 	placed.begin(Mesh.PRIMITIVE_TRIANGLES)
 	placed.append_from(model, index, placement)
@@ -94,7 +103,7 @@ func _visible_part(
 		if visible_triangles[triangle]:
 			kept.append_array(indices.slice(triangle * 3, triangle * 3 + 3))
 	if kept.is_empty():
-		return []
+		return null
 	arrays[Mesh.ARRAY_INDEX] = kept
 	return _without_unused_vertices(arrays)
 
@@ -128,9 +137,9 @@ func _has_sky_behind(point: Vector3, eye: Vector3, walls: SightBlocker) -> bool:
 	return walls.distance_to_wall(point + direction * SURFACE_GAP, direction) == INF
 
 
-func _without_unused_vertices(arrays: Array) -> Array:
+func _without_unused_vertices(arrays: Array) -> ArrayMesh:
 	var surface := SurfaceTool.new()
 	surface.create_from_arrays(arrays)
 	surface.deindex()
 	surface.index()
-	return surface.commit_to_arrays()
+	return surface.commit()

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/tools/meshes/ladder.res" id="1_ug66t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1d8w8"]
+size = Vector3(0.5, 1.9, 0.65)
+
+[node name="Ladder" type="StaticBody3D" unique_id=763854774]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=597683162]
+visibility_range_end = 47.0
+mesh = ExtResource("1_ug66t")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=499728764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+shape = SubResource("BoxShape3D_1d8w8")

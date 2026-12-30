@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/doors/meshes/door_frame.res" id="1_54bls"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2lc23"]
+size = Vector3(0.04, 2.1, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pfgmr"]
+size = Vector3(0.04, 2.1, 0.3)
+
+[node name="DoorFrame" type="StaticBody3D" unique_id=1018429305]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1105980348]
+visibility_range_end = 85.0
+mesh = ExtResource("1_54bls")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=308088770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.48, 1.05, 0)
+shape = SubResource("BoxShape3D_2lc23")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=282464849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 1.05, 0)
+shape = SubResource("BoxShape3D_pfgmr")

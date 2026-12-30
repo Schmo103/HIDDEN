@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/radio_mast.res" id="1_8o1cc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6slap"]
+size = Vector3(1.1, 9, 1.1)
+
+[node name="RadioMast" type="StaticBody3D" unique_id=1243897032]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=107823024]
+visibility_range_end = 60.0
+mesh = ExtResource("1_8o1cc")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1672561521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, 0)
+shape = SubResource("BoxShape3D_6slap")

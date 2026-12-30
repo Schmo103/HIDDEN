@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/rice_cooker.res" id="1_oam2e"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_47k58"]
+size = Vector3(0.31089205, 0.2928854, 0.29400998)
+
+[node name="RiceCooker" type="StaticBody3D" unique_id=1662393241]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1771164965]
+cast_shadow = 0
+visibility_range_end = 25.0
+mesh = ExtResource("1_oam2e")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1988651271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.201467e-05, 0.1464427, 0.002004996)
+shape = SubResource("BoxShape3D_47k58")

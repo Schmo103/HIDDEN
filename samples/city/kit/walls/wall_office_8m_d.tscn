@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_office_8m_d.res" id="1_06fsm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_15sed"]
+size = Vector3(8, 7.1, 0.15)
+
+[sub_resource type="BoxOccluder3D" id="Occluder_1"]
+size = Vector3(7.96, 7.06, 0.11)
+
+[node name="WallOffice8mD" type="StaticBody3D" unique_id=1213726329]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2116814117]
+visibility_range_end = 85.0
+mesh = ExtResource("1_06fsm")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=401975310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3.55, 0.075)
+shape = SubResource("BoxShape3D_15sed")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3.55, 0.075)
+occluder = SubResource("Occluder_1")

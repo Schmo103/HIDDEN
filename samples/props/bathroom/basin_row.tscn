@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/basin_row.res" id="1_glbeo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hnoo1"]
+size = Vector3(2.4, 0.98, 0.56)
+
+[node name="BasinRow" type="StaticBody3D" unique_id=151559778]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1547030837]
+visibility_range_end = 60.0
+mesh = ExtResource("1_glbeo")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=984328579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49, -0.02)
+shape = SubResource("BoxShape3D_hnoo1")

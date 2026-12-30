@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/urinal.res" id="1_jt3al"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rg7dv"]
+size = Vector3(0.38, 0.9, 0.35816786)
+
+[node name="Urinal" type="StaticBody3D" unique_id=1971997416]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1826977491]
+visibility_range_end = 33.0
+mesh = ExtResource("1_jt3al")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2120815218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0.05908393)
+shape = SubResource("BoxShape3D_rg7dv")

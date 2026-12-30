@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/armchair.res" id="1_0vyxu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t5hoj"]
+size = Vector3(1, 0.44, 0.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o1bbx"]
+size = Vector3(1, 0.42, 0.26)
+
+[node name="Armchair" type="StaticBody3D" unique_id=889571172]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1695816277]
+visibility_range_end = 41.0
+mesh = ExtResource("1_0vyxu")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=362891228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
+shape = SubResource("BoxShape3D_t5hoj")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1847960751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, -0.32)
+shape = SubResource("BoxShape3D_o1bbx")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/shop/meshes/shop_counter.res" id="1_5yl3q"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iyv6u"]
+size = Vector3(2.06, 0.96, 0.76)
+
+[node name="ShopCounter" type="StaticBody3D" unique_id=891696739]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=346444274]
+visibility_range_end = 52.0
+mesh = ExtResource("1_5yl3q")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1451015136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0)
+shape = SubResource("BoxShape3D_iyv6u")

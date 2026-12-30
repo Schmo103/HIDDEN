@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/office_desk.res" id="1_s8sd6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_40gyq"]
+size = Vector3(1.6, 0.07, 0.75)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h0e2d"]
+size = Vector3(0.45, 0.66, 0.66)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8o3s6"]
+size = Vector3(0.05, 0.66, 0.7)
+
+[node name="OfficeDesk" type="StaticBody3D" unique_id=1388875034]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1701078367]
+visibility_range_end = 45.0
+mesh = ExtResource("1_s8sd6")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=879889388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.695, 0)
+shape = SubResource("BoxShape3D_40gyq")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=2124778992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52, 0.33, 0)
+shape = SubResource("BoxShape3D_h0e2d")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1833736574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.76, 0.33, 0)
+shape = SubResource("BoxShape3D_8o3s6")

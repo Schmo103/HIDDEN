@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/frying_pan.res" id="1_qshox"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hom2w"]
+size = Vector3(0.27, 0.0564145, 0.45518392)
+
+[node name="FryingPan" type="StaticBody3D" unique_id=2124874603]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=790435128]
+cast_shadow = 0
+visibility_range_end = 25.0
+mesh = ExtResource("1_qshox")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1059169985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02820725, 0.092591956)
+shape = SubResource("BoxShape3D_hom2w")

@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/shop/meshes/workbench.res" id="1_66yfh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ikknc"]
+size = Vector3(2, 0.13, 0.75)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_66y0d"]
+size = Vector3(1.85, 0.3, 0.65)
+
+[node name="Workbench" type="StaticBody3D" unique_id=165349760]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1935974537]
+visibility_range_end = 52.0
+mesh = ExtResource("1_66yfh")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=750382349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.865, 0)
+shape = SubResource("BoxShape3D_ikknc")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=921799255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("BoxShape3D_66y0d")
