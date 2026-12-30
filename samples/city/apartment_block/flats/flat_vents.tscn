@@ -10,13 +10,13 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_bottom_back.tscn" id="8_asqua"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_1m.tscn" id="9_1umf8"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_16cm.tscn" id="10_jhpum"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_kitchen.tscn" id="11_u1gc4"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_bathroom.tscn" id="12_irxia"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_hall.tscn" id="13_a1ntw"]
 [ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_cupboard.tscn" id="14_cdju8"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame.tscn" id="15_d5caf"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame_wall.tscn" id="16_qfsli"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame_deep.tscn" id="17_e7eio"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_kitchen.tscn" id="x_lowered_ceiling_kitchen"]
 
 [node name="FlatVents" type="Node3D" unique_id=1927058761]
 
@@ -72,8 +72,8 @@ transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.32, 2.0800002, -9.64)
 
 [node name="Ceilings" type="Node3D" parent="." unique_id=1112177630]
 
-[node name="BeamKitchen" parent="Ceilings" unique_id=643531358 instance=ExtResource("11_u1gc4")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4.86, 2.2150002, -5.6400003)
+[node name="LoweredCeilingKitchen" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_kitchen")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, 2.215, -5.09)
 
 [node name="LoweredCeilingBathroom" parent="Ceilings" unique_id=843152732 instance=ExtResource("12_irxia")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1400003, 2.2150002, -5.1400003)

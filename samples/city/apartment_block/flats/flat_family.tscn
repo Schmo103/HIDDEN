@@ -2,7 +2,6 @@
 
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_floorboards_8x5.tscn" id="1_n4f1s"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_8x5.tscn" id="2_6ki6h"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_warm_8m_opening.tscn" id="3_c7trk"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_warm_5m.tscn" id="4_sgsoa"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_warm_8m_door_window.tscn" id="5_46e7x"]
 [ext_resource type="PackedScene" path="res://samples/props/decor/rug_large.tscn" id="6_wlu2q"]
@@ -28,7 +27,6 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_check_5x5.tscn" id="26_c8cup"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_5x5.tscn" id="27_76dif"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_plaster_5m.tscn" id="28_j81gc"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_plaster_5m_door.tscn" id="29_ce3h1"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_plaster_5m_opening.tscn" id="30_rwlfu"]
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/fridge.tscn" id="31_tda0i"]
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/counter_60.tscn" id="32_xmyo3"]
@@ -46,7 +44,6 @@
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/place_setting.tscn" id="44_8ent0"]
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/condiments.tscn" id="45_eed84"]
 [ext_resource type="PackedScene" path="res://samples/props/furniture/dining_chair.tscn" id="46_15w5m"]
-[ext_resource type="PackedScene" path="res://samples/props/lighting/pendant_lamp.tscn" id="47_vscqm"]
 [ext_resource type="PackedScene" path="res://samples/props/furniture/sideboard.tscn" id="48_gckmp"]
 [ext_resource type="PackedScene" path="res://samples/props/kitchen/mug.tscn" id="49_pju4u"]
 [ext_resource type="PackedScene" path="res://samples/props/decor/picture_city.tscn" id="50_eyy0v"]
@@ -56,7 +53,6 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_floorboards_5x4.tscn" id="54_rgfsq"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_5x4.tscn" id="55_64iem"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_green_5m_window.tscn" id="56_opy6o"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_green_4m_door.tscn" id="57_u35ih"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_green_5m.tscn" id="58_uohcd"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_green_4m.tscn" id="59_v83in"]
 [ext_resource type="PackedScene" path="res://samples/props/decor/curtain_cream.tscn" id="60_f8dcy"]
@@ -69,8 +65,6 @@
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/laundry_basket.tscn" id="67_anvro"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_wall_tile_3x3.tscn" id="68_dwo8h"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_3x3.tscn" id="69_nfmw1"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_tile_3m_door.tscn" id="70_4l6j1"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_tile_3m.tscn" id="71_0q2on"]
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/bathtub.tscn" id="72_jhlxa"]
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/toilet.tscn" id="73_iicv6"]
 [ext_resource type="PackedScene" path="res://samples/props/bathroom/wash_basin.tscn" id="74_p4u5f"]
@@ -83,7 +77,6 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/ceiling_wall_plaster_3x6.tscn" id="81_sxl06"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_plaster_3m_door.tscn" id="82_ukjfj"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_plaster_6m.tscn" id="83_cv460"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_plaster_6m_door.tscn" id="84_o8rb6"]
 [ext_resource type="PackedScene" path="res://samples/props/furniture/shoe_cabinet.tscn" id="85_s7mjv"]
 [ext_resource type="PackedScene" path="res://samples/props/furniture/coat_rack.tscn" id="86_b8k2f"]
 [ext_resource type="PackedScene" path="res://samples/props/decor/umbrella_stand.tscn" id="87_l7bq7"]
@@ -289,8 +282,8 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.13
 [node name="DiningChair4" parent="Kitchen/Furniture" unique_id=463285692 instance=ExtResource("46_15w5m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.13, 0.05, -7.55)
 
-[node name="PendantLamp" parent="Kitchen/Furniture" unique_id=855459292 instance=ExtResource("47_vscqm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.75, 3.25, -7.1)
+[node name="CeilingLight" parent="Kitchen/Furniture" unique_id=855459292 instance=ExtResource("23_egeel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.75, 2.215, -7.1)
 
 [node name="Sideboard" parent="Kitchen/Furniture" unique_id=307708075 instance=ExtResource("48_gckmp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.05, -9.615)

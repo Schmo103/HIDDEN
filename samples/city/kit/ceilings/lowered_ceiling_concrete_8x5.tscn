@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/ceilings/meshes/lowered_ceiling_concrete_8x5.res" id="1_sim0l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c2t42"]
+size = Vector3(8, 0.035, 4.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_28uw4"]
+size = Vector3(8, 1.13, 0.035)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yxeou"]
+size = Vector3(8, 1.13, 0.034999847)
+
+[node name="LoweredCeilingConcrete8x5" type="StaticBody3D" unique_id=2129875483]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=831455864]
+mesh = ExtResource("1_sim0l")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1132332012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.0175, -2.45)
+shape = SubResource("BoxShape3D_c2t42")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=236315517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.565, -0.0175)
+shape = SubResource("BoxShape3D_28uw4")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1296341733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.565, -4.8825)
+shape = SubResource("BoxShape3D_yxeou")

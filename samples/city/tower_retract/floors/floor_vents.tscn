@@ -12,17 +12,13 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_bottom_right.tscn" id="10_emo40"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_1m.tscn" id="11_ufayc"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_half.tscn" id="12_op1gc"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_2m.tscn" id="13_umjlw"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_tee.tscn" id="14_et437"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_4m.tscn" id="15_hy4hv"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_grate.tscn" id="16_5hlcf"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_1m.tscn" id="17_sanoe"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_corner.tscn" id="18_mv53q"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_half.tscn" id="19_agdim"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_grate_end.tscn" id="20_uq0po"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_shaft.tscn" id="21_8w1wg"]
 [ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_cupboard_tall.tscn" id="22_fyceg"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame.tscn" id="23_86nj3"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_hall.tscn" id="x_lowered_ceiling_tower_hall"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_left.tscn" id="x_lowered_ceiling_tower_left"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_right.tscn" id="x_lowered_ceiling_tower_right"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_corridor.tscn" id="x_lowered_ceiling_tower_corridor"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_washroom.tscn" id="x_lowered_ceiling_tower_washroom"]
 
 [node name="FloorVents" type="Node3D" unique_id=1880611294]
 
@@ -160,130 +156,22 @@ transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 1.08, -21.000002)
 [node name="VentShaftHalf" parent="Ducts" unique_id=261049611 instance=ExtResource("12_op1gc")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 2.0800002, -21.000002)
 
-[node name="Beams" type="Node3D" parent="." unique_id=1596106827]
+[node name="Ceilings" type="Node3D" parent="." unique_id=1596106827]
 
-[node name="Beam2m" parent="Beams" unique_id=283464514 instance=ExtResource("13_umjlw")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.15, 2.5200002, -5)
+[node name="LoweredCeilingTowerHall" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_hall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.52, -4.4)
 
-[node name="BeamTee" parent="Beams" unique_id=612435403 instance=ExtResource("14_et437")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 2.65, 2.5200002, -5)
+[node name="LoweredCeilingTowerLeft" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_left")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.52, -12)
 
-[node name="Beam4m" parent="Beams" unique_id=499848430 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.15, 2.5200002, -5)
+[node name="LoweredCeilingTowerRight" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_right")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2.52, -12)
 
-[node name="BeamGrate" parent="Beams" unique_id=1637724895 instance=ExtResource("16_5hlcf")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.6500006, 2.5200002, -5)
+[node name="LoweredCeilingTowerCorridor" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_corridor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.52, -20)
 
-[node name="Beam4m2" parent="Beams" unique_id=61293933 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8.150001, 2.5200002, -5)
-
-[node name="Beam4m3" parent="Beams" unique_id=1463113689 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 12.150001, 2.5200002, -5)
-
-[node name="BeamGrate2" parent="Beams" unique_id=588819061 instance=ExtResource("16_5hlcf")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.650002, 2.5200002, -5)
-
-[node name="Beam4m4" parent="Beams" unique_id=1053310743 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 17.150002, 2.5200002, -5)
-
-[node name="Beam4m5" parent="Beams" unique_id=834673354 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 21.150002, 2.5200002, -5)
-
-[node name="Beam1m" parent="Beams" unique_id=1426191157 instance=ExtResource("17_sanoe")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 25.150002, 2.5200002, -5)
-
-[node name="BeamCorner" parent="Beams" unique_id=762600302 instance=ExtResource("18_mv53q")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 26.650002, 2.5200002, -5)
-
-[node name="Beam4m6" parent="Beams" unique_id=435991571 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -5.5000005)
-
-[node name="Beam1m2" parent="Beams" unique_id=479716289 instance=ExtResource("17_sanoe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -9.5)
-
-[node name="BeamGrate3" parent="Beams" unique_id=1434625842 instance=ExtResource("16_5hlcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -11.000001)
-
-[node name="Beam4m7" parent="Beams" unique_id=1095756445 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -11.500001)
-
-[node name="BeamGrate4" parent="Beams" unique_id=737237291 instance=ExtResource("16_5hlcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -16)
-
-[node name="Beam4m8" parent="Beams" unique_id=890784339 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -16.5)
-
-[node name="Beam1m3" parent="Beams" unique_id=572430398 instance=ExtResource("17_sanoe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -20.500002)
-
-[node name="BeamCorner2" parent="Beams" unique_id=369574040 instance=ExtResource("18_mv53q")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 2.5200002, -22.000002)
-
-[node name="Beam4m9" parent="Beams" unique_id=476534446 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 2.5200002, -5.5000005)
-
-[node name="Beam1m4" parent="Beams" unique_id=1235203543 instance=ExtResource("17_sanoe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 2.5200002, -9.5)
-
-[node name="BeamGrate5" parent="Beams" unique_id=2133854875 instance=ExtResource("16_5hlcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 2.5200002, -11.000001)
-
-[node name="Beam4m10" parent="Beams" unique_id=485637103 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 2.5200002, -11.500001)
-
-[node name="BeamGrate6" parent="Beams" unique_id=1981638396 instance=ExtResource("16_5hlcf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 2.5200002, -16)
-
-[node name="Beam4m11" parent="Beams" unique_id=1279292756 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 2.5200002, -16.5)
-
-[node name="Beam1m5" parent="Beams" unique_id=247373218 instance=ExtResource("17_sanoe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 2.5200002, -20.500002)
-
-[node name="BeamCorner3" parent="Beams" unique_id=1298879910 instance=ExtResource("18_mv53q")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.65, 2.5200002, -22.000002)
-
-[node name="Beam4m12" parent="Beams" unique_id=206344016 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.15, 2.5200002, -22.000002)
-
-[node name="BeamGrate7" parent="Beams" unique_id=1387438205 instance=ExtResource("16_5hlcf")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.6500006, 2.5200002, -22.000002)
-
-[node name="Beam4m13" parent="Beams" unique_id=154841081 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8.150001, 2.5200002, -22.000002)
-
-[node name="Beam2m2" parent="Beams" unique_id=122498150 instance=ExtResource("13_umjlw")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 12.150001, 2.5200002, -22.000002)
-
-[node name="Beam1m6" parent="Beams" unique_id=1950132366 instance=ExtResource("17_sanoe")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 14.150001, 2.5200002, -22.000002)
-
-[node name="BeamTee2" parent="Beams" unique_id=1686486135 instance=ExtResource("14_et437")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 15.650001, 2.5200002, -22.000002)
-
-[node name="Beam4m14" parent="Beams" unique_id=445463467 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.150002, 2.5200002, -22.000002)
-
-[node name="BeamHalf" parent="Beams" unique_id=1452030275 instance=ExtResource("19_agdim")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 20.150002, 2.5200002, -22.000002)
-
-[node name="BeamTee3" parent="Beams" unique_id=833842178 instance=ExtResource("14_et437")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 2.5200002, -22.000002)
-
-[node name="Beam4m15" parent="Beams" unique_id=596649816 instance=ExtResource("15_hy4hv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 21.650002, 2.5200002, -22.000002)
-
-[node name="BeamHalf2" parent="Beams" unique_id=1363380579 instance=ExtResource("19_agdim")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 25.650002, 2.5200002, -22.000002)
-
-[node name="Beam2m3" parent="Beams" unique_id=2125810574 instance=ExtResource("13_umjlw")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.650001, 2.5200002, -21.500002)
-
-[node name="BeamGrateEnd" parent="Beams" unique_id=1011573316 instance=ExtResource("20_uq0po")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.650001, 2.5200002, -19)
-
-[node name="BeamShaft" parent="Beams" unique_id=1868572739 instance=ExtResource("21_8w1wg")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 21.150002, 2.5200002, -21.000002)
+[node name="LoweredCeilingTowerWashroom" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_washroom")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2.52, -16)
 
 [node name="Grates" type="Node3D" parent="." unique_id=1933867728]
 

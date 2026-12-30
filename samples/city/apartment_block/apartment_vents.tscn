@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_4m.tscn" id="13_xsxpr"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_tee_right.tscn" id="14_hpoij"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_top_both.tscn" id="15_gl4i8"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_concrete_8x5.tscn" id="x_lowered_ceiling_concrete_8x5"]
 
 [node name="ApartmentVents" type="Node3D" unique_id=371597092]
 script = ExtResource("1_5uylb")
@@ -73,6 +74,9 @@ transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.820002, 7.2400002, -7.640
 
 [node name="VentDuct1m3" parent="Storey1" unique_id=587161289 instance=ExtResource("5_1tvyb")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 28.820002, 7.2400002, -7.6400003)
+
+[node name="LoweredCeilingConcrete8x5" parent="Storey1" instance=ExtResource("x_lowered_ceiling_concrete_8x5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 6.715, -7.09)
 
 [node name="Storey2" type="Node3D" parent="." unique_id=1765600629]
 
@@ -152,6 +156,9 @@ transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 23.820002, 14.240001, -7.640
 
 [node name="VentDuct1m3" parent="Storey3" unique_id=233591444 instance=ExtResource("5_1tvyb")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 28.820002, 14.240001, -7.6400003)
+
+[node name="LoweredCeilingConcrete8x5" parent="Storey3" instance=ExtResource("x_lowered_ceiling_concrete_8x5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 13.715, -7.09)
 
 [node name="ClosedEnds" type="Node3D" parent="." unique_id=53566937]
 

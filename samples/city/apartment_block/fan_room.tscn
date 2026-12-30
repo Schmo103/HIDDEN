@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" path="res://samples/props/storage/oil_drum.tscn" id="10_7wgbx"]
 [ext_resource type="PackedScene" path="res://samples/props/tools/toolbox.tscn" id="11_adw7m"]
 [ext_resource type="PackedScene" path="res://samples/props/storage/jerry_can.tscn" id="12_810k3"]
+[ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_casing.tscn" id="x_vent_casing"]
 
 [node name="FanRoom" type="Node3D" unique_id=1383203878]
 script = ExtResource("1_te0ju")
@@ -50,3 +51,6 @@ transform = Transform3D(0.342, 0, 0.94000006, 0, 1, 0, -0.94000006, 0, 0.342, 0.
 
 [node name="JerryCan" parent="Equipment" unique_id=437730048 instance=ExtResource("12_810k3")]
 transform = Transform3D(0.94000006, 0, 0.342, 0, 1, 0, -0.342, 0, 0.94000006, 3.4, 0.05, -4.6000004)
+
+[node name="VentCasing" parent="Equipment" instance=ExtResource("x_vent_casing")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.05, -4.2)

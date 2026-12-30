@@ -13,8 +13,9 @@ The routes themselves are the scenes in this folder. The sample valley places on
 `SecretRoutes`, 6.5 m and 15.5 m below the street.
 
 - A wall with a vent needs a hole: use the `_vent` walls in `../kit/walls/`.
-- Ducts stay hidden, except in storage halls and machine rooms. `../kit/ceilings/` has the beams and lowered
-  ceilings that cover them. They hang below the normal ceiling, so storeys and stairs keep their height.
+- Ducts stay hidden in every room: only the grates show. `../kit/ceilings/` has the lowered ceilings that
+  cover them, with an opening for each grate, and `../vent_fittings/vent_casing.tscn` hides the shaft in a
+  fan room. They hang below the normal ceiling, so storeys and stairs keep their height.
 - `../vents/` holds only pieces that snap together, because the Tunnels tool of the map editor offers all of them.
   The fan, the cupboards and the steps are in `../vent_fittings/`.
 - `vent_step` shifts a duct 84 cm sideways as it comes out of a wall.

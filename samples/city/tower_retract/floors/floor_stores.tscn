@@ -23,7 +23,6 @@
 [ext_resource type="PackedScene" path="res://samples/props/storage/carton_large.tscn" id="21_uwtww"]
 [ext_resource type="PackedScene" path="res://samples/props/storage/hand_trolley.tscn" id="22_n0una"]
 [ext_resource type="PackedScene" path="res://samples/props/lighting/ceiling_light_tube.tscn" id="23_nhw4l"]
-[ext_resource type="PackedScene" path="res://samples/props/fixtures/ceiling_duct.tscn" id="24_ol3vu"]
 [ext_resource type="PackedScene" path="res://samples/props/storage/bunk_bed.tscn" id="25_8w5us"]
 [ext_resource type="PackedScene" path="res://samples/props/storage/water_jugs.tscn" id="26_stfdr"]
 [ext_resource type="PackedScene" path="res://samples/props/storage/lockers.tscn" id="27_1moc2"]
@@ -58,6 +57,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_half.tscn" id="x_vent_duct_half"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop.tscn" id="x_vent_drop"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop_end.tscn" id="x_vent_drop_end"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_stores.tscn" id="x_lowered_ceiling_tower_stores"]
 
 [node name="FloorStores" type="Node3D" unique_id=1285161118]
 script = ExtResource("900_indoor")
@@ -197,7 +197,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0.05, -11.828)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.4, 0.05, -11.828)
 
 [node name="ExitSign" parent="Stores/Furniture" unique_id=1991103530 instance=ExtResource("15_2un1i")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.45, -11.85)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.24, -11.85)
 
 [node name="FireExtinguisher" parent="Stores/Furniture" unique_id=1650450515 instance=ExtResource("16_afvfx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.3, 0.07, -11.72)
@@ -317,43 +317,37 @@ transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 3.65, -3)
 
 [node name="CeilingLightTube2" parent="Stores/Furniture" unique_id=794169809 instance=ExtResource("23_nhw4l")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 3.65, -8)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4, 2.52, -8)
 
 [node name="CeilingLightTube3" parent="Stores/Furniture" unique_id=1532148675 instance=ExtResource("23_nhw4l")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.2, 3.65, -3)
 
 [node name="CeilingLightTube4" parent="Stores/Furniture" unique_id=1134045715 instance=ExtResource("23_nhw4l")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.2, 3.65, -8)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.2, 2.52, -8)
 
 [node name="CeilingLightTube5" parent="Stores/Furniture" unique_id=145105446 instance=ExtResource("23_nhw4l")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 3.65, -3)
 
 [node name="CeilingLightTube6" parent="Stores/Furniture" unique_id=429309602 instance=ExtResource("23_nhw4l")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 3.65, -8)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 2.52, -8)
 
 [node name="CeilingLightTube7" parent="Stores/Furniture" unique_id=1053949934 instance=ExtResource("23_nhw4l")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19, 3.65, -3)
 
 [node name="CeilingLightTube8" parent="Stores/Furniture" unique_id=402629580 instance=ExtResource("23_nhw4l")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19, 3.65, -8)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19, 2.52, -8)
 
 [node name="CeilingLightTube9" parent="Stores/Furniture" unique_id=819460635 instance=ExtResource("23_nhw4l")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 3.65, -3)
 
 [node name="CeilingLightTube10" parent="Stores/Furniture" unique_id=873395617 instance=ExtResource("23_nhw4l")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 3.65, -8)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 2.52, -8)
 
 [node name="CeilingLightTube11" parent="Stores/Furniture" unique_id=1753522776 instance=ExtResource("23_nhw4l")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.2, 3.65, -3)
 
 [node name="CeilingLightTube12" parent="Stores/Furniture" unique_id=1808641340 instance=ExtResource("23_nhw4l")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.2, 3.65, -8)
-
-[node name="CeilingDuct" parent="Stores/Furniture" unique_id=1603968470 instance=ExtResource("24_ol3vu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3.65, -10.2)
-
-[node name="CeilingDuct2" parent="Stores/Furniture" unique_id=968716823 instance=ExtResource("24_ol3vu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 3.65, -10.2)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.2, 2.52, -8)
 
 [node name="Shelter" type="Node3D" parent="." unique_id=1402649554]
 
@@ -480,9 +474,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29, 3.65, -15)
 [node name="CeilingLightTube4" parent="Plant/Furniture" unique_id=941914848 instance=ExtResource("23_nhw4l")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29, 3.65, -21)
 
-[node name="CeilingDuct" parent="Plant/Furniture" unique_id=1004211014 instance=ExtResource("24_ol3vu")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 3.65, -18)
-
 [node name="BackCorridor" type="Node3D" parent="." unique_id=1507131714]
 
 [node name="Furniture" type="Node3D" parent="BackCorridor" unique_id=478283750]
@@ -597,3 +588,6 @@ transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 11.650001, 3.0800002, -5)
 
 [node name="VentDropEnd" parent="Vents" instance=ExtResource("x_vent_drop_end")]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.150002, 3.0800002, -5)
+
+[node name="LoweredCeilingTowerStores" parent="Vents" instance=ExtResource("x_lowered_ceiling_tower_stores")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.52, -4.4)

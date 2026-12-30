@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/ceilings/meshes/lowered_ceiling_kitchen.res" id="1_eibhc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8lg7t"]
+size = Vector3(2.72, 0.035, 4.77)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tosx8"]
+size = Vector3(1.0799997, 0.035, 4.77)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f02l6"]
+size = Vector3(0.9200001, 0.035, 3.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_snru1"]
+size = Vector3(0.9200001, 0.035, 0.089999974)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qxxj1"]
+size = Vector3(4.72, 1.13, 0.035)
+
+[node name="LoweredCeilingKitchen" type="StaticBody3D" unique_id=1851471700]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1632667029]
+mesh = ExtResource("1_eibhc")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=593164518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.36, 0.0175, -2.385)
+shape = SubResource("BoxShape3D_8lg7t")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1182010248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.18, 0.0175, -2.385)
+shape = SubResource("BoxShape3D_tosx8")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1946081851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.18, 0.0175, -2.8899999)
+shape = SubResource("BoxShape3D_f02l6")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=868085740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.18, 0.0175, -0.044999987)
+shape = SubResource("BoxShape3D_snru1")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=171679409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.36, 0.565, -0.0175)
+shape = SubResource("BoxShape3D_qxxj1")

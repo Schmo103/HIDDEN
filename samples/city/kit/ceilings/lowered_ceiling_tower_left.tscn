@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/ceilings/meshes/lowered_ceiling_tower_left.res" id="1_kybw2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhvro"]
+size = Vector3(2.19, 0.035, 12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ho2l4"]
+size = Vector3(4.08, 0.035, 12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s8kix"]
+size = Vector3(1.8900003, 0.035, 12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vhm0n"]
+size = Vector3(0.9199996, 0.035, 1.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jmf02"]
+size = Vector3(0.9199996, 0.035, 9.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h2wn5"]
+size = Vector3(0.9200001, 0.035, 7.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ibafa"]
+size = Vector3(0.9200001, 0.035, 3.54)
+
+[node name="LoweredCeilingTowerLeft" type="StaticBody3D" unique_id=1569395392]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1378121517]
+mesh = ExtResource("1_kybw2")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=636460993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.095, 0.0175, -6)
+shape = SubResource("BoxShape3D_bhvro")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1401896544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.15, 0.0175, -6)
+shape = SubResource("BoxShape3D_ho2l4")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=300774973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.055, 0.0175, -6)
+shape = SubResource("BoxShape3D_s8kix")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=554415805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6499996, 0.0175, -11.23)
+shape = SubResource("BoxShape3D_vhm0n")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1431990628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6499996, 0.0175, -4.77)
+shape = SubResource("BoxShape3D_jmf02")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=885782944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 0.0175, -8.23)
+shape = SubResource("BoxShape3D_h2wn5")
+
+[node name="Shape7" type="CollisionShape3D" parent="." unique_id=1277222001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 0.0175, -1.77)
+shape = SubResource("BoxShape3D_ibafa")
