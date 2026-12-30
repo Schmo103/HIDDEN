@@ -118,7 +118,17 @@ func _walk(direction: Vector3, delta: float) -> void:
 func _is_climbing(direction: Vector3) -> bool:
 	if ladders.is_empty():
 		return false
-	return not is_on_floor() or direction.dot(ladders.back().into_wall()) > 0.3
+	return (
+		not is_on_floor()
+		or direction.dot(ladders.back().into_wall()) > 0.3
+		or _is_pushing_over_edge(direction)
+	)
+
+
+## Leaving a shaft sideways, the feet can catch on the edge of the opening. Its normal leans upwards,
+## unlike that of a flat wall.
+func _is_pushing_over_edge(direction: Vector3) -> bool:
+	return is_on_wall() and get_wall_normal().y > 0.1 and direction.dot(get_wall_normal()) < -0.5
 
 
 func _climb(direction: Vector3) -> void:
@@ -132,6 +142,8 @@ func _climb(direction: Vector3) -> void:
 	var is_going_down := head.rotation.x < LOOK_DOWN_PITCH and not is_zero_approx(towards_rungs)
 	velocity = direction * crawl_speed
 	velocity.y = climb_speed * towards_rungs
+	if _is_pushing_over_edge(direction):
+		velocity.y = climb_speed
 	if is_going_down:
 		# Lines up with the ladder, which guides the feet into a narrow hatch from above.
 		var to_ladder := ladder.global_position - global_position

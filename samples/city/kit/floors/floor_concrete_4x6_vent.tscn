@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_concrete_4x6_vent.res" id="1_7g1r0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_67v5m"]
+size = Vector3(1.035, 0.05, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5dnkr"]
+size = Vector3(2.035, 0.05, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mak4k"]
+size = Vector3(0.92999995, 0.05, 0.73500013)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mngxx"]
+size = Vector3(0.92999995, 0.05, 4.335)
+
+[node name="FloorConcrete4x6Vent" type="StaticBody3D" unique_id=1656009156]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2066692651]
+mesh = ExtResource("1_7g1r0")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2137010171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5175, 0.025, -3)
+shape = SubResource("BoxShape3D_67v5m")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=2018762889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9825, 0.025, -3)
+shape = SubResource("BoxShape3D_5dnkr")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=956703800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.025, -5.6324997)
+shape = SubResource("BoxShape3D_mak4k")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=447236464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.025, -2.1675)
+shape = SubResource("BoxShape3D_mngxx")

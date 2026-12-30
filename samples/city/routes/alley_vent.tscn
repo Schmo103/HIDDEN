@@ -5,71 +5,150 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_1m.tscn" id="3_8nkbs"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_tee_right.tscn" id="4_i7x3n"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_1m.tscn" id="5_ayfyt"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_16cm.tscn" id="6_ayfyt"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_half.tscn" id="6_s6vya"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_top_right.tscn" id="7_4gsdx"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_tee_left.tscn" id="7_s6vya"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_step_right.tscn" id="8_4gsdx"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_half.tscn" id="8_5lpdu"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_34cm.tscn" id="9_5lpdu"]
 
-[node name="AlleyVent" type="Node3D" unique_id=359911051]
+[node name="AlleyVent" type="Node3D" unique_id=1792411755]
 
 [node name="VentShaftBottomLeft" parent="." unique_id=3141856 instance=ExtResource("1_6g4s6")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.73, 0)
-
-[node name="VentShaft2m" parent="." unique_id=1989410994 instance=ExtResource("2_k1m3v")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.23, 0)
-
-[node name="VentShaft2m2" parent="." unique_id=167145373 instance=ExtResource("2_k1m3v")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3.23, 0)
-
-[node name="VentShaft2m3" parent="." unique_id=711162978 instance=ExtResource("2_k1m3v")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 5.23, 0)
-
-[node name="VentShaft1m" parent="." unique_id=529506123 instance=ExtResource("3_8nkbs")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 7.23, 0)
-
-[node name="VentShaftTeeRight" parent="." unique_id=691945175 instance=ExtResource("4_i7x3n")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 8.73, 0)
-
-[node name="VentDuct1m" parent="." unique_id=966022515 instance=ExtResource("5_ayfyt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.73, -0.5)
-
-[node name="VentShaft1m2" parent="." unique_id=1839590556 instance=ExtResource("3_8nkbs")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 9.23, 0)
-
-[node name="VentShaftHalf" parent="." unique_id=261049611 instance=ExtResource("6_s6vya")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 10.23, 0)
-
-[node name="VentShaftTeeRight2" parent="." unique_id=1240347035 instance=ExtResource("4_i7x3n")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 11.23, 0)
-
-[node name="VentDuct1m2" parent="." unique_id=1891939059 instance=ExtResource("5_ayfyt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.23, -0.5)
-
-[node name="VentShaft2m4" parent="." unique_id=1642972914 instance=ExtResource("2_k1m3v")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 11.73, 0)
-
-[node name="VentShaft2m5" parent="." unique_id=810192981 instance=ExtResource("2_k1m3v")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 13.73, 0)
-
-[node name="VentShaftHalf2" parent="." unique_id=1169473527 instance=ExtResource("6_s6vya")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 15.73, 0)
-
-[node name="VentShaftTeeRight3" parent="." unique_id=786268959 instance=ExtResource("4_i7x3n")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 16.73, 0)
-
-[node name="VentDuct1m3" parent="." unique_id=662899491 instance=ExtResource("5_ayfyt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16.73, -0.5)
-
-[node name="VentShaft1m3" parent="." unique_id=291054887 instance=ExtResource("3_8nkbs")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 17.23, 0)
-
-[node name="VentShaftHalf3" parent="." unique_id=579384517 instance=ExtResource("6_s6vya")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 18.23, 0)
-
-[node name="VentShaftTopRight" parent="." unique_id=1755185150 instance=ExtResource("7_4gsdx")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 19.23, 0)
-
-[node name="VentDuct1m4" parent="." unique_id=1116095138 instance=ExtResource("5_ayfyt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 19.23, -0.5)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.73, 0)
 
 [node name="VentDuctHalf" parent="." unique_id=519057577 instance=ExtResource("8_5lpdu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.73, 1)
+
+[node name="VentShaft2m" parent="." unique_id=1989410994 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 1.23, 0)
+
+[node name="VentShaft2m2" parent="." unique_id=1751985626 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 3.2300003, 0)
+
+[node name="VentShaft1m" parent="." unique_id=529506123 instance=ExtResource("3_8nkbs")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 5.23, 0)
+
+[node name="VentShaftHalf" parent="." unique_id=261049611 instance=ExtResource("6_s6vya")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 6.2300005, 0)
+
+[node name="VentShaft16Cm" parent="." unique_id=1932009829 instance=ExtResource("6_ayfyt")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 6.7300005, 0)
+
+[node name="VentShaftTeeLeft" parent="." unique_id=1965317934 instance=ExtResource("7_s6vya")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 7.3900003, 0)
+
+[node name="VentStepRight" parent="." unique_id=970669972 instance=ExtResource("8_4gsdx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84000003, 7.3900003, 1.6800001)
+
+[node name="VentShaft34Cm" parent="." unique_id=931313724 instance=ExtResource("9_5lpdu")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 7.8900003, 0)
+
+[node name="VentShaftTeeRight" parent="." unique_id=691945175 instance=ExtResource("4_i7x3n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 8.7300005, 0)
+
+[node name="VentDuct1m" parent="." unique_id=966022515 instance=ExtResource("5_ayfyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.7300005, -0.5)
+
+[node name="VentShaft1m2" parent="." unique_id=127819078 instance=ExtResource("3_8nkbs")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 9.2300005, 0)
+
+[node name="VentShaftHalf2" parent="." unique_id=376758366 instance=ExtResource("6_s6vya")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 10.2300005, 0)
+
+[node name="VentShaftTeeRight2" parent="." unique_id=1955483702 instance=ExtResource("4_i7x3n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 11.2300005, 0)
+
+[node name="VentDuct1m2" parent="." unique_id=1290399414 instance=ExtResource("5_ayfyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.2300005, -0.5)
+
+[node name="VentShaft2m3" parent="." unique_id=132274693 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 11.7300005, 0)
+
+[node name="VentShaft16Cm2" parent="." unique_id=2086597105 instance=ExtResource("6_ayfyt")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 13.7300005, 0)
+
+[node name="VentShaftTeeLeft2" parent="." unique_id=1747523643 instance=ExtResource("7_s6vya")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 14.39, 0)
+
+[node name="VentStepRight2" parent="." unique_id=1847587647 instance=ExtResource("8_4gsdx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84000003, 14.39, 1.6800001)
+
+[node name="VentShaft1m3" parent="." unique_id=1222355269 instance=ExtResource("3_8nkbs")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 14.89, 0)
+
+[node name="VentShaft34Cm2" parent="." unique_id=1908530350 instance=ExtResource("9_5lpdu")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 15.89, 0)
+
+[node name="VentShaftTeeRight3" parent="." unique_id=1390132347 instance=ExtResource("4_i7x3n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 16.730001, 0)
+
+[node name="VentDuct1m3" parent="." unique_id=440858930 instance=ExtResource("5_ayfyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16.730001, -0.5)
+
+[node name="VentShaft1m4" parent="." unique_id=1409371219 instance=ExtResource("3_8nkbs")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 17.230001, 0)
+
+[node name="VentShaftHalf3" parent="." unique_id=1673105268 instance=ExtResource("6_s6vya")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 18.230001, 0)
+
+[node name="VentShaftTeeRight4" parent="." unique_id=538748907 instance=ExtResource("4_i7x3n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 19.230001, 0)
+
+[node name="VentDuct1m4" parent="." unique_id=1651921454 instance=ExtResource("5_ayfyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 19.230001, -0.5)
+
+[node name="VentShaft2m4" parent="." unique_id=946226718 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 19.730001, 0)
+
+[node name="VentShaft1m5" parent="." unique_id=623639219 instance=ExtResource("3_8nkbs")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 21.730001, 0)
+
+[node name="VentShaftTeeRight5" parent="." unique_id=238980876 instance=ExtResource("4_i7x3n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 23.230001, 0)
+
+[node name="VentDuct1m5" parent="." unique_id=1430993371 instance=ExtResource("5_ayfyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 23.230001, -0.5)
+
+[node name="VentShaft2m5" parent="." unique_id=2118164021 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 23.730001, 0)
+
+[node name="VentShaft2m6" parent="." unique_id=403220546 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 25.730001, 0)
+
+[node name="VentShaft2m7" parent="." unique_id=1289098587 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 27.730001, 0)
+
+[node name="VentShaft2m8" parent="." unique_id=1338051873 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 29.730001, 0)
+
+[node name="VentShaft2m9" parent="." unique_id=272968459 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 31.730001, 0)
+
+[node name="VentShaft1m6" parent="." unique_id=1883234023 instance=ExtResource("3_8nkbs")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 33.730003, 0)
+
+[node name="VentShaftTeeRight6" parent="." unique_id=913412924 instance=ExtResource("4_i7x3n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 35.230003, 0)
+
+[node name="VentDuct1m6" parent="." unique_id=1370240025 instance=ExtResource("5_ayfyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 35.230003, -0.5)
+
+[node name="VentShaft2m10" parent="." unique_id=2074603666 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 35.730003, 0)
+
+[node name="VentShaft2m11" parent="." unique_id=1334428523 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 37.730003, 0)
+
+[node name="VentShaft2m12" parent="." unique_id=1257140048 instance=ExtResource("2_k1m3v")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 39.730003, 0)
+
+[node name="VentShaft1m7" parent="." unique_id=1225166647 instance=ExtResource("3_8nkbs")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 41.730003, 0)
+
+[node name="VentShaftTopRight" parent="." unique_id=1755185150 instance=ExtResource("7_4gsdx")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 43.230003, 0)
+
+[node name="VentDuct1m7" parent="." unique_id=779304933 instance=ExtResource("5_ayfyt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 43.230003, -0.5)

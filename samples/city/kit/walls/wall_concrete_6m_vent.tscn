@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_concrete_6m_vent.res" id="1_ta12b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pqja2"]
+size = Vector3(0.15, 2.29, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p71g8"]
+size = Vector3(0.15, 0.109999895, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rbdvk"]
+size = Vector3(0.15, 0.9000001, 5.19)
+
+[node name="WallConcrete6mVent" type="StaticBody3D" unique_id=464639751]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1893668284]
+mesh = ExtResource("1_ta12b")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1712487348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 1.145, -3)
+shape = SubResource("BoxShape3D_pqja2")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=952225568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 3.245, -3)
+shape = SubResource("BoxShape3D_p71g8")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1969673249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075, 2.74, -2.595)
+shape = SubResource("BoxShape3D_rbdvk")

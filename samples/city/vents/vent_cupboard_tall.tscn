@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_cupboard_tall.res" id="1_icflq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_siwk8"]
+size = Vector3(0.100000024, 2.47, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fbjys"]
+size = Vector3(0.100000024, 2.47, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hucv2"]
+size = Vector3(0.9, 0.08, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mpkob"]
+size = Vector3(0.9, 1.49, 0.04000002)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wqq2h"]
+size = Vector3(0.02000004, 2.47, 1.3599999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cli1w"]
+size = Vector3(0.02000004, 2.47, 1.3599999)
+
+[node name="VentCupboardTall" type="StaticBody3D" unique_id=106802136]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1168082916]
+visibility_range_end = 60.0
+mesh = ExtResource("1_icflq")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2059130129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.235, 0.53999996)
+shape = SubResource("BoxShape3D_siwk8")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=793383070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.235, 0.53999996)
+shape = SubResource("BoxShape3D_fbjys")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1797700736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0.53999996)
+shape = SubResource("BoxShape3D_hucv2")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1901383123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0.53999996)
+shape = SubResource("BoxShape3D_mpkob")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=29365263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.53999996, 1.235, -0.16)
+shape = SubResource("BoxShape3D_wqq2h")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=870423944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.53999996, 1.235, -0.16)
+shape = SubResource("BoxShape3D_cli1w")

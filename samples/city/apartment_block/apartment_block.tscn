@@ -122,6 +122,13 @@
 [ext_resource type="Script" path="res://optimization/far_model.gd" id="903_far"]
 [ext_resource type="ArrayMesh" path="res://samples/city/apartment_block/apartment_block_far_mesh.res" id="904_farmesh"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_14p5m_vent.tscn" id="x_outer_concrete_14p5m_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_4m_b_vent.tscn" id="x_wall_concrete_4m_b_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_vent.tscn" id="x_outer_concrete_4m_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/facade/riser_louvre_open.tscn" id="x_riser_louvre_open"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_14p5m_b_vent.tscn" id="x_outer_concrete_14p5m_b_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/outer_concrete_4m_b_vent.tscn" id="x_outer_concrete_4m_b_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_4x6p15_vent.tscn" id="x_slab_4x6p15_vent"]
+[ext_resource type="PackedScene" path="res://samples/city/apartment_block/apartment_vents.tscn" id="x_apartment_vents"]
 
 [node name="ApartmentBlock" type="Node3D" unique_id=1329687730 node_paths=PackedStringArray("far_model")]
 script = ExtResource("901_group")
@@ -510,10 +517,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, 0)
 [node name="RailingPanel4m" parent="Exterior/Storey1" unique_id=1843068731 instance=ExtResource("54_ng0d5")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 4.5, -18)
 
-[node name="OuterConcrete4m" parent="Exterior/Storey1" unique_id=639782944 instance=ExtResource("55_31whx")]
+[node name="OuterConcrete4m" parent="Exterior/Storey1" unique_id=639782944 instance=ExtResource("x_outer_concrete_4m_vent")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 4.5, -2)
 
-[node name="RiserLouvre" parent="Exterior/Storey1" unique_id=1397571924 instance=ExtResource("56_gjcnn")]
+[node name="RiserLouvre" parent="Exterior/Storey1" unique_id=1397571924 instance=ExtResource("x_riser_louvre_open")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 4.9, -1.85)
 
 [node name="BalconyWall" parent="Exterior/Storey1" unique_id=271656404 instance=ExtResource("57_lncr6")]
@@ -543,7 +550,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 4.5, -17.015)
 [node name="OuterConcrete14p5mB" parent="Exterior/Storey1" unique_id=163835460 instance=ExtResource("59_omq6y")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 4.3, -16.15)
 
-[node name="OuterConcrete14p5mB2" parent="Exterior/Storey1" unique_id=688030895 instance=ExtResource("59_omq6y")]
+[node name="OuterConcrete14p5mB2" parent="Exterior/Storey1" unique_id=688030895 instance=ExtResource("x_outer_concrete_14p5m_b_vent")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 4.3, -1.85)
 
 [node name="Storey2" type="Node3D" parent="Exterior" unique_id=260209699]
@@ -717,7 +724,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 33.5
 [node name="AcOutdoorUnit3" parent="Exterior/Storey2" unique_id=1383970993 instance=ExtResource("25_duvoh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.98, 8, -1.6)
 
-[node name="Slab4x6p15" parent="Exterior/Storey2" unique_id=1116000679 instance=ExtResource("51_yy7hf")]
+[node name="Slab4x6p15" parent="Exterior/Storey2" unique_id=1116000679 instance=ExtResource("x_slab_4x6p15_vent")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, -1.85)
 
 [node name="Slab4x1p85" parent="Exterior/Storey2" unique_id=111728139 instance=ExtResource("52_2470l")]
@@ -732,10 +739,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, 0)
 [node name="RailingPanel4m" parent="Exterior/Storey2" unique_id=576096182 instance=ExtResource("54_ng0d5")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 8, -18)
 
-[node name="OuterConcrete4mB" parent="Exterior/Storey2" unique_id=1827056336 instance=ExtResource("65_oe42n")]
+[node name="OuterConcrete4mB" parent="Exterior/Storey2" unique_id=1827056336 instance=ExtResource("x_outer_concrete_4m_b_vent")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 8, -2)
 
-[node name="RiserLouvre" parent="Exterior/Storey2" unique_id=1408537929 instance=ExtResource("56_gjcnn")]
+[node name="RiserLouvre" parent="Exterior/Storey2" unique_id=1408537929 instance=ExtResource("x_riser_louvre_open")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 8.4, -1.85)
 
 [node name="BalconyWall" parent="Exterior/Storey2" unique_id=1687284889 instance=ExtResource("57_lncr6")]
@@ -945,7 +952,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.1, 13.8, -0.75)
 [node name="CartonLarge" parent="Exterior/Storey3" unique_id=1125753434 instance=ExtResource("49_osky0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.6, 11.5, -16.45)
 
-[node name="Slab4x6p15" parent="Exterior/Storey3" unique_id=2005374580 instance=ExtResource("51_yy7hf")]
+[node name="Slab4x6p15" parent="Exterior/Storey3" unique_id=2005374580 instance=ExtResource("x_slab_4x6p15_vent")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, -1.85)
 
 [node name="Slab4x1p85" parent="Exterior/Storey3" unique_id=542351340 instance=ExtResource("52_2470l")]
@@ -960,10 +967,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, 0)
 [node name="RailingPanel4m" parent="Exterior/Storey3" unique_id=1428916474 instance=ExtResource("54_ng0d5")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20, 11.5, -18)
 
-[node name="OuterConcrete4m" parent="Exterior/Storey3" unique_id=613856023 instance=ExtResource("55_31whx")]
+[node name="OuterConcrete4m" parent="Exterior/Storey3" unique_id=613856023 instance=ExtResource("x_outer_concrete_4m_vent")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 11.5, -2)
 
-[node name="RiserLouvre" parent="Exterior/Storey3" unique_id=1237643053 instance=ExtResource("56_gjcnn")]
+[node name="RiserLouvre" parent="Exterior/Storey3" unique_id=1237643053 instance=ExtResource("x_riser_louvre_open")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 11.9, -1.85)
 
 [node name="BalconyWall" parent="Exterior/Storey3" unique_id=1791825922 instance=ExtResource("57_lncr6")]
@@ -993,7 +1000,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.925, 11.5, -17.015)
 [node name="OuterConcrete14p5mB" parent="Exterior/Storey3" unique_id=1642149879 instance=ExtResource("59_omq6y")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 11.3, -16.15)
 
-[node name="OuterConcrete14p5mB2" parent="Exterior/Storey3" unique_id=2071227601 instance=ExtResource("59_omq6y")]
+[node name="OuterConcrete14p5mB2" parent="Exterior/Storey3" unique_id=2071227601 instance=ExtResource("x_outer_concrete_14p5m_b_vent")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 36, 11.3, -1.85)
 
 [node name="Storey4" type="Node3D" parent="Exterior" unique_id=328289068]
@@ -1925,7 +1932,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 
 [node name="WallConcrete8mD" parent="Exterior/Stairs" unique_id=1738556218 instance=ExtResource("81_lcu8h")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 4.3, -16.15)
 
-[node name="WallConcrete4mB" parent="Exterior/Stairs" unique_id=885942643 instance=ExtResource("82_ckpfa")]
+[node name="WallConcrete4mB" parent="Exterior/Stairs" unique_id=885942643 instance=ExtResource("x_wall_concrete_4m_b_vent")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 4.3, -8)
 
 [node name="Landing3p7x3p15" parent="Exterior/Stairs" unique_id=1343218947 instance=ExtResource("83_tqccj")]
@@ -1949,7 +1956,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 
 [node name="WallConcrete8mD2" parent="Exterior/Stairs" unique_id=1456472389 instance=ExtResource("81_lcu8h")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 7.8, -16.15)
 
-[node name="WallConcrete4mB2" parent="Exterior/Stairs" unique_id=1289572791 instance=ExtResource("82_ckpfa")]
+[node name="WallConcrete4mB2" parent="Exterior/Stairs" unique_id=1289572791 instance=ExtResource("x_wall_concrete_4m_b_vent")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 7.8, -8)
 
 [node name="Landing3p7x3p152" parent="Exterior/Stairs" unique_id=401965524 instance=ExtResource("83_tqccj")]
@@ -1973,7 +1980,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16, 
 [node name="WallConcrete8mD3" parent="Exterior/Stairs" unique_id=958263259 instance=ExtResource("81_lcu8h")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 11.3, -16.15)
 
-[node name="WallConcrete4mB3" parent="Exterior/Stairs" unique_id=1173658131 instance=ExtResource("82_ckpfa")]
+[node name="WallConcrete4mB3" parent="Exterior/Stairs" unique_id=1173658131 instance=ExtResource("x_wall_concrete_4m_b_vent")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.85, 11.3, -8)
 
 [node name="Landing3p7x3p153" parent="Exterior/Stairs" unique_id=21158597 instance=ExtResource("83_tqccj")]
@@ -2314,3 +2321,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 25.5, -2)
 
 [node name="Flat704" parent="Interior/Storey7" unique_id=1824393728 instance=ExtResource("117_jyvau")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 25.5, -2)
+
+[node name="Vents" parent="Interior" instance=ExtResource("x_apartment_vents")]

@@ -1,0 +1,64 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/outer_concrete_4m_b_vent.res" id="1_bma3l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x0dn6"]
+size = Vector3(1.05, 3.3, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i1k36"]
+size = Vector3(1.0500002, 3.3, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_25c5k"]
+size = Vector3(1.8999999, 0.67, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwo6a"]
+size = Vector3(1.8999999, 0.73, 0.15)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_kbtba"]
+size = Vector3(1.01, 3.26, 0.10999999)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_huuv8"]
+size = Vector3(1.0100002, 3.26, 0.10999999)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_jduqj"]
+size = Vector3(1.9399998, 0.63000005, 0.10999999)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_w1bii"]
+size = Vector3(1.9399998, 0.69000006, 0.10999999)
+
+[node name="OuterConcrete4mBVent" type="StaticBody3D" unique_id=1446094326]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1283597845]
+mesh = ExtResource("1_bma3l")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1547101714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.525, 1.65, 0.075)
+shape = SubResource("BoxShape3D_x0dn6")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=892148285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.475, 1.65, 0.075)
+shape = SubResource("BoxShape3D_i1k36")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=2079942901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9999999, 0.335, 0.075)
+shape = SubResource("BoxShape3D_25c5k")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=89094295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9999999, 2.935, 0.075)
+shape = SubResource("BoxShape3D_vwo6a")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=824397087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.525, 1.65, 0.075)
+occluder = SubResource("BoxOccluder3D_kbtba")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=2001927657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.475, 1.65, 0.075)
+occluder = SubResource("BoxOccluder3D_huuv8")
+
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=802998864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9999999, 0.335, 0.075)
+occluder = SubResource("BoxOccluder3D_jduqj")
+
+[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=1073289311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9999999, 2.935, 0.075)
+occluder = SubResource("BoxOccluder3D_w1bii")

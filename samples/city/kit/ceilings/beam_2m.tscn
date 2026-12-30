@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/ceilings/meshes/beam_2m.res" id="1_rlugs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w4ueh"]
+size = Vector3(1.1, 0.035, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_frfc2"]
+size = Vector3(0.035000026, 1.095, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_is7wn"]
+size = Vector3(0.035000026, 1.095, 2)
+
+[node name="Beam2m" type="StaticBody3D" unique_id=283464514]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1108590849]
+mesh = ExtResource("1_rlugs")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1259420127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0175, -1)
+shape = SubResource("BoxShape3D_w4ueh")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1928730140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5325, 0.5825, -1)
+shape = SubResource("BoxShape3D_frfc2")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=600891464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5325, 0.5825, -1)
+shape = SubResource("BoxShape3D_is7wn")

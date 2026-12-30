@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/ceilings/meshes/beam_kitchen.res" id="1_sajjs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_83hr3"]
+size = Vector3(0.09, 0.035, 4.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_chhit"]
+size = Vector3(0.09, 0.035, 4.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1vo3s"]
+size = Vector3(0.92, 0.035, 2.7199998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f4xy7"]
+size = Vector3(0.92, 0.035, 1.0799999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a813x"]
+size = Vector3(0.035000026, 1.095, 4.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_obcx4"]
+size = Vector3(0.035000026, 1.095, 4.72)
+
+[node name="BeamKitchen" type="StaticBody3D" unique_id=643531358]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1226263599]
+mesh = ExtResource("1_sajjs")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1911188568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.505, 0.0175, -2.36)
+shape = SubResource("BoxShape3D_83hr3")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=586512579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.505, 0.0175, -2.36)
+shape = SubResource("BoxShape3D_chhit")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1237974585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0175, -3.36)
+shape = SubResource("BoxShape3D_1vo3s")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=740833325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0175, -0.53999996)
+shape = SubResource("BoxShape3D_f4xy7")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=2019409318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5325, 0.5825, -2.36)
+shape = SubResource("BoxShape3D_a813x")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=440369722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5325, 0.5825, -2.36)
+shape = SubResource("BoxShape3D_obcx4")

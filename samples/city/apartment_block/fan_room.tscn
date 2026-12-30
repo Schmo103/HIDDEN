@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://optimization/indoor_group.gd" id="1_te0ju"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_6m_vent.tscn" id="2_aa4da"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_concrete_6m_vent_b.tscn" id="3_g4tub"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/floor_concrete_4x6_vent.tscn" id="4_kli3c"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_fan.tscn" id="5_fiaaq"]
+[ext_resource type="PackedScene" path="res://samples/props/lighting/bulkhead_lamp.tscn" id="6_g71gu"]
+[ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_rack_4m.tscn" id="7_ipqsu"]
+[ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_manifold.tscn" id="8_d13ch"]
+[ext_resource type="PackedScene" path="res://samples/props/fixtures/fuse_box.tscn" id="9_gqu38"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/oil_drum.tscn" id="10_7wgbx"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/toolbox.tscn" id="11_adw7m"]
+[ext_resource type="PackedScene" path="res://samples/props/storage/jerry_can.tscn" id="12_810k3"]
+
+[node name="FanRoom" type="Node3D" unique_id=1383203878]
+script = ExtResource("1_te0ju")
+
+[node name="Walls" type="Node3D" parent="." unique_id=1385721724]
+
+[node name="WallConcrete6mVent" parent="Walls" unique_id=464639751 instance=ExtResource("2_aa4da")]
+
+[node name="WallConcrete6mVentB" parent="Walls" unique_id=1113608706 instance=ExtResource("3_g4tub")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="FloorConcrete4x6Vent" parent="Walls" unique_id=1656009156 instance=ExtResource("4_kli3c")]
+
+[node name="Equipment" type="Node3D" parent="." unique_id=1939908898]
+
+[node name="VentFan" parent="Equipment" unique_id=672903427 instance=ExtResource("5_fiaaq")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 2, 1.6200001, 0)
+
+[node name="BulkheadLamp" parent="Equipment" unique_id=2145508758 instance=ExtResource("6_g71gu")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.8500001, 2.3500001, -2.6000001)
+
+[node name="PipeRack4m" parent="Equipment" unique_id=121695949 instance=ExtResource("7_ipqsu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2, 3.3000002, -0.1)
+
+[node name="PipeManifold" parent="Equipment" unique_id=103310563 instance=ExtResource("8_d13ch")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.8400002, 0.05, -1.5000001)
+
+[node name="FuseBox" parent="Equipment" unique_id=1530147454 instance=ExtResource("9_gqu38")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.15, 1.1, -1.6)
+
+[node name="OilDrum" parent="Equipment" unique_id=1153590863 instance=ExtResource("10_7wgbx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.05, -3.3000002)
+
+[node name="Toolbox" parent="Equipment" unique_id=756037066 instance=ExtResource("11_adw7m")]
+transform = Transform3D(0.342, 0, 0.94000006, 0, 1, 0, -0.94000006, 0, 0.342, 0.5, 0.05, -2.5)
+
+[node name="JerryCan" parent="Equipment" unique_id=437730048 instance=ExtResource("12_810k3")]
+transform = Transform3D(0.94000006, 0, 0.342, 0, 1, 0, -0.342, 0, 0.94000006, 3.4, 0.05, -4.6000004)

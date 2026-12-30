@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_frame.res" id="1_oujwg"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_grate.tscn" id="2_sen10"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eaipu"]
+size = Vector3(0.05, 1, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3gf1n"]
+size = Vector3(1, 0.05, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_42frg"]
+size = Vector3(0.05, 1, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k83xt"]
+size = Vector3(1, 0.05, 0.07)
+
+[node name="VentFrame" type="StaticBody3D" unique_id=1875407773]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1816556655]
+visibility_range_end = 60.0
+mesh = ExtResource("1_oujwg")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1855507595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.475, 0, -0.035)
+shape = SubResource("BoxShape3D_eaipu")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=544489791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.475, -0.035)
+shape = SubResource("BoxShape3D_3gf1n")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1139341876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 0, -0.035)
+shape = SubResource("BoxShape3D_42frg")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=450884612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, -0.035)
+shape = SubResource("BoxShape3D_k83xt")
+
+[node name="Grate" parent="." unique_id=173134337 instance=ExtResource("2_sen10")]

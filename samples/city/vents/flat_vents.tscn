@@ -1,0 +1,96 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_cross.tscn" id="1_j1hrj"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop.tscn" id="2_hx512"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_1m.tscn" id="3_hmw8n"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_2m.tscn" id="4_1qrfv"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_top_both.tscn" id="5_164tj"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_corner.tscn" id="6_dd57o"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_half.tscn" id="7_604n7"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_bottom_back.tscn" id="8_asqua"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_1m.tscn" id="9_1umf8"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_16cm.tscn" id="10_jhpum"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/beam_kitchen.tscn" id="11_u1gc4"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_bathroom.tscn" id="12_irxia"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_hall.tscn" id="13_a1ntw"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_cupboard.tscn" id="14_cdju8"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame.tscn" id="15_d5caf"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame_wall.tscn" id="16_qfsli"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame_deep.tscn" id="17_e7eio"]
+
+[node name="FlatVents" type="Node3D" unique_id=1927058761]
+
+[node name="Ducts" type="Node3D" parent="." unique_id=1650943905]
+
+[node name="VentCross" parent="Ducts" unique_id=1136296416 instance=ExtResource("1_j1hrj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.32, 2.7400002, -5.6400003)
+
+[node name="VentDrop" parent="Ducts" unique_id=1778067779 instance=ExtResource("2_hx512")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6.32, 2.7400002, -5.6400003)
+
+[node name="VentDuct1m" parent="Ducts" unique_id=966022515 instance=ExtResource("3_hmw8n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 5.82, 2.7400002, -5.6400003)
+
+[node name="VentDuct1m2" parent="Ducts" unique_id=1005838198 instance=ExtResource("3_hmw8n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4.82, 2.7400002, -5.6400003)
+
+[node name="VentDrop2" parent="Ducts" unique_id=532374639 instance=ExtResource("2_hx512")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 3.3200002, 2.7400002, -5.6400003)
+
+[node name="VentDuct2m" parent="Ducts" unique_id=441325906 instance=ExtResource("4_1qrfv")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.8200002, 2.7400002, -5.6400003)
+
+[node name="VentDuct2m2" parent="Ducts" unique_id=271369223 instance=ExtResource("4_1qrfv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.32, 2.7400002, -6.1400003)
+
+[node name="VentDuct1m3" parent="Ducts" unique_id=233420604 instance=ExtResource("3_hmw8n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.32, 2.7400002, -8.14)
+
+[node name="VentShaftTopBoth" parent="Ducts" unique_id=1184775092 instance=ExtResource("5_164tj")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.32, 2.7400002, -9.64)
+
+[node name="VentDuct1m4" parent="Ducts" unique_id=671271576 instance=ExtResource("3_hmw8n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.32, 2.7400002, -10.14)
+
+[node name="VentCorner" parent="Ducts" unique_id=1392300422 instance=ExtResource("6_dd57o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.32, 2.7400002, -11.64)
+
+[node name="VentDuct1m5" parent="Ducts" unique_id=612581121 instance=ExtResource("3_hmw8n")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6.82, 2.7400002, -11.64)
+
+[node name="VentDuctHalf" parent="Ducts" unique_id=519057577 instance=ExtResource("7_604n7")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 5.82, 2.7400002, -11.64)
+
+[node name="VentShaftBottomBack" parent="Ducts" unique_id=1809823096 instance=ExtResource("8_asqua")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.32, 0.58000004, -9.64)
+
+[node name="VentShaft1m" parent="Ducts" unique_id=529506123 instance=ExtResource("9_1umf8")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.32, 1.08, -9.64)
+
+[node name="VentShaft16Cm" parent="Ducts" unique_id=1932009829 instance=ExtResource("10_jhpum")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.32, 2.0800002, -9.64)
+
+[node name="Ceilings" type="Node3D" parent="." unique_id=1112177630]
+
+[node name="BeamKitchen" parent="Ceilings" unique_id=643531358 instance=ExtResource("11_u1gc4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4.86, 2.2150002, -5.6400003)
+
+[node name="LoweredCeilingBathroom" parent="Ceilings" unique_id=843152732 instance=ExtResource("12_irxia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1400003, 2.2150002, -5.1400003)
+
+[node name="LoweredCeilingHall" parent="Ceilings" unique_id=1467018400 instance=ExtResource("13_a1ntw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1400003, 2.2150002, -8.14)
+
+[node name="Grates" type="Node3D" parent="." unique_id=208774175]
+
+[node name="VentCupboard" parent="Grates" unique_id=1282210987 instance=ExtResource("14_cdju8")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.32, 0.05, -9.64)
+
+[node name="HallGrate" parent="Grates" unique_id=1875407773 instance=ExtResource("15_d5caf")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 6.7500005, 0.58000004, -9.64)
+
+[node name="LivingRoomGrate" parent="Grates" unique_id=1341994452 instance=ExtResource("16_qfsli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.32, 2.7400002, -4.8500004)
+
+[node name="BedroomGrate" parent="Grates" unique_id=827653736 instance=ExtResource("17_e7eio")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 4.8500004, 2.7400002, -11.64)

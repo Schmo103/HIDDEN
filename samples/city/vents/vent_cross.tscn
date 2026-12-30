@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_cross.res" id="1_ecvrl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qqway"]
+size = Vector3(1, 0.05, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_esmor"]
+size = Vector3(1, 0.05, 1)
+
+[node name="VentCross" type="StaticBody3D" unique_id=1136296416]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1415918655]
+visibility_range_end = 60.0
+mesh = ExtResource("1_ecvrl")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=284839776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.475, 0)
+shape = SubResource("BoxShape3D_qqway")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=906738026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0)
+shape = SubResource("BoxShape3D_esmor")

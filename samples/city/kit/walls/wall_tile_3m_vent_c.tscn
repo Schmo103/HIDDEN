@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_tile_3m_vent_c.res" id="1_wn7n4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aajys"]
+size = Vector3(0.024999999, 3.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bmn5v"]
+size = Vector3(1.7450001, 3.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4iimq"]
+size = Vector3(0.93, 2.225, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rutmk"]
+size = Vector3(0.93, 0.045000076, 0.15)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_5om35"]
+size = Vector3(1.705, 3.16, 0.10999999)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_m52ka"]
+size = Vector3(0.95500004, 2.185, 0.10999999)
+
+[node name="WallTile3mVentC" type="StaticBody3D" unique_id=991615333]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=469167989]
+visibility_range_end = 85.0
+mesh = ExtResource("1_wn7n4")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1955641545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012499999, 1.6, 0.075)
+shape = SubResource("BoxShape3D_aajys")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1329207859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8275, 1.6, 0.075)
+shape = SubResource("BoxShape3D_bmn5v")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=457271331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48999998, 1.1125, 0.075)
+shape = SubResource("BoxShape3D_4iimq")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=506724638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48999998, 3.1775, 0.075)
+shape = SubResource("BoxShape3D_rutmk")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=31319153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8275001, 1.6, 0.075)
+occluder = SubResource("BoxOccluder3D_5om35")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=440512290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4975, 1.1125, 0.075)
+occluder = SubResource("BoxOccluder3D_m52ka")

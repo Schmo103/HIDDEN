@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/ceilings/meshes/beam_grate.res" id="1_vd1gj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m5j3m"]
+size = Vector3(0.09, 0.035, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hg0br"]
+size = Vector3(0.09, 0.035, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hrjyv"]
+size = Vector3(0.92, 0.035, 0.03999999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_327p0"]
+size = Vector3(0.92, 0.035, 0.03999999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gmac8"]
+size = Vector3(0.035000026, 1.095, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_241k0"]
+size = Vector3(0.035000026, 1.095, 1)
+
+[node name="BeamGrate" type="StaticBody3D" unique_id=1637724895]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1286822939]
+mesh = ExtResource("1_vd1gj")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=885317287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.505, 0.0175, 0)
+shape = SubResource("BoxShape3D_m5j3m")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1574568206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.505, 0.0175, 0)
+shape = SubResource("BoxShape3D_hg0br")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=22749592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0175, -0.48000002)
+shape = SubResource("BoxShape3D_hrjyv")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=2118303796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0175, 0.48000002)
+shape = SubResource("BoxShape3D_327p0")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=159882951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5325, 0.5825, 0)
+shape = SubResource("BoxShape3D_gmac8")
+
+[node name="Shape6" type="CollisionShape3D" parent="." unique_id=1648797359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5325, 0.5825, 0)
+shape = SubResource("BoxShape3D_241k0")
