@@ -7,7 +7,7 @@
 size = Vector3(1.6, 0.1, 0.7)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_piow4"]
-size = Vector3(1.5, 0.16, 0.6)
+size = Vector3(1.5, 0.26, 0.6)
 
 [node name="SteelTable" type="RigidBody3D" unique_id=109978876]
 collision_layer = 4
@@ -25,5 +25,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.83, 0)
 shape = SubResource("BoxShape3D_x21oc")
 
 [node name="Shape2" type="CollisionShape3D" parent="." unique_id=1283048908]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
 shape = SubResource("BoxShape3D_piow4")

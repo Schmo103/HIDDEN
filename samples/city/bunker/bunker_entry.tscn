@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/bunker/meshes/bunker_entry.res" id="1_g6xre"]
+[ext_resource type="Shape3D" path="res://samples/city/bunker/meshes/bunker_entry_collision.res" id="2_exhi4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_51b43"]
+size = Vector3(0.89, 0.3, 2.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6jjpp"]
+size = Vector3(0.89, 0.3, 2.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0sjvx"]
+size = Vector3(1.02, 0.3, 0.69000006)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5dyvk"]
+size = Vector3(1.02, 0.3, 1.19)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_27ksm"]
+size = Vector3(2.8, 0.1, 2.9)
+
+[node name="BunkerEntry" type="StaticBody3D" unique_id=1248826272]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1023771212]
+layers = 4
+mesh = ExtResource("1_g6xre")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=427281086]
+shape = ExtResource("2_exhi4")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=250189427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.955, -0.15, -1.45)
+shape = SubResource("BoxShape3D_51b43")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1964565626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.955, -0.15, -1.45)
+shape = SubResource("BoxShape3D_6jjpp")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1775864885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, -2.555)
+shape = SubResource("BoxShape3D_0sjvx")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1263157862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, -0.595)
+shape = SubResource("BoxShape3D_5dyvk")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=865865629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, -1.45)
+occluder = SubResource("BoxOccluder3D_27ksm")

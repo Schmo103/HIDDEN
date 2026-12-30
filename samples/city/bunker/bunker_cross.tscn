@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/bunker/meshes/bunker_cross.res" id="1_fajtm"]
+[ext_resource type="Shape3D" path="res://samples/city/bunker/meshes/bunker_cross_collision.res" id="2_0omed"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_72nwg"]
+size = Vector3(4, 0.3, 4)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_ypn1t"]
+size = Vector3(3, 0.1, 3)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_2a1rg"]
+size = Vector3(3, 0.1, 3)
+
+[node name="BunkerCross" type="StaticBody3D" unique_id=863893685]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1493170659]
+layers = 4
+mesh = ExtResource("1_fajtm")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1080885777]
+shape = ExtResource("2_0omed")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1288685991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+shape = SubResource("BoxShape3D_72nwg")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=586132528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+occluder = SubResource("BoxOccluder3D_ypn1t")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1195972396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7, 0)
+occluder = SubResource("BoxOccluder3D_2a1rg")

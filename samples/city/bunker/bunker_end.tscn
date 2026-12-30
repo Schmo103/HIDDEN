@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/bunker/meshes/bunker_end.res" id="1_0hqri"]
+[ext_resource type="Shape3D" path="res://samples/city/bunker/meshes/bunker_end_collision.res" id="2_obn26"]
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_el2vu"]
+size = Vector3(2.6, 2.3, 0.1)
+
+[node name="BunkerEnd" type="StaticBody3D" unique_id=1415016061]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=381510039]
+layers = 4
+mesh = ExtResource("1_0hqri")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=2051891926]
+shape = ExtResource("2_obn26")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1928513950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -0.1)
+occluder = SubResource("BoxOccluder3D_el2vu")

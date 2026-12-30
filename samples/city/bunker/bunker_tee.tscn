@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/bunker/meshes/bunker_tee.res" id="1_01xxt"]
+[ext_resource type="Shape3D" path="res://samples/city/bunker/meshes/bunker_tee_collision.res" id="2_nd3b3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0jw2q"]
+size = Vector3(4, 0.3, 4)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_domi7"]
+size = Vector3(3, 0.1, 3)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_522w3"]
+size = Vector3(3, 0.1, 3)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_5517h"]
+size = Vector3(0.100000136, 2.6, 3)
+
+[node name="BunkerTee" type="StaticBody3D" unique_id=1739907488]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1741135544]
+layers = 4
+mesh = ExtResource("1_01xxt")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1398280893]
+shape = ExtResource("2_nd3b3")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1990214346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+shape = SubResource("BoxShape3D_0jw2q")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1419796089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+occluder = SubResource("BoxOccluder3D_domi7")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=599117000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7, 0)
+occluder = SubResource("BoxOccluder3D_522w3")
+
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=449049921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 1.3, 6.9938224e-08)
+occluder = SubResource("BoxOccluder3D_5517h")

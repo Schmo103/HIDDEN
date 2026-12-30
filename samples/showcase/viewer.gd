@@ -11,7 +11,7 @@ extends Camera3D
 @export var night: LightingPreset
 @export var stats: Label
 
-const WALK_HELP := "WASD move   Shift sprint   Ctrl crouch   Space jump   F torch   Esc free mouse"
+const WALK_HELP := "WASD move   Shift sprint   Ctrl crouch   C crawl   Space jump   E use   F torch   Esc free mouse"
 const FLY_HELP := "right mouse + WASD/QE fly   1-9 or left/right change view"
 
 var _view_index := 0
