@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/windows/meshes/window_balcony_shut_b.res" id="1_u8msj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2r8cc"]
+size = Vector3(3.4, 2.35, 0.06)
+
+[node name="WindowBalconyShutB" type="StaticBody3D" unique_id=229361114]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1107570074]
+mesh = ExtResource("1_u8msj")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=999241438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.175, 0.06)
+shape = SubResource("BoxShape3D_2r8cc")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/blade_sign_chemist.res" id="1_g4v8p"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1otvx"]
+size = Vector3(0.26400006, 4, 1.47)
+
+[node name="BladeSignChemist" type="StaticBody3D" unique_id=1555245235]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=4212393]
+visibility_range_end = 60.0
+mesh = ExtResource("1_g4v8p")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=944553466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.735)
+shape = SubResource("BoxShape3D_1otvx")

@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/condiments.res" id="1_71n5f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0gx7i"]
+size = Vector3(0.26, 0.2001922, 0.13)
+
+[node name="Condiments" type="StaticBody3D" unique_id=1564613299]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1835225135]
+cast_shadow = 0
+visibility_range_end = 23.0
+mesh = ExtResource("1_71n5f")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1808457849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1000961, 0)
+shape = SubResource("BoxShape3D_0gx7i")

@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/doors/meshes/opening_frame_300.res" id="1_cl75w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_saah3"]
+size = Vector3(0.04, 2.5, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_urrro"]
+size = Vector3(0.04, 2.5, 0.3)
+
+[node name="OpeningFrame300" type="StaticBody3D" unique_id=1390599182]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=525672959]
+visibility_range_end = 85.0
+mesh = ExtResource("1_cl75w")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=936431666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.48, 1.25, 0)
+shape = SubResource("BoxShape3D_saah3")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1243493028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.48, 1.25, 0)
+shape = SubResource("BoxShape3D_urrro")

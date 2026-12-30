@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/steel_fridge.res" id="1_pekmv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6gbmm"]
+size = Vector3(1.2, 1.9, 0.8)
+
+[node name="SteelFridge" type="StaticBody3D" unique_id=806857686]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1898103181]
+visibility_range_end = 51.0
+mesh = ExtResource("1_pekmv")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=203674942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+shape = SubResource("BoxShape3D_6gbmm")

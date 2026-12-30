@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/waste_bin.res" id="1_tx51k"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fuis6"]
+size = Vector3(0.344, 0.45, 0.34049857)
+
+[node name="WasteBin" type="StaticBody3D" unique_id=199345116]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1753490531]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("1_tx51k")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1811887276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.225, 0)
+shape = SubResource("BoxShape3D_fuis6")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/curtain_rail.res" id="1_nsbp7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_34ma1"]
+size = Vector3(3.62, 0.056000005, 0.118)
+
+[node name="CurtainRail" type="StaticBody3D" unique_id=1577346255]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=601967548]
+visibility_range_end = 60.0
+mesh = ExtResource("1_nsbp7")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=190384436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.059)
+shape = SubResource("BoxShape3D_34ma1")

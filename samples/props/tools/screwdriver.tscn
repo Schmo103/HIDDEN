@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/tools/meshes/screwdriver.res" id="1_w14dy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gwq0y"]
+size = Vector3(0.032, 0.2, 0.030433811)
+
+[node name="Screwdriver" type="StaticBody3D" unique_id=2002253701]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=226229941]
+cast_shadow = 0
+visibility_range_end = 21.0
+mesh = ExtResource("1_w14dy")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1721300947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0.018)
+shape = SubResource("BoxShape3D_gwq0y")

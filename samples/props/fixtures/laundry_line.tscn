@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/laundry_line.res" id="1_cbtn6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gqy6t"]
+size = Vector3(3.4, 0.04, 0.02)
+
+[node name="LaundryLine" type="StaticBody3D" unique_id=1494602417]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=924735555]
+visibility_range_end = 60.0
+mesh = ExtResource("1_cbtn6")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=51220746]
+shape = SubResource("BoxShape3D_gqy6t")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/curtain_ochre.res" id="1_sxh4c"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_av4l4"]
+size = Vector3(0.858, 2.54, 0.07977721)
+
+[node name="CurtainOchre" type="StaticBody3D" unique_id=886282116]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=171588704]
+visibility_range_end = 56.0
+mesh = ExtResource("1_sxh4c")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=321107960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0.088)
+shape = SubResource("BoxShape3D_av4l4")

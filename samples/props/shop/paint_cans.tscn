@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/shop/meshes/paint_cans.res" id="1_qn4pe"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_25x0n"]
+size = Vector3(0.42000002, 0.405, 0.23727465)
+
+[node name="PaintCans" type="StaticBody3D" unique_id=1291310939]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=940333457]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("1_qn4pe")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1540224281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00999999, 0.2025, -0.011362672)
+shape = SubResource("BoxShape3D_25x0n")

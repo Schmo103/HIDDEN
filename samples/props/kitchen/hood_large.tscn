@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/hood_large.res" id="1_33xkl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hraf0"]
+size = Vector3(2.6, 1.3019999, 1)
+
+[node name="HoodLarge" type="StaticBody3D" unique_id=158897982]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1044745138]
+visibility_range_end = 60.0
+mesh = ExtResource("1_33xkl")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1804813224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6489999, 0)
+shape = SubResource("BoxShape3D_hraf0")

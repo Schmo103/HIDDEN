@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/facade/meshes/roof_parapet.res" id="1_ux12b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sqgk4"]
+size = Vector3(9.075, 1, 0.2)
+
+[node name="RoofParapet" type="StaticBody3D" unique_id=147823971]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=946003975]
+mesh = ExtResource("1_ux12b")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1849644821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_sqgk4")

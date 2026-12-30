@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/diner_table.res" id="1_5y3xu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ob0d6"]
+size = Vector3(1.32, 0.1, 0.77)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h0xnn"]
+size = Vector3(0.9, 0.64, 0.1)
+
+[node name="DinerTable" type="StaticBody3D" unique_id=1705032785]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1361202890]
+visibility_range_end = 42.0
+mesh = ExtResource("1_5y3xu")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=840853224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.69, 0)
+shape = SubResource("BoxShape3D_ob0d6")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=993296067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0)
+shape = SubResource("BoxShape3D_h0xnn")

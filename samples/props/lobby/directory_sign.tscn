@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lobby/meshes/directory_sign.res" id="1_28oy5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7y0ml"]
+size = Vector3(1.2, 2.1, 0.2)
+
+[node name="DirectorySign" type="StaticBody3D" unique_id=380394844]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1091315947]
+visibility_range_end = 53.0
+mesh = ExtResource("1_28oy5")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=971071616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
+shape = SubResource("BoxShape3D_7y0ml")

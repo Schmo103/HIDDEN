@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_concrete_4m.res" id="1_b42th"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2flac"]
+size = Vector3(3.7, 4.2, 0.15)
+
+[node name="WallConcrete4m" type="StaticBody3D" unique_id=1703548374]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1171817783]
+mesh = ExtResource("1_b42th")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1984934204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.85, 2.1, 0.075)
+shape = SubResource("BoxShape3D_2flac")

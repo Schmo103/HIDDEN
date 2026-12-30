@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/sofa.res" id="1_qwfrx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hit3a"]
+size = Vector3(2.2, 0.44, 0.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ae1f1"]
+size = Vector3(2.2, 0.42, 0.26)
+
+[node name="Sofa" type="StaticBody3D" unique_id=1891081621]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1228348592]
+visibility_range_end = 54.0
+mesh = ExtResource("1_qwfrx")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=380600144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
+shape = SubResource("BoxShape3D_hit3a")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1958912818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, -0.32)
+shape = SubResource("BoxShape3D_ae1f1")

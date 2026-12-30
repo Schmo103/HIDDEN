@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/menu_board.res" id="1_3sw7y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q3xgb"]
+size = Vector3(2.4, 1.2, 0.042009998)
+
+[node name="MenuBoard" type="StaticBody3D" unique_id=1311928225]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=546668949]
+visibility_range_end = 56.0
+mesh = ExtResource("1_3sw7y")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1417487790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0.021004999)
+shape = SubResource("BoxShape3D_q3xgb")

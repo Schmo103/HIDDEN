@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lobby/meshes/security_gate.res" id="1_qfn5o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v0rjk"]
+size = Vector3(0.14, 2.15, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a2nqs"]
+size = Vector3(0.14, 2.15, 0.5)
+
+[node name="SecurityGate" type="StaticBody3D" unique_id=1557247277]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1745526167]
+visibility_range_end = 55.0
+mesh = ExtResource("1_qfn5o")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=432284274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52, 1.075, 0)
+shape = SubResource("BoxShape3D_v0rjk")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=2143319003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52, 1.075, 0)
+shape = SubResource("BoxShape3D_a2nqs")

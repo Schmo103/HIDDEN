@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/meeting_table.res" id="1_1lsw3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l6lhu"]
+size = Vector3(3.2, 0.11, 1.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8brev"]
+size = Vector3(0.16, 0.64, 0.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rmvoy"]
+size = Vector3(0.16, 0.64, 0.9)
+
+[node name="MeetingTable" type="StaticBody3D" unique_id=1732466994]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=810535157]
+visibility_range_end = 60.0
+mesh = ExtResource("1_1lsw3")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=132525067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.695, 0)
+shape = SubResource("BoxShape3D_l6lhu")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=406401414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0.32, 0)
+shape = SubResource("BoxShape3D_8brev")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1539769510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0.32, 0)
+shape = SubResource("BoxShape3D_rmvoy")

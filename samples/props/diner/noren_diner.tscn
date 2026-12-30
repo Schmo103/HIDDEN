@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/noren_diner.res" id="1_ha5rr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nmm7u"]
+size = Vector3(0.02, 0.02, 0.02)
+
+[node name="NorenDiner" type="StaticBody3D" unique_id=957577305]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=785610888]
+visibility_range_end = 49.0
+mesh = ExtResource("1_ha5rr")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=258695975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.01, 0)
+shape = SubResource("BoxShape3D_nmm7u")

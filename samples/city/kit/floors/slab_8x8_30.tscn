@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/slab_8x8_30.res" id="1_mkata"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6r6nj"]
+size = Vector3(8, 0.3, 8)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_rryut"]
+size = Vector3(7.96, 0.26, 7.96)
+
+[node name="Slab8x830" type="StaticBody3D" unique_id=1084357238]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=817822767]
+mesh = ExtResource("1_mkata")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1365375307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, -0.15, -4)
+shape = SubResource("BoxShape3D_6r6nj")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=671167638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, -0.15, -4)
+occluder = SubResource("BoxOccluder3D_rryut")

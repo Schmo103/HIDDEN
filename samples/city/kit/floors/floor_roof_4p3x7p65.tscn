@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_roof_4p3x7p65.res" id="1_tcmq8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1cte"]
+size = Vector3(4.3, 0.05, 7.65)
+
+[node name="FloorRoof4p3x7p65" type="StaticBody3D" unique_id=513935740]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1212915442]
+mesh = ExtResource("1_tcmq8")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=643417839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.15, 0.025, -3.825)
+shape = SubResource("BoxShape3D_y1cte")

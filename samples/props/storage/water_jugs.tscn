@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/water_jugs.res" id="1_nvnct"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_btoog"]
+size = Vector3(0.58, 0.36, 0.3)
+
+[node name="WaterJugs" type="StaticBody3D" unique_id=382194282]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1008345993]
+visibility_range_end = 29.0
+mesh = ExtResource("1_nvnct")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1180594816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -0.01)
+shape = SubResource("BoxShape3D_btoog")

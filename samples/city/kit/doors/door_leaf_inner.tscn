@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/doors/meshes/door_leaf_inner.res" id="1_5ulkc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eqat2"]
+size = Vector3(0.915, 2.055, 0.04)
+
+[node name="DoorLeafInner" type="StaticBody3D" unique_id=491676040]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1553684340]
+visibility_range_end = 85.0
+mesh = ExtResource("1_5ulkc")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1348838177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.435, 1.0275, 0)
+shape = SubResource("BoxShape3D_eqat2")

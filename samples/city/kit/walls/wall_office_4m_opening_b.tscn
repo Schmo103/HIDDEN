@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_office_4m_opening_b.res" id="1_n27hi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cb7n7"]
+size = Vector3(0.55, 4.2, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2s0om"]
+size = Vector3(2.6, 1.45, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j4eaf"]
+size = Vector3(0.55, 4.2, 0.15)
+
+[node name="WallOffice4mOpeningB" type="StaticBody3D" unique_id=1547436662]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=268783562]
+visibility_range_end = 85.0
+mesh = ExtResource("1_n27hi")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=908841112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.275, 2.1, 0.075)
+shape = SubResource("BoxShape3D_cb7n7")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=322793170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.85, 3.475, 0.075)
+shape = SubResource("BoxShape3D_2s0om")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=769040423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.425, 2.1, 0.075)
+shape = SubResource("BoxShape3D_j4eaf")

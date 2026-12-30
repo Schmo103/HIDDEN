@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/tools/meshes/fire_extinguisher.res" id="1_mgwm5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_texmv"]
+size = Vector3(0.18998244, 0.5761732, 0.17409948)
+
+[node name="FireExtinguisher" type="StaticBody3D" unique_id=1650450515]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2106393463]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("1_mgwm5")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1681379531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014991224, 0.2880866, 0.008265115)
+shape = SubResource("BoxShape3D_texmv")

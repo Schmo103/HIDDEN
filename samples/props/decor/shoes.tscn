@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/shoes.res" id="1_0h5mr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2ste0"]
+size = Vector3(0.5627848, 0.12496867, 0.3090604)
+
+[node name="Shoes" type="StaticBody3D" unique_id=1189017781]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1052358295]
+cast_shadow = 0
+visibility_range_end = 27.0
+mesh = ExtResource("1_0h5mr")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1042284076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1675492, 0.062496312, 0.00043988228)
+shape = SubResource("BoxShape3D_2ste0")

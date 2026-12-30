@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/nightstand.res" id="1_8qers"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nrrim"]
+size = Vector3(0.5, 0.545, 0.459)
+
+[node name="Nightstand" type="StaticBody3D" unique_id=1183436380]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1471345885]
+visibility_range_end = 30.0
+mesh = ExtResource("1_8qers")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1739792210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2725, 0.014499992)
+shape = SubResource("BoxShape3D_nrrim")

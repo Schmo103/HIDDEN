@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lighting/meshes/pendant_lamp.res" id="1_7st4t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_prpqq"]
+size = Vector3(0.48, 1.02, 0.4751143)
+
+[node name="PendantLamp" type="StaticBody3D" unique_id=855459292]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=579347039]
+visibility_range_end = 35.0
+mesh = ExtResource("1_7st4t")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1229556283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.51, 0)
+shape = SubResource("BoxShape3D_prpqq")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=700221524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.15, 0)
+light_color = Color(1, 0.8156863, 0.6039216, 1)
+light_energy = 1.1
+distance_fade_enabled = true
+distance_fade_begin = 26.0
+distance_fade_length = 8.0
+omni_range = 5.5
+omni_attenuation = 0.8

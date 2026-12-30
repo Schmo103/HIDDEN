@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/umbrella_stand.res" id="1_jdgwa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f64uo"]
+size = Vector3(0.254, 0.86889124, 0.25014117)
+
+[node name="UmbrellaStand" type="StaticBody3D" unique_id=468093845]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2046679228]
+visibility_range_end = 31.0
+mesh = ExtResource("1_jdgwa")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1963283977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43444562, 0)
+shape = SubResource("BoxShape3D_f64uo")

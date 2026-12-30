@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/whiteboard.res" id="1_fsus6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m3tg4"]
+size = Vector3(2, 1.26, 0.0975)
+
+[node name="Whiteboard" type="StaticBody3D" unique_id=236687678]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=24457932]
+visibility_range_end = 51.0
+mesh = ExtResource("1_fsus6")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1577704748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, 0.051249996)
+shape = SubResource("BoxShape3D_m3tg4")

@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_tile_8m_door.res" id="1_50lsh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7xg5t"]
+size = Vector3(3.35, 3.6, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_864f3"]
+size = Vector3(1, 1.5, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iry50"]
+size = Vector3(3.35, 3.6, 0.15)
+
+[node name="WallTile8mDoor" type="StaticBody3D" unique_id=2114410847]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1580132087]
+visibility_range_end = 85.0
+mesh = ExtResource("1_50lsh")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=584722176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.675, 1.8, 0.075)
+shape = SubResource("BoxShape3D_7xg5t")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=272811920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.85, 2.85, 0.075)
+shape = SubResource("BoxShape3D_864f3")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1572476376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.025, 1.8, 0.075)
+shape = SubResource("BoxShape3D_iry50")

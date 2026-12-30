@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/doors/meshes/door_frame_steel.res" id="1_mv2r0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c6yta"]
+size = Vector3(0.04, 2.1, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x1t52"]
+size = Vector3(0.04, 2.1, 0.3)
+
+[node name="DoorFrameSteel" type="StaticBody3D" unique_id=164483056]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=838424464]
+mesh = ExtResource("1_mv2r0")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1037471288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.48, 1.05, 0)
+shape = SubResource("BoxShape3D_c6yta")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1685255083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 1.05, 0)
+shape = SubResource("BoxShape3D_x1t52")

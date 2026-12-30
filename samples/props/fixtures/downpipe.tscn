@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/downpipe.res" id="1_6i1pa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jcb6l"]
+size = Vector3(0.2, 4, 0.13230811)
+
+[node name="Downpipe" type="StaticBody3D" unique_id=1180784121]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=52504544]
+visibility_range_end = 60.0
+mesh = ExtResource("1_6i1pa")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=103893591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.066154055)
+shape = SubResource("BoxShape3D_jcb6l")

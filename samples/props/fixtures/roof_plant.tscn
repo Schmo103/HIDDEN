@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/roof_plant.res" id="1_2s8w8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dqhkx"]
+size = Vector3(3, 1.85, 1.8)
+
+[node name="RoofPlant" type="StaticBody3D" unique_id=50261178]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1737810760]
+visibility_range_end = 60.0
+mesh = ExtResource("1_2s8w8")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2071018737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.925, 0)
+shape = SubResource("BoxShape3D_dqhkx")

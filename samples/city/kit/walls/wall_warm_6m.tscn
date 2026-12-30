@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_warm_6m.res" id="1_thpeh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ld4ax"]
+size = Vector3(5.7, 3.2, 0.15)
+
+[node name="WallWarm6m" type="StaticBody3D" unique_id=841732734]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=61145474]
+visibility_range_end = 85.0
+mesh = ExtResource("1_thpeh")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=509422540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85, 1.6, 0.075)
+shape = SubResource("BoxShape3D_ld4ax")

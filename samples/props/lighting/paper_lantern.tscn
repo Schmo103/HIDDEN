@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/lighting/meshes/paper_lantern.res" id="1_jaisn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wqjfc"]
+size = Vector3(0.47946796, 1.06, 0.47946796)
+
+[node name="PaperLantern" type="StaticBody3D" unique_id=511656935]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=399865301]
+visibility_range_end = 36.0
+mesh = ExtResource("1_jaisn")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1037405788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.53, 0)
+shape = SubResource("BoxShape3D_wqjfc")
+
+[node name="Light" type="OmniLight3D" parent="." unique_id=892736493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9, 0)
+light_color = Color(1, 0.84705883, 0.65882355, 1)
+distance_fade_enabled = true
+distance_fade_begin = 26.0
+distance_fade_length = 8.0
+omni_attenuation = 0.8

@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/toilet.res" id="1_umjo0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yhcnk"]
+size = Vector3(0.42, 0.44, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_atd66"]
+size = Vector3(0.42, 0.36, 0.22)
+
+[node name="Toilet" type="StaticBody3D" unique_id=1917328276]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=860172075]
+visibility_range_end = 34.0
+mesh = ExtResource("1_umjo0")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1082116964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, -0.02)
+shape = SubResource("BoxShape3D_yhcnk")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=454097500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.62, -0.24)
+shape = SubResource("BoxShape3D_atd66")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/wardrobe.res" id="1_1lf4n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oo43r"]
+size = Vector3(1.35, 2.05, 0.69200003)
+
+[node name="Wardrobe" type="StaticBody3D" unique_id=453524378]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=634472101]
+visibility_range_end = 54.0
+mesh = ExtResource("1_1lf4n")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=718017722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.025, 0.020999998)
+shape = SubResource("BoxShape3D_oo43r")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/decor/meshes/noticeboard.res" id="1_64boo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vcds2"]
+size = Vector3(1.4, 1.06, 0.024)
+
+[node name="Noticeboard" type="StaticBody3D" unique_id=478202120]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=739795669]
+visibility_range_end = 43.0
+mesh = ExtResource("1_64boo")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=668251739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.012)
+shape = SubResource("BoxShape3D_vcds2")

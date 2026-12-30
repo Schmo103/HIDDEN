@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_tatami_5x4.res" id="1_hlpou"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pjkxh"]
+size = Vector3(5, 0.05, 4)
+
+[node name="FloorTatami5x4" type="StaticBody3D" unique_id=201127064]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=919268337]
+visibility_range_end = 85.0
+mesh = ExtResource("1_hlpou")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=526690723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.025, -2)
+shape = SubResource("BoxShape3D_pjkxh")

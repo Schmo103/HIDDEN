@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_tile_3m.res" id="1_jgtio"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v4l8b"]
+size = Vector3(2.7, 3.2, 0.15)
+
+[node name="WallTile3m" type="StaticBody3D" unique_id=147342081]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1398936855]
+visibility_range_end = 85.0
+mesh = ExtResource("1_jgtio")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=681450899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 1.6, 0.075)
+shape = SubResource("BoxShape3D_v4l8b")

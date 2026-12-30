@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/office_chair.res" id="1_0wgar"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_slkgc"]
+size = Vector3(0.56, 0.5, 0.56)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vsim2"]
+size = Vector3(0.46, 0.58, 0.12)
+
+[node name="OfficeChair" type="StaticBody3D" unique_id=566600774]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=105114074]
+visibility_range_end = 39.0
+mesh = ExtResource("1_0wgar")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=938472263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.02)
+shape = SubResource("BoxShape3D_slkgc")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=450188736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.79, -0.27)
+shape = SubResource("BoxShape3D_vsim2")

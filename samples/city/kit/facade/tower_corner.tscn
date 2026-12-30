@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/facade/meshes/tower_corner.res" id="1_dqh0j"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d8r0n"]
+size = Vector3(0.85, 4, 0.85)
+
+[node name="TowerCorner" type="StaticBody3D" unique_id=1583947282]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=808756578]
+mesh = ExtResource("1_dqh0j")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=370903860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_d8r0n")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/ac_outdoor_unit.res" id="1_3achx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a5tbp"]
+size = Vector3(0.9899199, 0.73, 0.36877948)
+
+[node name="AcOutdoorUnit" type="StaticBody3D" unique_id=1615295611]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1275109623]
+visibility_range_end = 36.0
+mesh = ExtResource("1_3achx")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1619501559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06495994, 0.365, -0.004389748)
+shape = SubResource("BoxShape3D_a5tbp")

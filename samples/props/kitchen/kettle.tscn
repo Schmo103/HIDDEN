@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/kitchen/meshes/kettle.res" id="1_50gxv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8tf3u"]
+size = Vector3(0.27662566, 0.21660195, 0.2)
+
+[node name="Kettle" type="StaticBody3D" unique_id=1137919329]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=233757413]
+cast_shadow = 0
+visibility_range_end = 24.0
+mesh = ExtResource("1_50gxv")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=143316128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.038312837, 0.10830098, 0)
+shape = SubResource("BoxShape3D_8tf3u")

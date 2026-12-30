@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/outer_concrete_8m_door_b.res" id="1_jm8ru"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y5htv"]
+size = Vector3(6.5, 4.3, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b3tlh"]
+size = Vector3(1, 2.15, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ajv0e"]
+size = Vector3(0.5, 4.3, 0.15)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_sl8pd"]
+size = Vector3(6.46, 4.26, 0.11)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_ojjre"]
+size = Vector3(0.96, 2.11, 0.11)
+
+[node name="OuterConcrete8mDoorB" type="StaticBody3D" unique_id=1517658435]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=933218789]
+mesh = ExtResource("1_jm8ru")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2087126780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 2.15, 0.075)
+shape = SubResource("BoxShape3D_y5htv")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1849324041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3.225, 0.075)
+shape = SubResource("BoxShape3D_b3tlh")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1367524466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.75, 2.15, 0.075)
+shape = SubResource("BoxShape3D_ajv0e")
+
+[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=9816544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 2.15, 0.075)
+occluder = SubResource("BoxOccluder3D_sl8pd")
+
+[node name="Occluder5" type="OccluderInstance3D" parent="." unique_id=1487247881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3.225, 0.075)
+occluder = SubResource("BoxOccluder3D_ojjre")

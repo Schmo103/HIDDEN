@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/toilet_roll.res" id="1_t8dgv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x02hg"]
+size = Vector3(0.16, 0.21, 0.12500001)
+
+[node name="ToiletRoll" type="StaticBody3D" unique_id=2104006382]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=403692989]
+cast_shadow = 0
+visibility_range_end = 22.0
+mesh = ExtResource("1_t8dgv")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=100371964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.015000001, 0.05250001)
+shape = SubResource("BoxShape3D_x02hg")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_check_12x4.res" id="1_wl0hp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gtju3"]
+size = Vector3(12, 0.05, 4)
+
+[node name="FloorCheck12x4" type="StaticBody3D" unique_id=1981032002]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=968020273]
+visibility_range_end = 85.0
+mesh = ExtResource("1_wl0hp")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=963567510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.025, -2)
+shape = SubResource("BoxShape3D_gtju3")

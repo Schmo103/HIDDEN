@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/stool.res" id="1_jigbi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nuhd4"]
+size = Vector3(0.35, 0.4820043, 0.35)
+
+[node name="Stool" type="StaticBody3D" unique_id=939312574]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1561371255]
+cast_shadow = 0
+visibility_range_end = 28.0
+mesh = ExtResource("1_jigbi")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=637201124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23899782, 0)
+shape = SubResource("BoxShape3D_nuhd4")

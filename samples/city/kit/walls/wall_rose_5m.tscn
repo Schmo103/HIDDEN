@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_rose_5m.res" id="1_qo5tw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nf5tm"]
+size = Vector3(4.7, 3.2, 0.15)
+
+[node name="WallRose5m" type="StaticBody3D" unique_id=1421538757]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1789276271]
+visibility_range_end = 85.0
+mesh = ExtResource("1_qo5tw")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=779565028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.35, 1.6, 0.075)
+shape = SubResource("BoxShape3D_nf5tm")

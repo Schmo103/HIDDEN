@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/facade/meshes/riser_louvre.res" id="1_mypn2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bidyu"]
+size = Vector3(2.6, 2.5, 0.107961975)
+
+[node name="RiserLouvre" type="StaticBody3D" unique_id=1397571924]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1372692167]
+mesh = ExtResource("1_mypn2")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=359375199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0.050000004)
+shape = SubResource("BoxShape3D_bidyu")

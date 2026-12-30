@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/outer_concrete_8m_door.res" id="1_hv8na"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w7hy5"]
+size = Vector3(2.5, 4.3, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_moaxp"]
+size = Vector3(1, 2.15, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m23rk"]
+size = Vector3(4.5, 4.3, 0.15)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_qtwy0"]
+size = Vector3(2.46, 4.26, 0.11)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_b448b"]
+size = Vector3(0.96, 2.11, 0.11)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_2xfla"]
+size = Vector3(4.46, 4.26, 0.11)
+
+[node name="OuterConcrete8mDoor" type="StaticBody3D" unique_id=957154977]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1113715001]
+mesh = ExtResource("1_hv8na")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1328490249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 2.15, 0.075)
+shape = SubResource("BoxShape3D_w7hy5")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1080531212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.225, 0.075)
+shape = SubResource("BoxShape3D_moaxp")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=2026159456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 2.15, 0.075)
+shape = SubResource("BoxShape3D_m23rk")
+
+[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=1550705959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 2.15, 0.075)
+occluder = SubResource("BoxOccluder3D_qtwy0")
+
+[node name="Occluder5" type="OccluderInstance3D" parent="." unique_id=1839555629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.225, 0.075)
+occluder = SubResource("BoxOccluder3D_b448b")
+
+[node name="Occluder6" type="OccluderInstance3D" parent="." unique_id=1821533393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 2.15, 0.075)
+occluder = SubResource("BoxOccluder3D_2xfla")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/partition_panel.res" id="1_gqtq8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4nwry"]
+size = Vector3(1.64, 1.4, 0.1)
+
+[node name="PartitionPanel" type="StaticBody3D" unique_id=64461610]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1005392942]
+visibility_range_end = 49.0
+mesh = ExtResource("1_gqtq8")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=387295438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("BoxShape3D_4nwry")

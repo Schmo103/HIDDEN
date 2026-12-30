@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/coffee_machine.res" id="1_lr8jc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ye6ph"]
+size = Vector3(0.28, 0.36, 0.37)
+
+[node name="CoffeeMachine" type="StaticBody3D" unique_id=1483625324]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=941659431]
+cast_shadow = 0
+visibility_range_end = 26.0
+mesh = ExtResource("1_lr8jc")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=677070614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -0.004999995)
+shape = SubResource("BoxShape3D_ye6ph")

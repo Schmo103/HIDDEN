@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/props/bathroom/meshes/mirror_cabinet.res" id="1_2cyfh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pr6jk"]
+size = Vector3(0.66, 0.79999995, 0.18499999)
+
+[node name="MirrorCabinet" type="StaticBody3D" unique_id=1035305011]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=677520792]
+visibility_range_end = 33.0
+mesh = ExtResource("1_2cyfh")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1050317985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36999997, -0.042499997)
+shape = SubResource("BoxShape3D_pr6jk")
