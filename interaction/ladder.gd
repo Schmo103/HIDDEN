@@ -1,0 +1,25 @@
+class_name Ladder
+extends Area3D
+## The space in front of a ladder's rungs. A Player inside it climbs instead of falling.
+## The wall with the rungs is on the -Z side. Let the area reach a little above the top edge,
+## so that climbers are lifted over it.
+
+
+func _ready() -> void:
+	body_entered.connect(_on_body_entered)
+	body_exited.connect(_on_body_exited)
+
+
+## Direction from the climber to the rungs.
+func into_wall() -> Vector3:
+	return -global_basis.z.normalized()
+
+
+func _on_body_entered(body: Node3D) -> void:
+	if body is Player:
+		body.ladder = self
+
+
+func _on_body_exited(body: Node3D) -> void:
+	if body is Player and body.ladder == self:
+		body.ladder = null

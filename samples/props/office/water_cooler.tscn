@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/water_cooler.res" id="1_6kwn4"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tcomw"]
 size = Vector3(0.32, 1.315, 0.385)
 
-[node name="WaterCooler" type="StaticBody3D" unique_id=1340142286]
+[node name="WaterCooler" type="RigidBody3D" unique_id=1340142286]
+collision_layer = 4
+collision_mask = 7
+mass = 18.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=891120708]
 visibility_range_end = 38.0

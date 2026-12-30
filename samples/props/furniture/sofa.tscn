@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/sofa.res" id="1_qwfrx"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hit3a"]
 size = Vector3(2.2, 0.44, 0.9)
@@ -8,7 +9,12 @@ size = Vector3(2.2, 0.44, 0.9)
 [sub_resource type="BoxShape3D" id="BoxShape3D_ae1f1"]
 size = Vector3(2.2, 0.42, 0.26)
 
-[node name="Sofa" type="StaticBody3D" unique_id=1891081621]
+[node name="Sofa" type="RigidBody3D" unique_id=1891081621]
+collision_layer = 4
+collision_mask = 7
+mass = 55.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1228348592]
 visibility_range_end = 54.0

@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/shoe_cabinet.res" id="1_qbxa8"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_iq4ob"]
 size = Vector3(0.94, 1.005, 0.426)
 
-[node name="ShoeCabinet" type="StaticBody3D" unique_id=440263663]
+[node name="ShoeCabinet" type="RigidBody3D" unique_id=440263663]
+collision_layer = 4
+collision_mask = 7
+mass = 30.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=612718578]
 visibility_range_end = 38.0

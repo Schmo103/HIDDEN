@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/shop/meshes/cable_reel.res" id="1_kmna4"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rqim1"]
 size = Vector3(0.5, 0.3, 0.49635443)
 
-[node name="CableReel" type="StaticBody3D" unique_id=1690414800]
+[node name="CableReel" type="RigidBody3D" unique_id=1690414800]
+collision_layer = 4
+collision_mask = 7
+mass = 12.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1689278766]
 visibility_range_end = 29.0

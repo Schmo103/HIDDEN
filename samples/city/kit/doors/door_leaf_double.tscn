@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/doors/meshes/door_leaf_double.res" id="1_akqo7"]
+[ext_resource type="Script" path="res://interaction/interactable.gd" id="2_use"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ypyq0"]
 size = Vector3(0.955, 2.45, 0.04)
 
-[node name="DoorLeafDouble" type="StaticBody3D" unique_id=864384074]
+[node name="DoorLeafDouble" type="AnimatableBody3D" unique_id=864384074]
+sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=564651867]
 mesh = ExtResource("1_akqo7")
@@ -13,3 +15,6 @@ mesh = ExtResource("1_akqo7")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=263166961]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.455, 1.225, 0)
 shape = SubResource("BoxShape3D_ypyq0")
+
+[node name="Interactable" type="Node" parent="."]
+script = ExtResource("2_use")

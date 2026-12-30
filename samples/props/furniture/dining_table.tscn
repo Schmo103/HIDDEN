@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/furniture/meshes/dining_table.res" id="1_tpot0"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7ary1"]
 size = Vector3(1.8, 0.13, 0.95)
@@ -17,7 +18,12 @@ size = Vector3(0.08, 0.61, 0.08)
 [sub_resource type="BoxShape3D" id="BoxShape3D_5d71x"]
 size = Vector3(0.08, 0.61, 0.08)
 
-[node name="DiningTable" type="StaticBody3D" unique_id=1042295378]
+[node name="DiningTable" type="RigidBody3D" unique_id=1042295378]
+collision_layer = 4
+collision_mask = 7
+mass = 30.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1342490077]
 visibility_range_end = 48.0

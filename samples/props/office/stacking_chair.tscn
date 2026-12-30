@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/office/meshes/stacking_chair.res" id="1_fdvva"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wn31p"]
 size = Vector3(0.44, 0.46, 0.46)
@@ -8,7 +9,12 @@ size = Vector3(0.44, 0.46, 0.46)
 [sub_resource type="BoxShape3D" id="BoxShape3D_lplla"]
 size = Vector3(0.42, 0.4, 0.06)
 
-[node name="StackingChair" type="StaticBody3D" unique_id=1558246499]
+[node name="StackingChair" type="RigidBody3D" unique_id=1558246499]
+collision_layer = 4
+collision_mask = 7
+mass = 4.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1230777412]
 visibility_range_end = 33.0

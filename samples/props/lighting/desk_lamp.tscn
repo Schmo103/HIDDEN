@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/lighting/meshes/desk_lamp.res" id="1_b1up8"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ch8ly"]
 size = Vector3(0.16, 0.47220317, 0.28034145)
 
-[node name="DeskLamp" type="StaticBody3D" unique_id=1823569902]
+[node name="DeskLamp" type="RigidBody3D" unique_id=1823569902]
+collision_layer = 4
+collision_mask = 7
+mass = 1.5
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1320322114]
 cast_shadow = 0

@@ -180,14 +180,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -4)
 
 [node name="LobbyDoor" parent="Exterior/Base" unique_id=652150573 instance=ExtResource("10_ictog")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -4)
-open_angle = 80.0
+openness = 0.84
 
 [node name="CurtainWallDoor2" parent="Exterior/Base" unique_id=879019571 instance=ExtResource("9_3tk26")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -4)
 
 [node name="LobbyDoor2" parent="Exterior/Base" unique_id=428359172 instance=ExtResource("10_ictog")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -4)
-open_angle = 80.0
+openness = 0.84
 
 [node name="CurtainWall3" parent="Exterior/Base" unique_id=717552875 instance=ExtResource("8_qae20")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, -4)
@@ -3418,7 +3418,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.1
 
 [node name="LobbyDoor" parent="Exterior/Stairs" unique_id=1999253793 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="WallConcrete8mI" parent="Exterior/Stairs" unique_id=1596552557 instance=ExtResource("52_pjhpv")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 3.7, -12.15)
@@ -3476,7 +3476,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.1
 
 [node name="Floor1Door" parent="Exterior/Stairs" unique_id=564485303 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 8.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="WallConcrete8mI3" parent="Exterior/Stairs" unique_id=1111739358 instance=ExtResource("52_pjhpv")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 11.7, -12.15)
@@ -3540,7 +3540,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.1
 
 [node name="Floor3Door" parent="Exterior/Stairs" unique_id=1309587920 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 16.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="WallConcrete8mI5" parent="Exterior/Stairs" unique_id=672248589 instance=ExtResource("52_pjhpv")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 19.7, -12.15)
@@ -3571,7 +3571,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.1
 
 [node name="Floor4Door" parent="Exterior/Stairs" unique_id=1138958359 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 20.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="WallConcrete8mI6" parent="Exterior/Stairs" unique_id=1234380431 instance=ExtResource("52_pjhpv")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 23.7, -12.15)
@@ -3668,7 +3668,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.1
 
 [node name="Floor7Door" parent="Exterior/Stairs" unique_id=2046502194 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 32.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="WallConcrete8mI9" parent="Exterior/Stairs" unique_id=362940706 instance=ExtResource("52_pjhpv")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 35.7, -12.15)
@@ -3732,7 +3732,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.1
 
 [node name="Floor9Door" parent="Exterior/Stairs" unique_id=781593097 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 40.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="WallConcrete8mI11" parent="Exterior/Stairs" unique_id=1299527745 instance=ExtResource("52_pjhpv")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 43.7, -12.15)
@@ -3895,7 +3895,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.1
 
 [node name="Floor14Door" parent="Exterior/Stairs" unique_id=1985355901 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 60.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="WallConcrete8mK" parent="Exterior/Stairs" unique_id=2023245254 instance=ExtResource("59_weynw")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 63.7, -12.15)
@@ -3914,7 +3914,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.15, 64, -12.15)
 
 [node name="RoofDoor" parent="Exterior/Stairs" unique_id=1196552164 instance=ExtResource("14_mbesk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 64.05, -12)
-open_angle = 95.0
+openness = 1.0
 
 [node name="RailingBars1p85m" parent="Exterior/Stairs" unique_id=1067458977 instance=ExtResource("63_n8n0a")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.15, 64, -14.18)

@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/storage/meshes/tyre_stack.res" id="1_g7mc2"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7rydf"]
 size = Vector3(0.645, 0.54, 0.63547957)
 
-[node name="TyreStack" type="StaticBody3D" unique_id=31794689]
+[node name="TyreStack" type="RigidBody3D" unique_id=31794689]
+collision_layer = 4
+collision_mask = 7
+mass = 30.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1711732600]
 visibility_range_end = 33.0

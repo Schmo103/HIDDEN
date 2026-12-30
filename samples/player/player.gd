@@ -1,12 +1,14 @@
 class_name Player
 extends CharacterBody3D
-## First-person character: walk, sprint, crouch, jump and a torch.
+## First-person character: walk, sprint, crouch, crawl, jump, climb ladders and a torch.
 ## The keys are actions in Project Settings > Input Map.
 
 @export_group("Movement")
 @export var walk_speed := 3.4
 @export var sprint_speed := 6.5
 @export var crouch_speed := 1.7
+@export var crawl_speed := 1.3
+@export var climb_speed := 2.2
 @export var ground_acceleration := 12.0
 @export var air_acceleration := 3.0
 @export var jump_height := 1.0
@@ -14,6 +16,8 @@ extends CharacterBody3D
 @export_group("Body")
 @export var standing_height := 1.8
 @export var crouching_height := 1.1
+## Low enough for a vent.
+@export var crawling_height := 0.72
 ## How far the eyes sit below the top of the head.
 @export var eye_offset := 0.15
 
@@ -29,22 +33,31 @@ extends CharacterBody3D
 @onready var capsule: CapsuleShape3D = $Shape.shape
 @onready var shape: CollisionShape3D = $Shape
 @onready var headroom: ShapeCast3D = $Headroom
+@onready var pusher: BodyPusher = $BodyPusher
 @onready var spawn_point := global_transform
+
+## Looking further down than this turns climbing up into climbing down.
+const LOOK_DOWN_PITCH := -0.6
+
+## The ladder within reach. Ladders set this themselves.
+var ladder: Ladder
 
 var _distance_walked := 0.0
 
 
 func _physics_process(delta: float) -> void:
 	_update_height(delta)
-	_apply_gravity_and_jump(delta)
-
 	var input := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
-	var target := basis * Vector3(input.x, 0.0, input.y) * _current_speed()
-	var acceleration := ground_acceleration if is_on_floor() else air_acceleration
-	var weight := 1.0 - exp(-acceleration * delta)
-	velocity.x = lerpf(velocity.x, target.x, weight)
-	velocity.z = lerpf(velocity.z, target.z, weight)
+	var direction := basis * Vector3(input.x, 0.0, input.y)
+	if _is_climbing(direction):
+		_climb(direction)
+	else:
+		_walk(direction, delta)
+
+	var velocity_before := velocity
 	move_and_slide()
+	if pusher.push(velocity_before, direction * _current_speed()):
+		velocity = velocity_before
 
 	_bob_head(delta)
 	if global_position.y < -50.0:
@@ -85,7 +98,40 @@ func is_crouching() -> bool:
 	return capsule.height < standing_height - 0.05
 
 
+func is_crawling() -> bool:
+	return capsule.height < crouching_height - 0.05
+
+
+func _walk(direction: Vector3, delta: float) -> void:
+	_apply_gravity_and_jump(delta)
+	var target := direction * _current_speed()
+	var acceleration := ground_acceleration if is_on_floor() else air_acceleration
+	var weight := 1.0 - exp(-acceleration * delta)
+	velocity.x = lerpf(velocity.x, target.x, weight)
+	velocity.z = lerpf(velocity.z, target.z, weight)
+
+
+## Standing at the foot of a ladder, only walking into it starts a climb.
+func _is_climbing(direction: Vector3) -> bool:
+	if ladder == null:
+		return false
+	return not is_on_floor() or direction.dot(ladder.into_wall()) > 0.3
+
+
+func _climb(direction: Vector3) -> void:
+	if Input.is_action_just_pressed("jump"):
+		velocity = -ladder.into_wall() * walk_speed
+		ladder = null
+		return
+	var towards_rungs := direction.dot(ladder.into_wall())
+	var is_looking_down := head.rotation.x < LOOK_DOWN_PITCH
+	velocity = direction * crawl_speed
+	velocity.y = climb_speed * (-absf(towards_rungs) if is_looking_down else towards_rungs)
+
+
 func _current_speed() -> float:
+	if is_crawling():
+		return crawl_speed
 	if is_crouching():
 		return crouch_speed
 	return sprint_speed if Input.is_action_pressed("sprint") else walk_speed
@@ -99,12 +145,21 @@ func _apply_gravity_and_jump(delta: float) -> void:
 
 
 func _update_height(delta: float) -> void:
-	var wants_to_crouch := Input.is_action_pressed("crouch")
-	if not wants_to_crouch and is_crouching() and headroom.is_colliding():
-		return
-	var target := crouching_height if wants_to_crouch else standing_height
+	var wanted := standing_height
+	if Input.is_action_pressed("crawl"):
+		wanted = crawling_height
+	elif Input.is_action_pressed("crouch"):
+		wanted = crouching_height
+	var target := clampf(_free_height(), crawling_height, wanted)
 	capsule.height = move_toward(capsule.height, target, 5.0 * delta)
 	shape.position.y = capsule.height / 2.0
+
+
+## How tall the character can be here before the head touches something.
+func _free_height() -> float:
+	var ball: SphereShape3D = headroom.shape
+	var reach := headroom.target_position.y * headroom.get_closest_collision_safe_fraction()
+	return headroom.position.y + reach + ball.radius
 
 
 func _bob_head(delta: float) -> void:

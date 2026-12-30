@@ -1,11 +1,17 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/diner/meshes/dish_stack.res" id="1_61rxm"]
+[ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uor01"]
 size = Vector3(0.45, 0.15, 0.22)
 
-[node name="DishStack" type="StaticBody3D" unique_id=1944136607]
+[node name="DishStack" type="RigidBody3D" unique_id=1944136607]
+collision_layer = 4
+collision_mask = 7
+mass = 2.0
+freeze = true
+script = ExtResource("loose")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1275949411]
 cast_shadow = 0

@@ -183,6 +183,7 @@ light_color = Color(1, 0.22, 0.05, 1)
 omni_range = 3.0
 
 [node name="Collision" type="AnimatableBody3D" parent="." unique_id=2072974766]
+collision_layer = 2
 sync_to_physics = false
 
 [node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1796311770]
