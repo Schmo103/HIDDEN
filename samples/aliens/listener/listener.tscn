@@ -1,178 +1,190 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://samples/aliens/listener/listener.gd" id="1_pu231"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/hood.res" id="2_o1y0s"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/eyes.res" id="3_j3ddo"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/mask.res" id="4_rv8sm"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/cloak.res" id="5_l2mv7"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/hips.res" id="6_xvh02"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/underneath.res" id="7_lw3f1"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/tentacles.res" id="8_22jmc"]
-[ext_resource type="Script" path="res://samples/aliens/listener/spider_leg.gd" id="9_eg87d"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/thigh.res" id="10_xkgmk"]
-[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/shin.res" id="11_70ekm"]
+[ext_resource type="Script" path="res://samples/aliens/listener/listener.gd" id="1_j3ddo"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/hood.res" id="2_rv8sm"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/eyes.res" id="3_l2mv7"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/skull.res" id="4_xvh02"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/jaw_left.res" id="5_lw3f1"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/jaw_right.res" id="6_22jmc"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/cloak.res" id="7_eg87d"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/hips.res" id="8_xkgmk"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/underneath.res" id="9_70ekm"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/tentacles.res" id="10_kcsw7"]
+[ext_resource type="Script" path="res://samples/aliens/listener/spider_leg.gd" id="11_q06o7"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/thigh.res" id="12_sukul"]
+[ext_resource type="ArrayMesh" path="res://samples/aliens/listener/shin.res" id="13_k5v23"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kcsw7"]
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gga57"]
 radius = 0.4
 height = 3.5
 
-[node name="Listener" type="Node3D" unique_id=1300634014]
-script = ExtResource("1_pu231")
+[node name="Listener" type="Node3D" unique_id=490128548]
+script = ExtResource("1_j3ddo")
 
-[node name="Body" type="Node3D" parent="." unique_id=1807857777]
+[node name="Body" type="Node3D" parent="." unique_id=1462789723]
 
-[node name="Head" type="Node3D" parent="Body" unique_id=491961585]
+[node name="Head" type="Node3D" parent="Body" unique_id=1296977939]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.64, 0)
 
-[node name="Hood" type="MeshInstance3D" parent="Body/Head" unique_id=1452649722]
-mesh = ExtResource("2_o1y0s")
+[node name="Hood" type="MeshInstance3D" parent="Body/Head" unique_id=2083732504]
+mesh = ExtResource("2_rv8sm")
 
-[node name="Eyes" type="MeshInstance3D" parent="Body/Head" unique_id=690245915]
-mesh = ExtResource("3_j3ddo")
+[node name="Eyes" type="MeshInstance3D" parent="Body/Head" unique_id=1446450003]
+mesh = ExtResource("3_l2mv7")
 
-[node name="Mask" type="MeshInstance3D" parent="Body/Head" unique_id=655553399]
+[node name="Skull" type="MeshInstance3D" parent="Body/Head" unique_id=1341417579]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.2)
-mesh = ExtResource("4_rv8sm")
+visible = false
+mesh = ExtResource("4_xvh02")
 
-[node name="EyeGlow" type="OmniLight3D" parent="Body/Head" unique_id=1267315008]
+[node name="JawLeft" type="MeshInstance3D" parent="Body/Head/Skull" unique_id=1539038141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.098, 0.28, 0.072)
+mesh = ExtResource("5_lw3f1")
+
+[node name="JawRight" type="MeshInstance3D" parent="Body/Head/Skull" unique_id=383421407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.098, 0.28, 0.072)
+mesh = ExtResource("6_22jmc")
+
+[node name="EyeGlow" type="OmniLight3D" parent="Body/Head" unique_id=1509809249]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03, 0.3, 0.75)
 light_color = Color(1, 0.22, 0.05, 1)
 light_energy = 0.12
 omni_range = 1.8
 
-[node name="Cloak" type="MeshInstance3D" parent="Body" unique_id=371301081]
-mesh = ExtResource("5_l2mv7")
+[node name="Cloak" type="MeshInstance3D" parent="Body" unique_id=1975124041]
+mesh = ExtResource("7_eg87d")
 blend_shapes/open = 0.0
 
-[node name="Hips" type="MeshInstance3D" parent="Body" unique_id=700691546]
-mesh = ExtResource("6_xvh02")
+[node name="Hips" type="MeshInstance3D" parent="Body" unique_id=1060555188]
+mesh = ExtResource("8_xkgmk")
 
-[node name="Underneath" type="MeshInstance3D" parent="Body" unique_id=1104279410]
+[node name="Underneath" type="MeshInstance3D" parent="Body" unique_id=1666050440]
 visible = false
-mesh = ExtResource("7_lw3f1")
+mesh = ExtResource("9_70ekm")
+blend_shapes/breathe = 0.0
 
-[node name="Tentacles" type="MeshInstance3D" parent="Body" unique_id=610299829]
+[node name="Tentacles" type="MeshInstance3D" parent="Body" unique_id=1967777495]
 visible = false
-mesh = ExtResource("8_22jmc")
+mesh = ExtResource("10_kcsw7")
 blend_shapes/reach = 0.0
 blend_shapes/writhe_a = 0.0
 blend_shapes/writhe_b = 0.0
 
-[node name="Legs" type="Node3D" parent="Body" unique_id=217816091]
+[node name="Legs" type="Node3D" parent="Body" unique_id=1871933709]
 
-[node name="Leg1" type="Node3D" parent="Body/Legs" unique_id=1766211908]
+[node name="Leg1" type="Node3D" parent="Body/Legs" unique_id=197576852]
 transform = Transform3D(-0.9238795, 0, -0.38268343, 0, 1, 0, 0.38268343, 0, -0.9238795, 0.038268343, 0.52, 0.09238795)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.6
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg1" unique_id=1426505144]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg1" unique_id=1859735340]
 transform = Transform3D(1, -1.2873185e-08, 6.290769e-09, 1.4328037e-08, 0.8984611, -0.43905306, -4.440892e-16, 0.43905306, 0.8984611, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg1" unique_id=1678898857]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg1" unique_id=1030500509]
 transform = Transform3D(1, 2.4204795e-08, -3.416525e-08, 2.941015e-08, 0.17473698, 0.98461515, 2.980235e-08, -0.98461515, 0.17473698, -3.7252903e-09, 0.22830755, -0.4671998)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="Leg2" type="Node3D" parent="Body/Legs" unique_id=1473474894]
+[node name="Leg2" type="Node3D" parent="Body/Legs" unique_id=762619011]
 transform = Transform3D(-0.38268358, 0, -0.9238795, 0, 1, 0, 0.9238795, 0, -0.38268358, 0.09238795, 0.52, 0.038268343)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.65
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg2" unique_id=1210890973]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg2" unique_id=1656151663]
 transform = Transform3D(1, 5.153363e-08, 8.94975e-09, -4.2984116e-08, 0.90717125, -0.42076156, -2.9802326e-08, 0.42076156, 0.90717125, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg2" unique_id=1441557755]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg2" unique_id=208174126]
 transform = Transform3D(1, -8.001386e-08, 4.956155e-08, -2.941017e-08, 0.23456697, 0.97209996, -8.940698e-08, -0.97209996, 0.23456697, 1.1175871e-08, 0.21879601, -0.471729)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="Leg3" type="Node3D" parent="Body/Legs" unique_id=1673701889]
+[node name="Leg3" type="Node3D" parent="Body/Legs" unique_id=818714432]
 transform = Transform3D(0.3826836, 0, -0.92387944, 0, 1, 0, 0.92387944, 0, 0.3826836, 0.09238795, 0.52, -0.038268343)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.7
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg3" unique_id=1999688001]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg3" unique_id=1439797459]
 transform = Transform3D(1, 0, 0, 0, 0.91767985, -0.39732066, 0, 0.39732066, 0.91767985, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg3" unique_id=710107443]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg3" unique_id=246295412]
 transform = Transform3D(1, -6.2733754e-08, -1.2712199e-09, 1.96068e-08, 0.2931665, 0.9560614, -5.9604645e-08, -0.9560614, 0.2931665, -3.7252903e-09, 0.20660675, -0.4771935)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="Leg4" type="Node3D" parent="Body/Legs" unique_id=1874632513]
+[node name="Leg4" type="Node3D" parent="Body/Legs" unique_id=918672735]
 transform = Transform3D(0.92387956, 0, -0.38268343, 0, 1, 0, 0.38268343, 0, 0.92387956, 0.038268343, 0.52, -0.09238795)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.6
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg4" unique_id=1584155747]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg4" unique_id=232971750]
 transform = Transform3D(1, -1.266158e-08, 3.935777e-08, 2.8656082e-08, 0.8984612, -0.43905288, -2.9802326e-08, 0.43905288, 0.8984612, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg4" unique_id=750833547]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg4" unique_id=1881101683]
 transform = Transform3D(1, -3.191334e-08, -9.271268e-09, 1.4705072e-08, 0.17473698, 0.98461515, -2.9802322e-08, -0.98461515, 0.17473698, -1.8626451e-08, 0.22830749, -0.46719977)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="Leg5" type="Node3D" parent="Body/Legs" unique_id=1046841114]
+[node name="Leg5" type="Node3D" parent="Body/Legs" unique_id=1864780397]
 transform = Transform3D(0.92387956, 0, 0.3826833, 0, 1, 0, -0.3826833, 0, 0.92387956, -0.038268343, 0.52, -0.09238795)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.65
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg5" unique_id=859236244]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg5" unique_id=2070982677]
 transform = Transform3D(1, 0, 0, 0, 0.9071713, -0.4207615, 0, 0.4207615, 0.9071713, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg5" unique_id=1969712145]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg5" unique_id=578906202]
 transform = Transform3D(1, 0, 0, 0, 0.23456697, 0.97209996, 0, -0.97209996, 0.23456697, 0, 0.21879601, -0.47172913)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="Leg6" type="Node3D" parent="Body/Legs" unique_id=1291680546]
+[node name="Leg6" type="Node3D" parent="Body/Legs" unique_id=1112318690]
 transform = Transform3D(0.38268328, 0, 0.9238796, 0, 1, 0, -0.9238796, 0, 0.38268328, -0.09238795, 0.52, -0.038268343)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.7
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg6" unique_id=600689202]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg6" unique_id=32256203]
 transform = Transform3D(1, 2.4989632e-08, 2.1656168e-08, -1.4328039e-08, 0.91767985, -0.39732066, -2.9802326e-08, 0.39732066, 0.91767985, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg6" unique_id=1202451818]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg6" unique_id=2050118958]
 transform = Transform3D(1, 8.622067e-09, 2.8117926e-08, -2.9410165e-08, 0.29316625, 0.9560615, 0, -0.9560615, 0.29316625, 1.4901161e-08, 0.20660675, -0.4771935)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="Leg7" type="Node3D" parent="Body/Legs" unique_id=1938660010]
+[node name="Leg7" type="Node3D" parent="Body/Legs" unique_id=1500106727]
 transform = Transform3D(-0.382683, 0, 0.9238797, 0, 1, 0, -0.9238797, 0, -0.382683, -0.09238795, 0.52, 0.038268343)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.6
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg7" unique_id=2110386975]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg7" unique_id=223287228]
 transform = Transform3D(1, 1.26615785e-08, -3.9357765e-08, -2.8656078e-08, 0.89846116, -0.43905297, 2.9802319e-08, 0.43905297, 0.89846116, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg7" unique_id=1306945564]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg7" unique_id=810134367]
 transform = Transform3D(1, 1.7130084e-09, 9.6525605e-09, -9.803384e-09, 0.17473698, 0.98461515, -3.5527137e-15, -0.98461515, 0.17473698, 1.4901161e-08, 0.22830749, -0.46719986)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="Leg8" type="Node3D" parent="Body/Legs" unique_id=1341785528]
+[node name="Leg8" type="Node3D" parent="Body/Legs" unique_id=2010662359]
 transform = Transform3D(-0.9238795, 0, 0.38268355, 0, 1, 0, -0.38268355, 0, -0.9238795, -0.038268343, 0.52, 0.09238795)
-script = ExtResource("9_eg87d")
+script = ExtResource("11_q06o7")
 stance = 0.65
 
-[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg8" unique_id=1017901900]
+[node name="Thigh" type="MeshInstance3D" parent="Body/Legs/Leg8" unique_id=105360811]
 transform = Transform3D(1, 5.1533625e-08, 8.949745e-09, -4.2984116e-08, 0.90717125, -0.42076162, -2.9802322e-08, 0.42076162, 0.90717125, 0, 0, 0)
-mesh = ExtResource("10_xkgmk")
+mesh = ExtResource("12_sukul")
 
-[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg8" unique_id=245047915]
+[node name="Shin" type="MeshInstance3D" parent="Body/Legs/Leg8" unique_id=151472679]
 transform = Transform3D(1, -5.1043017e-08, 4.2570907e-08, -2.941017e-08, 0.23456697, 0.97209996, -5.9604645e-08, -0.97209996, 0.23456697, 1.1175871e-08, 0.21879601, -0.47172907)
-mesh = ExtResource("11_70ekm")
+mesh = ExtResource("13_k5v23")
 
-[node name="ChestGlow" type="OmniLight3D" parent="Body" unique_id=1417336962]
+[node name="ChestGlow" type="OmniLight3D" parent="Body" unique_id=791263061]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0.75)
 visible = false
 light_color = Color(1, 0.22, 0.05, 1)
 omni_range = 3.0
 
-[node name="Collision" type="AnimatableBody3D" parent="." unique_id=1608022196]
+[node name="Collision" type="AnimatableBody3D" parent="." unique_id=2072974766]
 sync_to_physics = false
 
-[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=420817072]
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1796311770]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.77, 0)
-shape = SubResource("CapsuleShape3D_kcsw7")
+shape = SubResource("CapsuleShape3D_gga57")
