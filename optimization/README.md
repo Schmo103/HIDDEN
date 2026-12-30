@@ -30,7 +30,7 @@ collision or gameplay, so anything hidden can still be walked on, opened or dest
 A building with a `FarModel` that is placed in a map is only that model in the editor. Godot goes through
 every node of a scene on many edits, and the thousands inside a building made each of them freeze.
 Open the building's own scene to work inside it. The game always has everything, and the map's file does
-not change. Turn on Editable Children, save, and reopen the map to load the inside of one building.
+not change. Turn on Editable Children on a building to load its inside.
 
 Other placed scenes drop far details and indoor shadows. The scene that is open shows everything.
 `PlacedScene` tells them apart.
