@@ -7,16 +7,16 @@
 height = 4.0
 radius = 0.35
 
-[node name="ConiferA" type="Node3D" unique_id=1245101955]
+[node name="ConiferA" type="Node3D" unique_id=92115787]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1138312742]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=239917075]
 mesh = ExtResource("1_gyk8c")
 
-[node name="Leaves" type="MeshInstance3D" parent="." unique_id=1840252476]
+[node name="Leaves" type="MeshInstance3D" parent="." unique_id=1231507399]
 mesh = ExtResource("2_eljos")
 
-[node name="Collision" type="StaticBody3D" parent="." unique_id=1459961002]
+[node name="Collision" type="StaticBody3D" parent="." unique_id=807083165]
 
-[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1980010396]
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=145834828]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 shape = SubResource("CylinderShape3D_apnqc")

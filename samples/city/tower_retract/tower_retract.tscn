@@ -1,17 +1,326 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://samples/city/tower_retract/tower_retract_mesh.res" id="1_h73a7"]
+[ext_resource type="ArrayMesh" path="res://samples/city/tower_retract/tower_retract_mesh.res" id="1_quxp7"]
+[ext_resource type="Shape3D" path="res://samples/city/tower_retract/tower_retract_collision.res" id="2_cl5nh"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_quxp7"]
-size = Vector3(22.100002, 66.85, 18.100002)
+[node name="TowerRetract" type="Node3D" unique_id=633391096]
 
-[node name="TowerRetract" type="Node3D" unique_id=1952119361]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=320723553]
+mesh = ExtResource("1_quxp7")
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=1488347131]
-mesh = ExtResource("1_h73a7")
+[node name="Collision" type="StaticBody3D" parent="." unique_id=277005060]
 
-[node name="Collision" type="StaticBody3D" parent="." unique_id=667545676]
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1131435150]
+shape = ExtResource("2_cl5nh")
 
-[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=18618854]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.536743e-07, 33.425, -9.536743e-07)
-shape = SubResource("BoxShape3D_quxp7")
+[node name="Lights" type="Node3D" parent="." unique_id=865567206]
+
+[node name="Lobby1" type="OmniLight3D" parent="Lights" unique_id=1564240557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 4.2, 4.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 1.1
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.5
+omni_attenuation = 0.8
+
+[node name="Lobby2" type="OmniLight3D" parent="Lights" unique_id=1528425937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 4.2, 4.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 1.1
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.5
+omni_attenuation = 0.8
+
+[node name="Lobby3" type="OmniLight3D" parent="Lights" unique_id=2025501148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 4.2, -4.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 1.1
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.5
+omni_attenuation = 0.8
+
+[node name="Lobby4" type="OmniLight3D" parent="Lights" unique_id=1211989138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 4.2, -4.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 1.1
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.5
+omni_attenuation = 0.8
+
+[node name="Stairs1" type="OmniLight3D" parent="Lights" unique_id=1714411451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 2.9, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs2" type="OmniLight3D" parent="Lights" unique_id=224088975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 8.1, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs3" type="OmniLight3D" parent="Lights" unique_id=1608669901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 11.6, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs4" type="OmniLight3D" parent="Lights" unique_id=1572607232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 15.1, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs5" type="OmniLight3D" parent="Lights" unique_id=1428378538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 18.6, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs6" type="OmniLight3D" parent="Lights" unique_id=1718975616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 22.1, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs7" type="OmniLight3D" parent="Lights" unique_id=1750983212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 25.6, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs8" type="OmniLight3D" parent="Lights" unique_id=2104646728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 29.1, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs9" type="OmniLight3D" parent="Lights" unique_id=156329963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 32.6, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs10" type="OmniLight3D" parent="Lights" unique_id=899945603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 36.1, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs11" type="OmniLight3D" parent="Lights" unique_id=576730349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 39.6, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs12" type="OmniLight3D" parent="Lights" unique_id=877289763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 43.1, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs13" type="OmniLight3D" parent="Lights" unique_id=107953834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 46.6, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs14" type="OmniLight3D" parent="Lights" unique_id=22387669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 50.1, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Stairs15" type="OmniLight3D" parent="Lights" unique_id=1184043096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 53.6, -1.2)
+light_color = Color(1, 0.85, 0.62, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 4.4
+omni_attenuation = 0.8
+
+[node name="Office2_1" type="OmniLight3D" parent="Lights" unique_id=1270165881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 12.3, 5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office2_2" type="OmniLight3D" parent="Lights" unique_id=1807779353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 12.3, 5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office2_3" type="OmniLight3D" parent="Lights" unique_id=1079441379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 12.3, -5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office2_4" type="OmniLight3D" parent="Lights" unique_id=1600506898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 12.3, -5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office3_1" type="OmniLight3D" parent="Lights" unique_id=85486484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 15.8, 5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office3_2" type="OmniLight3D" parent="Lights" unique_id=2133861767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 15.8, 5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office3_3" type="OmniLight3D" parent="Lights" unique_id=2085919487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 15.8, -5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office3_4" type="OmniLight3D" parent="Lights" unique_id=1539110495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 15.8, -5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office7_1" type="OmniLight3D" parent="Lights" unique_id=2029904353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 29.8, 5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office7_2" type="OmniLight3D" parent="Lights" unique_id=816374636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 29.8, 5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office7_3" type="OmniLight3D" parent="Lights" unique_id=1157979144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 29.8, -5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8
+
+[node name="Office7_4" type="OmniLight3D" parent="Lights" unique_id=1085424240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 29.8, -5.2)
+light_color = Color(0.88, 0.95, 1, 1)
+light_energy = 0.8
+distance_fade_enabled = true
+distance_fade_begin = 38.0
+distance_fade_shadow = 20.0
+omni_range = 6.0
+omni_attenuation = 0.8

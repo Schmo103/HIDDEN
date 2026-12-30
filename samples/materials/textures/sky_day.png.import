@@ -2,21 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b6af02fto7l5n"
-path="res://.godot/imported/sky_day.png-60dff05617cac90608d71d2c3c8bbe27.ctex"
+uid="uid://dq4bxd3r0arku"
+path.bptc="res://.godot/imported/sky_day.png-60dff05617cac90608d71d2c3c8bbe27.bptc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://samples/materials/textures/sky_day.png"
-dest_files=["res://.godot/imported/sky_day.png-60dff05617cac90608d71d2c3c8bbe27.ctex"]
+dest_files=["res://.godot/imported/sky_day.png-60dff05617cac90608d71d2c3c8bbe27.bptc.ctex"]
 
 [params]
 
-compress/mode=0
-compress/high_quality=false
+compress/mode=2
+compress/high_quality=true
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -37,4 +38,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

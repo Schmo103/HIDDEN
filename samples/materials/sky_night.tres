@@ -1,6 +1,9 @@
-[gd_resource type="PanoramaSkyMaterial" format=3]
+[gd_resource type="ShaderMaterial" format=3]
 
-[ext_resource type="Texture2D" path="res://samples/materials/textures/sky_night.png" id="1_twcad"]
+[ext_resource type="Shader" path="res://samples/materials/painted_sky.gdshader" id="1_pacmd"]
+[ext_resource type="Texture2D" path="res://samples/materials/textures/sky_night.png" id="2_yyqf8"]
 
 [resource]
-panorama = ExtResource("1_twcad")
+shader = ExtResource("1_pacmd")
+shader_parameter/picture = ExtResource("2_yyqf8")
+shader_parameter/coverage = 0.527344

@@ -2,28 +2,35 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/aliens/listener/listener_mesh.res" id="1_nk5dx"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_bpvud"]
-size = Vector3(1.4554265, 3.3604603, 1.8271028)
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bpvud"]
+radius = 0.6
+height = 3.0
 
-[node name="Listener" type="Node3D" unique_id=1172808719]
+[node name="Listener" type="Node3D" unique_id=1791408362]
 
-[node name="Model" type="MeshInstance3D" parent="." unique_id=2145163233]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1418772086]
 mesh = ExtResource("1_nk5dx")
 
-[node name="Collision" type="StaticBody3D" parent="." unique_id=2065353320]
+[node name="Collision" type="StaticBody3D" parent="." unique_id=283726408]
 
-[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1375153055]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008692443, 1.7606847, -0.056997836)
-shape = SubResource("BoxShape3D_bpvud")
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=312320192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
+shape = SubResource("CapsuleShape3D_bpvud")
 
-[node name="ChestGlow" type="OmniLight3D" parent="." unique_id=1416695963 groups=["lamps"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.75)
+[node name="ChestGlow" type="OmniLight3D" parent="." unique_id=637951137 groups=["lamps"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0.65)
+light_color = Color(1, 0.25, 0.06, 1)
+light_energy = 0.25
+omni_range = 2.5
+
+[node name="HeadGlow" type="OmniLight3D" parent="." unique_id=1593462568 groups=["lamps"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 2.9, 0.42)
 light_color = Color(1, 0.25, 0.06, 1)
 light_energy = 0.3
-omni_range = 3.0
+omni_range = 1.6
 
-[node name="HeadGlow" type="OmniLight3D" parent="." unique_id=1675945483 groups=["lamps"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.95, 0.85)
-light_color = Color(1, 0.25, 0.06, 1)
-light_energy = 0.22
+[node name="LanternGlow" type="OmniLight3D" parent="." unique_id=1865340570 groups=["lamps"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.43, 0.75, 1.15)
+light_color = Color(1, 0.35, 0.1, 1)
+light_energy = 0.5
 omni_range = 3.0
