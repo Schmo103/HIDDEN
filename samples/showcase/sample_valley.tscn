@@ -266,6 +266,22 @@ size = Vector3(26, 1, 74)
 material = ExtResource("228_f1oi6")
 size = Vector2(2, 2)
 
+[sub_resource type="Curve3D" id="Curve3D_meadow"]
+closed = true
+_data = {
+"points": PackedVector3Array(-1, 0.031817727, -3, 1, -0.031817727, 3, 30.5, -0.05904837, 4, 0.25, -0.010903084, -1.3333334, -0.25, 0.010903084, 1.3333334, 31.6, -0.046035703, 9, 0.9333334, 0.036619876, 0.33333334, -0.9333334, -0.036619876, -0.33333334, 29, 0.006370133, 12, 0.9333334, 0.050329927, 2.6666667, -0.9333334, -0.050329927, -2.6666667, 26, -0.26575497, 7, 1.3333334, -0.021563826, 3.8333333, -1.3333334, 0.021563826, -3.8333333, 23.4, -0.29560944, -4, 0.46666655, -0.016985578, 2.5, -0.46666655, 0.016985578, -2.5, 18, -0.13637201, -16, -1.2666668, -0.046873778, -1.1666666, 1.2666668, 0.046873778, 1.1666666, 20.6, -0.19369598, -19, -1.65, -0.022441268, -3.8333333, 1.65, 0.022441268, 3.8333333, 25.6, 0.14487065, -9),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
+[sub_resource type="Curve3D" id="Curve3D_street"]
+closed = true
+_data = {
+"points": PackedVector3Array(0.25, 0, -3.6666667, -0.25, 0, 3.6666667, -1.4, 0, -34, -0.03333332, 0, -5.8333335, 0.03333332, 0, 5.8333335, -1.5, 0, -16, -0.35, 0, -3.1666667, 0.35, 0, 3.1666667, -1.2, 0, 1, -0.4666667, 0, 0.16666667, 0.4666667, 0, -0.16666667, 0.6, 0, 3, -0.14999999, 0, 3.5, 0.14999999, 0, -3.5, 1.6, 0, 0, 0.033333343, 0, 6, -0.033333343, 0, -6, 1.5, 0, -18, 0.25, 0, 3.3333333, -0.25, 0, -3.3333333, 1.4, 0, -36, 0.46666667, 0, -0.33333334, -0.46666667, 0, 0.33333334, 0, 0, -38),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
 [node name="SampleValley" type="Node3D" unique_id=86525410]
 
 [node name="Lighting" type="Node3D" parent="." unique_id=1378953039]
@@ -425,11 +441,21 @@ transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90
 
 [node name="Aliens" type="Node3D" parent="." unique_id=1491868216]
 
-[node name="ListenerInMeadow" type="Node3D" parent="Aliens" unique_id=1791408362 instance=ExtResource("17_hc8lw")]
+[node name="ListenerInMeadow" type="Node3D" parent="Aliens" unique_id=1791408362 node_paths=PackedStringArray("route", "target") instance=ExtResource("17_hc8lw")]
 transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 30.5, -0.05904837, 4)
+route = NodePath("../MeadowRoute")
+target = NodePath("../../Player")
 
-[node name="ListenerInStreet" type="Node3D" parent="Aliens" unique_id=1535850959 instance=ExtResource("17_hc8lw")]
+[node name="ListenerInStreet" type="Node3D" parent="Aliens" unique_id=1535850959 node_paths=PackedStringArray("route", "target") instance=ExtResource("17_hc8lw")]
 transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -1.4, 0, -34)
+route = NodePath("../StreetRoute")
+target = NodePath("../../Player")
+
+[node name="MeadowRoute" type="Path3D" parent="Aliens"]
+curve = SubResource("Curve3D_meadow")
+
+[node name="StreetRoute" type="Path3D" parent="Aliens"]
+curve = SubResource("Curve3D_street")
 
 [node name="ConiferA" type="Node3D" parent="." unique_id=832931988]
 
@@ -1441,13 +1467,13 @@ fov = 50.0
 far = 900.0
 
 [node name="Listener" type="Camera3D" parent="Views" unique_id=1062134578]
-transform = Transform3D(0.9272418, -0.033923633, -0.37292334, 0, 0.99588805, -0.09059272, 0.3744631, 0.084001355, 0.923429, 28.3, 1.3808073, 9.2)
-fov = 50.0
+transform = Transform3D(0.91192144, 0.034403507, 0.4089201, 0, 0.9964795, -0.08383641, -0.41036478, 0.07645222, 0.9087111, 33, 1.4874002, 10.4)
+fov = 52.0
 far = 900.0
 
 [node name="ListenerClose" type="Camera3D" parent="Views" unique_id=654667538]
-transform = Transform3D(0.9073996, -0.030029785, -0.41919464, 0, 0.99744385, -0.07145374, 0.4202689, 0.0648371, 0.9050802, 29.6, 2.3909516, 6.1)
-fov = 48.0
+transform = Transform3D(0.9230769, 0.058483507, 0.38014296, 0, 0.98837173, -0.15205713, -0.38461536, 0.14036043, 0.91234314, 31.75, 2.5409517, 7)
+fov = 50.0
 far = 900.0
 
 [node name="Radio" type="Camera3D" parent="Views" unique_id=688544082]

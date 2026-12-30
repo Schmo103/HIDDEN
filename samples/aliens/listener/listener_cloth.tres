@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://samples/materials/cloth.gdshader" id="1_vbg5t"]
+[ext_resource type="Texture2D" path="res://samples/aliens/listener/listener_albedo.png" id="2_s2xff"]
+[ext_resource type="Texture2D" path="res://samples/aliens/listener/listener_normal.png" id="3_j7dry"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vbg5t")
+shader_parameter/albedo_texture = ExtResource("2_s2xff")
+shader_parameter/normal_texture = ExtResource("3_j7dry")
+shader_parameter/normal_strength = 0.5
+shader_parameter/sway_amount = 0.035
+shader_parameter/sway_speed = 1.3
+shader_parameter/still_above = 2.8
+shader_parameter/loose_below = 1.0
+shader_parameter/step_softness = 0.05
+shader_parameter/lamp_softness = 0.4
+shader_parameter/middle_tone = 0.55
+shader_parameter/highlight = 0.0
