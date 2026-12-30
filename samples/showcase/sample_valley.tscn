@@ -301,6 +301,7 @@ environment = SubResource("Environment_is3wx")
 [node name="Land" type="Node3D" parent="." unique_id=1570953938]
 
 [node name="Ground" type="MeshInstance3D" parent="Land" unique_id=616720805]
+cast_shadow = 0
 mesh = ExtResource("3_7p2iw")
 
 [node name="Collision" type="StaticBody3D" parent="Land/Ground" unique_id=1485490398]

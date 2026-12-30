@@ -6,9 +6,11 @@ extends MeshInstance3D
 
 ## The full building to copy.
 @export var source: Node3D
-## Nobody closer than this sees the copy. Match the view distance of the building's DetailLevel.
+## Nobody closer than this sees the copy. Keep it a little under the DetailLevel's view distance,
+## which is measured to the middle of the building.
 @export_range(10.0, 500.0, 1.0, "or_greater", "suffix:m") var seen_from := 50.0
-## Slivers thinner than this are left out. At 1080p a pixel covers 7 cm at 50 m.
+## Slivers thinner than this are left out, unless they stand against the sky like a mast.
+## At 1080p a pixel covers 7 cm at 50 m.
 @export_range(0.0, 0.5, 0.01, "suffix:m") var thinnest_detail := 0.05
 @export_tool_button("Bake", "Bake") var bake_button := bake_and_save
 
@@ -18,7 +20,7 @@ const EYES_PER_RING := 12
 const SURFACE_GAP := 0.004
 
 
-## Bakes, then saves the mesh beside the building's scene.
+## Bakes, then saves the mesh beside the building's scene. The editor pauses for up to a minute.
 func bake_and_save() -> void:
 	bake()
 	var path := owner.scene_file_path.get_basename() + "_far_mesh.res"
@@ -77,13 +79,20 @@ func _visible_part(
 
 	var corners: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
 	var indices: PackedInt32Array = arrays[Mesh.ARRAY_INDEX]
+	var visible_triangles := []
+	visible_triangles.resize(floori(indices.size() / 3.0))
+	# Every triangle writes only its own slot, so the threads never touch the same data.
+	var check := func(triangle: int) -> void:
+		var first := triangle * 3
+		visible_triangles[triangle] = _is_visible(
+			corners[indices[first]], corners[indices[first + 1]], corners[indices[first + 2]], walls, eyes)
+	var task := WorkerThreadPool.add_group_task(check, visible_triangles.size())
+	WorkerThreadPool.wait_for_group_task_completion(task)
+
 	var kept := PackedInt32Array()
-	for i in range(0, indices.size(), 3):
-		var a := corners[indices[i]]
-		var b := corners[indices[i + 1]]
-		var c := corners[indices[i + 2]]
-		if _thickness(a, b, c) >= thinnest_detail and _is_visible(a, b, c, walls, eyes):
-			kept.append_array(indices.slice(i, i + 3))
+	for triangle in visible_triangles.size():
+		if visible_triangles[triangle]:
+			kept.append_array(indices.slice(triangle * 3, triangle * 3 + 3))
 	if kept.is_empty():
 		return []
 	arrays[Mesh.ARRAY_INDEX] = kept
@@ -100,13 +109,23 @@ func _is_visible(
 		a: Vector3, b: Vector3, c: Vector3,
 		walls: SightBlocker, eyes: PackedVector3Array) -> bool:
 	var facing := SightBlocker.facing(a, b, c)
+	var is_thin := _thickness(a, b, c) < thinnest_detail
 	var middle := (a + b + c) / 3.0
 	for point: Vector3 in [middle, middle.lerp(a, 0.9), middle.lerp(b, 0.9), middle.lerp(c, 0.9)]:
 		var target := point + facing * SURFACE_GAP
 		for eye in eyes:
-			if facing.dot(eye - point) > 0.0 and walls.can_see(eye, target):
+			if facing.dot(eye - point) <= 0.0:
+				continue
+			if is_thin and not _has_sky_behind(point, eye, walls):
+				continue
+			if walls.can_see(eye, target):
 				return true
 	return false
+
+
+func _has_sky_behind(point: Vector3, eye: Vector3, walls: SightBlocker) -> bool:
+	var direction := eye.direction_to(point)
+	return walls.distance_to_wall(point + direction * SURFACE_GAP, direction) == INF
 
 
 func _without_unused_vertices(arrays: Array) -> Array:

@@ -9,11 +9,13 @@ extends Node3D
 @export var level: DetailLevel
 
 ## Optional simple model that stands in for the whole group beyond the view distance.
-## When the real thing is damaged, free this node and the group is drawn at any distance.
-@export var far_model: GeometryInstance3D
+## It shows the group undamaged, so call drop_far_model() when that stops being true.
+@export var far_model: FarModel
 
 ## Lights dim over this last part of the view distance instead of switching off.
 const LIGHT_FADE_PART := 0.25
+
+var _far_model_dropped := false
 
 
 func _ready() -> void:
@@ -26,10 +28,21 @@ func _ready() -> void:
 
 ## Applies the level to everything in the group again.
 func refresh() -> void:
-	if is_instance_valid(far_model):
+	if far_model:
 		far_model.visibility_range_begin = level.view_distance
 		far_model.visibility_range_begin_margin = level.margin
 	_adopt_children(self)
+
+
+## Removes the far model for good. The group itself is then drawn at any distance.
+func drop_far_model() -> void:
+	if far_model == null:
+		return
+	var old_model := far_model
+	far_model = null
+	_far_model_dropped = true
+	refresh()
+	old_model.queue_free()
 
 
 func _adopt_children(parent: Node) -> void:
@@ -40,7 +53,7 @@ func _adopt_children(parent: Node) -> void:
 
 
 func _adopt(node: Node) -> void:
-	if node is DetailGroup or node == far_model:
+	if node is DetailGroup or node is FarModel:
 		return
 	if node is GeometryInstance3D:
 		_apply_to_geometry(node)
@@ -50,8 +63,10 @@ func _adopt(node: Node) -> void:
 
 
 func _apply_to_geometry(geometry: GeometryInstance3D) -> void:
-	if is_instance_valid(far_model):
+	if far_model:
 		geometry.visibility_parent = geometry.get_path_to(far_model)
+	elif _far_model_dropped:
+		geometry.visibility_parent = NodePath()
 	else:
 		geometry.visibility_range_end = level.view_distance
 		geometry.visibility_range_end_margin = level.margin
