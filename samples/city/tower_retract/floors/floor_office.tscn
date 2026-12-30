@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_4m_window_b.tscn" id="8_0ha4n"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_4m_window_c.tscn" id="9_lpgih"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_4m.tscn" id="10_vo5cn"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_12p5m_door.tscn" id="11_68epx"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_12p5m_door_lifts.tscn" id="11_68epx"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_8m.tscn" id="12_hhgwu"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_office_12p5m_door_b.tscn" id="13_mapqq"]
 [ext_resource type="PackedScene" path="res://samples/props/office/office_desk.tscn" id="14_m2n4t"]
@@ -24,7 +24,7 @@
 [ext_resource type="PackedScene" path="res://samples/props/office/partition_panel.tscn" id="22_d4n51"]
 [ext_resource type="PackedScene" path="res://samples/props/office/computer_code.tscn" id="23_whm8h"]
 [ext_resource type="PackedScene" path="res://samples/props/office/paper_tray.tscn" id="24_otxut"]
-[ext_resource type="PackedScene" path="res://samples/props/lobby/lift_door.tscn" id="25_0icms"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/lifts/lift_landing.tscn" id="25_0icms"]
 [ext_resource type="PackedScene" path="res://samples/props/fixtures/exit_sign.tscn" id="26_pqd50"]
 [ext_resource type="PackedScene" path="res://samples/props/tools/fire_extinguisher.tscn" id="27_bd3cr"]
 [ext_resource type="PackedScene" path="res://samples/props/lobby/lobby_bench.tscn" id="28_nupji"]
@@ -570,13 +570,13 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 25.5
 [node name="PartitionPanel12" parent="OpenPlan/Furniture" unique_id=1010181893 instance=ExtResource("22_d4n51")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 29.26, 0.05, -8.2)
 
-[node name="LiftDoor" parent="OpenPlan/Furniture" unique_id=762136424 instance=ExtResource("25_0icms")]
+[node name="LiftLanding" parent="OpenPlan/Furniture" unique_id=762136424 instance=ExtResource("25_0icms")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.6, 0.05, -11.828)
 
-[node name="LiftDoor2" parent="OpenPlan/Furniture" unique_id=1992737874 instance=ExtResource("25_0icms")]
+[node name="LiftLanding2" parent="OpenPlan/Furniture" unique_id=1992737874 instance=ExtResource("25_0icms")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0.05, -11.828)
 
-[node name="LiftDoor3" parent="OpenPlan/Furniture" unique_id=859501039 instance=ExtResource("25_0icms")]
+[node name="LiftLanding3" parent="OpenPlan/Furniture" unique_id=859501039 instance=ExtResource("25_0icms")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.4, 0.05, -11.828)
 
 [node name="ExitSign" parent="OpenPlan/Furniture" unique_id=1991103530 instance=ExtResource("26_pqd50")]

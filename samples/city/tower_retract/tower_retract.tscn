@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_35x13p5_80.tscn" id="1_mk3of"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_11p5x8_80.tscn" id="2_xiiel"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_19p5x8_80.tscn" id="3_hbvvf"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_19p5x8_80_shaft.tscn" id="3_hbvvf"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_35x5p5_80.tscn" id="4_og184"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/facade/hazard_band.tscn" id="5_f8faf"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/facade/hazard_band_side.tscn" id="6_xwn0m"]
@@ -39,6 +39,8 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_10x12_30.tscn" id="37_3a8kv"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_12x4_30.tscn" id="38_fknyf"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_8x8_30.tscn" id="39_a04b1"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/floors/slab_8x4_30.tscn" id="slab_shaft"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/lifts/lift.tscn" id="lift"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/facade/tower_louvre.tscn" id="40_ka6i6"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/facade/decal_07.tscn" id="41_yqdl3"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/facade/decal_sector.tscn" id="42_ljyaw"]
@@ -110,7 +112,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 8, 1.5)
 [node name="Slab11p5x880" parent="Exterior/Base" unique_id=1466344953 instance=ExtResource("2_xiiel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 8, -12)
 
-[node name="Slab19p5x880" parent="Exterior/Base" unique_id=877814947 instance=ExtResource("3_hbvvf")]
+[node name="Slab19p5x880Shaft" parent="Exterior/Base" unique_id=877814947 instance=ExtResource("3_hbvvf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 8, -12)
 
 [node name="Slab35x5p580" parent="Exterior/Base" unique_id=957444713 instance=ExtResource("4_og184")]
@@ -694,8 +696,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 12, -12)
 [node name="Slab12x430" parent="Exterior/Floor2" unique_id=2145015487 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 12, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor2" unique_id=1084357238 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 12, -12)
+[node name="Slab8x430" parent="Exterior/Floor2" unique_id=1084357238 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 12, -16)
 
 [node name="Floor3" type="Node3D" parent="Exterior" unique_id=107804588]
 
@@ -927,8 +929,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 16, -12)
 [node name="Slab12x430" parent="Exterior/Floor3" unique_id=575735245 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 16, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor3" unique_id=250096951 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 16, -12)
+[node name="Slab8x430" parent="Exterior/Floor3" unique_id=250096951 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 16, -16)
 
 [node name="Floor4" type="Node3D" parent="Exterior" unique_id=894671593]
 
@@ -1160,8 +1162,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 20, -12)
 [node name="Slab12x430" parent="Exterior/Floor4" unique_id=3983868 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 20, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor4" unique_id=1943026806 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 20, -12)
+[node name="Slab8x430" parent="Exterior/Floor4" unique_id=1943026806 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 20, -16)
 
 [node name="Floor5" type="Node3D" parent="Exterior" unique_id=870945947]
 
@@ -1333,8 +1335,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 24, -12)
 [node name="Slab12x430" parent="Exterior/Floor5" unique_id=1893034443 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 24, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor5" unique_id=1014773612 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 24, -12)
+[node name="Slab8x430" parent="Exterior/Floor5" unique_id=1014773612 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 24, -16)
 
 [node name="Floor6" type="Node3D" parent="Exterior" unique_id=465055347]
 
@@ -1566,8 +1568,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 28, -12)
 [node name="Slab12x430" parent="Exterior/Floor6" unique_id=809576291 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 28, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor6" unique_id=2053811753 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 28, -12)
+[node name="Slab8x430" parent="Exterior/Floor6" unique_id=2053811753 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 28, -16)
 
 [node name="Floor7" type="Node3D" parent="Exterior" unique_id=1718919134]
 
@@ -1799,8 +1801,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 32, -12)
 [node name="Slab12x430" parent="Exterior/Floor7" unique_id=559994515 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 32, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor7" unique_id=437431089 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 32, -12)
+[node name="Slab8x430" parent="Exterior/Floor7" unique_id=437431089 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 32, -16)
 
 [node name="Floor8" type="Node3D" parent="Exterior" unique_id=1303296537]
 
@@ -2032,8 +2034,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 36, -12)
 [node name="Slab12x430" parent="Exterior/Floor8" unique_id=1686238617 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 36, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor8" unique_id=803736990 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 36, -12)
+[node name="Slab8x430" parent="Exterior/Floor8" unique_id=803736990 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 36, -16)
 
 [node name="Floor9" type="Node3D" parent="Exterior" unique_id=1863945236]
 
@@ -2265,8 +2267,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 40, -12)
 [node name="Slab12x430" parent="Exterior/Floor9" unique_id=699883045 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 40, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor9" unique_id=331563182 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 40, -12)
+[node name="Slab8x430" parent="Exterior/Floor9" unique_id=331563182 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 40, -16)
 
 [node name="Floor10" type="Node3D" parent="Exterior" unique_id=627566832]
 
@@ -2438,8 +2440,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 44, -12)
 [node name="Slab12x430" parent="Exterior/Floor10" unique_id=324637084 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 44, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor10" unique_id=232281797 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 44, -12)
+[node name="Slab8x430" parent="Exterior/Floor10" unique_id=232281797 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 44, -16)
 
 [node name="Floor11" type="Node3D" parent="Exterior" unique_id=1886385305]
 
@@ -2671,8 +2673,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 48, -12)
 [node name="Slab12x430" parent="Exterior/Floor11" unique_id=296908994 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 48, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor11" unique_id=679507884 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 48, -12)
+[node name="Slab8x430" parent="Exterior/Floor11" unique_id=679507884 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 48, -16)
 
 [node name="Floor12" type="Node3D" parent="Exterior" unique_id=1147871758]
 
@@ -2904,8 +2906,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 52, -12)
 [node name="Slab12x430" parent="Exterior/Floor12" unique_id=87979594 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 52, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor12" unique_id=862249791 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 52, -12)
+[node name="Slab8x430" parent="Exterior/Floor12" unique_id=862249791 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 52, -16)
 
 [node name="Floor13" type="Node3D" parent="Exterior" unique_id=1214306355]
 
@@ -3137,8 +3139,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 56, -12)
 [node name="Slab12x430" parent="Exterior/Floor13" unique_id=886993472 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 56, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor13" unique_id=331476295 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 56, -12)
+[node name="Slab8x430" parent="Exterior/Floor13" unique_id=331476295 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 56, -16)
 
 [node name="Floor14" type="Node3D" parent="Exterior" unique_id=264494001]
 
@@ -3370,8 +3372,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 60, -12)
 [node name="Slab12x430" parent="Exterior/Floor14" unique_id=1575802840 instance=ExtResource("38_fknyf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 60, -20)
 
-[node name="Slab8x830" parent="Exterior/Floor14" unique_id=240222144 instance=ExtResource("39_a04b1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 60, -12)
+[node name="Slab8x430" parent="Exterior/Floor14" unique_id=240222144 instance=ExtResource("slab_shaft")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 60, -16)
 
 [node name="Markings" type="Node3D" parent="Exterior" unique_id=1836595477]
 
@@ -4055,3 +4057,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 40, 0)
 
 [node name="Rooms" parent="Interior/Floor14" unique_id=225842561 instance=ExtResource("83_5uyvm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 60, 0)
+
+[node name="Lifts" type="Node3D" parent="."]
+
+[node name="Lift1" parent="Lifts" instance=ExtResource("lift")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.6, 0.05, -11.828)
+first_floor_height = 8.0
+
+[node name="Lift2" parent="Lifts" instance=ExtResource("lift")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0.05, -11.828)
+first_floor_height = 8.0
+
+[node name="Lift3" parent="Lifts" instance=ExtResource("lift")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.4, 0.05, -11.828)
+first_floor_height = 8.0

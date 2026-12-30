@@ -1,0 +1,71 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://interaction/lift_landing.gd" id="1_gba1a"]
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_frame.res" id="2_7tstp"]
+[ext_resource type="Script" path="res://interaction/sliding_door.gd" id="3_865xf"]
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_leaf_left.res" id="4_0ltfy"]
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_leaf_right.res" id="5_6id5r"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/lifts/lift_button.tscn" id="6_x6klc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6lmlk"]
+size = Vector3(1.4, 0.052, 0.26)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kftme"]
+size = Vector3(0.7, 2.2, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ws3yi"]
+size = Vector3(0.7, 2.2, 0.04)
+
+[node name="LiftLanding" type="Node3D" unique_id=690843076]
+script = ExtResource("1_gba1a")
+
+[node name="Frame" type="StaticBody3D" parent="." unique_id=1063847938]
+
+[node name="Model" type="MeshInstance3D" parent="Frame" unique_id=1884418458]
+visibility_range_end = 60.0
+mesh = ExtResource("2_7tstp")
+
+[node name="Shape1" type="CollisionShape3D" parent="Frame" unique_id=1065509588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.024, -0.07)
+shape = SubResource("BoxShape3D_6lmlk")
+
+[node name="Doors" type="Node3D" parent="." unique_id=171422971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.09)
+script = ExtResource("3_865xf")
+slide = Vector3(-0.68, 0, 0)
+label = "lift"
+seconds_to_open = 1.1
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors" unique_id=1062518364]
+sync_to_physics = false
+
+[node name="Model" type="MeshInstance3D" parent="Doors/Leaf" unique_id=1148655722]
+visibility_range_end = 60.0
+mesh = ExtResource("4_0ltfy")
+
+[node name="Shape1" type="CollisionShape3D" parent="Doors/Leaf" unique_id=1913713732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.1, 0)
+shape = SubResource("BoxShape3D_kftme")
+
+[node name="SecondLeaf" type="AnimatableBody3D" parent="Doors" unique_id=1172330204]
+sync_to_physics = false
+
+[node name="Model" type="MeshInstance3D" parent="Doors/SecondLeaf" unique_id=1934809070]
+visibility_range_end = 60.0
+mesh = ExtResource("5_6id5r")
+
+[node name="Shape1" type="CollisionShape3D" parent="Doors/SecondLeaf" unique_id=677547609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 1.1, 0)
+shape = SubResource("BoxShape3D_ws3yi")
+
+[node name="CallButton" parent="." unique_id=1554214015 instance=ExtResource("6_x6klc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.14, 0.012)
+
+[node name="Indicator" type="Label3D" parent="." unique_id=1523507961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.282, 0.068)
+visibility_range_end = 20.0
+pixel_size = 0.00171875
+modulate = Color(1, 0.62, 0.25, 1)
+text = "1"
+font_size = 64
+outline_size = 0

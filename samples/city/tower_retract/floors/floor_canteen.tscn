@@ -10,10 +10,10 @@
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_diner_4m_window_b.tscn" id="8_gpymo"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_diner_4m_window_c.tscn" id="9_xh7oj"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_diner_4m.tscn" id="10_wt77f"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_diner_12p5m_door.tscn" id="11_gblfq"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_diner_12p5m_door_lifts.tscn" id="11_gblfq"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_diner_8m.tscn" id="12_cyoqv"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/walls/wall_diner_12p5m_door_b.tscn" id="13_oxad4"]
-[ext_resource type="PackedScene" path="res://samples/props/lobby/lift_door.tscn" id="14_kjt6g"]
+[ext_resource type="PackedScene" path="res://samples/city/kit/lifts/lift_landing.tscn" id="14_kjt6g"]
 [ext_resource type="PackedScene" path="res://samples/props/fixtures/exit_sign.tscn" id="15_amdmj"]
 [ext_resource type="PackedScene" path="res://samples/props/tools/fire_extinguisher.tscn" id="16_jf86c"]
 [ext_resource type="PackedScene" path="res://samples/props/office/canteen_table.tscn" id="17_0ky3l"]
@@ -186,13 +186,13 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 22.1
 
 [node name="Furniture" type="Node3D" parent="DiningHall" unique_id=910869263]
 
-[node name="LiftDoor" parent="DiningHall/Furniture" unique_id=762136424 instance=ExtResource("14_kjt6g")]
+[node name="LiftLanding" parent="DiningHall/Furniture" unique_id=762136424 instance=ExtResource("14_kjt6g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.6, 0.05, -11.828)
 
-[node name="LiftDoor2" parent="DiningHall/Furniture" unique_id=1445715291 instance=ExtResource("14_kjt6g")]
+[node name="LiftLanding2" parent="DiningHall/Furniture" unique_id=1445715291 instance=ExtResource("14_kjt6g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0.05, -11.828)
 
-[node name="LiftDoor3" parent="DiningHall/Furniture" unique_id=412690223 instance=ExtResource("14_kjt6g")]
+[node name="LiftLanding3" parent="DiningHall/Furniture" unique_id=412690223 instance=ExtResource("14_kjt6g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.4, 0.05, -11.828)
 
 [node name="ExitSign" parent="DiningHall/Furniture" unique_id=1991103530 instance=ExtResource("15_amdmj")]
