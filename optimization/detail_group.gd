@@ -7,8 +7,9 @@ extends Node3D
 ## Nodes added while the game runs join the group by themselves, and removed ones need no cleanup.
 ## A DetailGroup inside another one looks after its own nodes.
 ##
-## The editor hides things too, but only in buildings placed in another scene. The building that is
-## open shows everything.
+## In the editor a building placed in another scene is only its far model. Its insides are not even
+## loaded, because Godot looks at every node of a scene on many edits, and thousands of them freeze it.
+## The game, and the building's own scene, have everything.
 
 @export var level: DetailLevel
 
@@ -20,10 +21,16 @@ extends Node3D
 const LIGHT_FADE_PART := 0.25
 
 var _far_model_dropped := false
+var _is_only_far_model := false
+
+
+func _enter_tree() -> void:
+	if far_model and PlacedScene.is_piece_of_open_scene(self):
+		_keep_only_far_model()
 
 
 func _ready() -> void:
-	if Engine.is_editor_hint() and not PlacedScene.holds(self):
+	if Engine.is_editor_hint() and (_is_only_far_model or not PlacedScene.holds(self)):
 		return
 	if level == null:
 		push_warning("%s has no DetailLevel, so it is always drawn." % get_path())
@@ -49,6 +56,16 @@ func drop_far_model() -> void:
 	_far_model_dropped = true
 	refresh()
 	old_model.queue_free()
+
+
+## Safe for the open scene: Godot saves a placed scene as a link to its file, never the parts inside.
+func _keep_only_far_model() -> void:
+	_is_only_far_model = true
+	far_model.visibility_range_begin = 0.0
+	for part in get_children():
+		# What was added to the building in the open scene has another owner, and stays.
+		if part != far_model and part.owner == self:
+			part.free()
 
 
 func _adopt_children(parent: Node) -> void:
