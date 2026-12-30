@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/sewer_corner_water.res" id="1_8ys08"]
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/sewer_corner.res" id="2_kac8y"]
+[ext_resource type="Shape3D" path="res://samples/city/sewer/meshes/sewer_corner_collision.res" id="3_sii7r"]
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_k2a5r"]
+size = Vector3(5, 0.1, 5)
+
+[node name="SewerCorner" type="StaticBody3D" unique_id=1654056063]
+
+[node name="Water" type="MeshInstance3D" parent="." unique_id=1500493838]
+layers = 4
+cast_shadow = 0
+mesh = ExtResource("1_8ys08")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=349694700]
+layers = 4
+mesh = ExtResource("2_kac8y")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=973487196]
+shape = ExtResource("3_sii7r")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1935853254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
+occluder = SubResource("BoxOccluder3D_k2a5r")

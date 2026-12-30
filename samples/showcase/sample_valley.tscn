@@ -232,6 +232,8 @@
 [ext_resource type="Script" path="res://optimization/render_stats.gd" id="229_stats"]
 [ext_resource type="PackedScene" path="res://samples/city/routes/alley_vent.tscn" id="x_alley_vent"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_louvre.tscn" id="x_vent_louvre"]
+[ext_resource type="PackedScene" path="res://samples/city/street_24m/street_24m_manhole.tscn" id="x_street_24m_manhole"]
+[ext_resource type="PackedScene" path="res://samples/city/routes/sewer_main.tscn" id="x_sewer_main"]
 
 [sub_resource type="Sky" id="Sky_nrx10"]
 radiance_size = 2
@@ -294,7 +296,8 @@ preset = ExtResource("2_7bcwh")
 
 [node name="Sun" type="DirectionalLight3D" parent="Lighting" unique_id=2038370947]
 shadow_enabled = true
-shadow_caster_mask = 4294967293
+shadow_caster_mask = 4294967289
+light_cull_mask = 4294967291
 shadow_normal_bias = 1.5
 shadow_blur = 0.6
 directional_shadow_max_distance = 140.0
@@ -336,12 +339,12 @@ shape = SubResource("BoxShape3D_q4ea8")
 [node name="Street1" type="Node3D" parent="Street" unique_id=184193340 instance=ExtResource("6_ogavh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 24)
 
-[node name="Street2" type="Node3D" parent="Street" unique_id=53369803 instance=ExtResource("6_ogavh")]
+[node name="Street2" type="Node3D" parent="Street" unique_id=53369803 instance=ExtResource("x_street_24m_manhole")]
 
 [node name="Street3" type="Node3D" parent="Street" unique_id=1322594723 instance=ExtResource("6_ogavh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -24)
 
-[node name="Street4" type="Node3D" parent="Street" unique_id=1098080965 instance=ExtResource("6_ogavh")]
+[node name="Street4" type="Node3D" parent="Street" unique_id=1098080965 instance=ExtResource("x_street_24m_manhole")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -48)
 
 [node name="Street5" type="Node3D" parent="Street" unique_id=1985944638 instance=ExtResource("6_ogavh")]
@@ -1617,3 +1620,6 @@ transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 16.730001, -61.9
 
 [node name="Tower2Vent6" parent="SecretRoutes/ClosedVents" instance=ExtResource("x_vent_louvre")]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 19.230001, -61.950005)
+
+[node name="SewerMain" parent="SecretRoutes" instance=ExtResource("x_sewer_main")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -38.25)

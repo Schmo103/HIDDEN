@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/sewer_shaft_1m.res" id="1_mh4vg"]
+[ext_resource type="Shape3D" path="res://samples/city/sewer/meshes/sewer_shaft_1m_collision.res" id="2_h547x"]
+[ext_resource type="Script" path="res://interaction/ladder.gd" id="3_i3icu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ojow2"]
+size = Vector3(0.9, 1, 0.9)
+
+[node name="SewerShaft1m" type="StaticBody3D" unique_id=1771633605]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=2966289]
+layers = 4
+mesh = ExtResource("1_mh4vg")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=711259863]
+shape = ExtResource("2_h547x")
+
+[node name="Ladder" type="Area3D" parent="." unique_id=2827542]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.5, 0)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("3_i3icu")
+
+[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=147977105]
+shape = SubResource("BoxShape3D_ojow2")

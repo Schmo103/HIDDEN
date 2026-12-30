@@ -1,0 +1,85 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/manhole.res" id="1_cs2eo"]
+[ext_resource type="Shape3D" path="res://samples/city/sewer/meshes/manhole_collision.res" id="2_1kwf6"]
+[ext_resource type="Script" path="res://interaction/ladder.gd" id="3_ky881"]
+[ext_resource type="Script" path="res://interaction/door.gd" id="4_k258t"]
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/manhole_lid.res" id="5_l2o3e"]
+[ext_resource type="Script" path="res://interaction/interactable.gd" id="6_gctku"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sccos"]
+size = Vector3(1.08, 0.11, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2teds"]
+size = Vector3(0.12, 0.11, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ouqw"]
+size = Vector3(1.08, 0.11, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rmk4n"]
+size = Vector3(0.12, 0.11, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_an435"]
+size = Vector3(0.9, 1.15, 0.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dx8xb"]
+size = Vector3(0.82, 0.05, 0.82)
+
+[node name="Manhole" type="StaticBody3D" unique_id=1652482806]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1106495268]
+layers = 4
+mesh = ExtResource("1_cs2eo")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=1783718182]
+shape = ExtResource("2_1kwf6")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=2021483561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.044, -0.48)
+shape = SubResource("BoxShape3D_sccos")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=2006336491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.48, -0.044, 0)
+shape = SubResource("BoxShape3D_2teds")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=2023340306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.044, 0.48)
+shape = SubResource("BoxShape3D_3ouqw")
+
+[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1912912273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, -0.044, 0)
+shape = SubResource("BoxShape3D_rmk4n")
+
+[node name="Ladder" type="Area3D" parent="." unique_id=1985766904]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, -0.425, 0)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("3_ky881")
+
+[node name="Shape1" type="CollisionShape3D" parent="Ladder" unique_id=1815324500]
+shape = SubResource("BoxShape3D_an435")
+
+[node name="Lid" type="Node3D" parent="." unique_id=202453995]
+script = ExtResource("4_k258t")
+swing = 105.0
+hinge = Vector3(0, 0, 1)
+both_ways = false
+label = "manhole"
+seconds_to_open = 1.0
+
+[node name="Leaf" type="AnimatableBody3D" parent="Lid" unique_id=1161442182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0, 0)
+sync_to_physics = false
+
+[node name="Model" type="MeshInstance3D" parent="Lid/Leaf" unique_id=1036230354]
+visibility_range_end = 60.0
+mesh = ExtResource("5_l2o3e")
+
+[node name="Shape1" type="CollisionShape3D" parent="Lid/Leaf" unique_id=1957207866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, -0.018, 0)
+shape = SubResource("BoxShape3D_dx8xb")
+
+[node name="Interactable" type="Node" parent="Lid/Leaf" unique_id=1018956180]
+script = ExtResource("6_gctku")
+prompt = "Open manhole"

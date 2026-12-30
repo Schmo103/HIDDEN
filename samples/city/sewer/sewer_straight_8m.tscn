@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/sewer_straight_8m_water.res" id="1_v1iy4"]
+[ext_resource type="ArrayMesh" path="res://samples/city/sewer/meshes/sewer_straight_8m.res" id="2_4m18p"]
+[ext_resource type="Shape3D" path="res://samples/city/sewer/meshes/sewer_straight_8m_collision.res" id="3_qx3qs"]
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_nkbm0"]
+size = Vector3(5, 0.1, 8)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_mxq8l"]
+size = Vector3(0.1, 3, 8)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_52xxv"]
+size = Vector3(0.1, 3, 8)
+
+[node name="SewerStraight8m" type="StaticBody3D" unique_id=168077282]
+
+[node name="Water" type="MeshInstance3D" parent="." unique_id=1039242860]
+layers = 4
+cast_shadow = 0
+mesh = ExtResource("1_v1iy4")
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=419462561]
+layers = 4
+mesh = ExtResource("2_4m18p")
+
+[node name="Shape" type="CollisionShape3D" parent="." unique_id=155422824]
+shape = ExtResource("3_qx3qs")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=62485083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, -4)
+occluder = SubResource("BoxOccluder3D_nkbm0")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=567467210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.58, 1.5, -4)
+occluder = SubResource("BoxOccluder3D_mxq8l")
+
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=242968597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.58, 1.5, -4)
+occluder = SubResource("BoxOccluder3D_52xxv")

@@ -38,6 +38,7 @@ extends CharacterBody3D
 
 ## Looking further down than this turns climbing up into climbing down.
 const LOOK_DOWN_PITCH := -0.6
+const STEER_TO_LADDER := 6.0
 
 ## The ladders within reach. They add and remove themselves.
 var ladders: Array[Ladder] = []
@@ -119,15 +120,22 @@ func _is_climbing(direction: Vector3) -> bool:
 
 
 func _climb(direction: Vector3) -> void:
-	var into_wall: Vector3 = ladders.back().into_wall()
+	var ladder: Ladder = ladders.back()
+	var into_wall := ladder.into_wall()
 	if Input.is_action_just_pressed("jump"):
 		velocity = -into_wall * walk_speed
 		ladders.clear()
 		return
 	var towards_rungs := direction.dot(into_wall)
-	var is_looking_down := head.rotation.x < LOOK_DOWN_PITCH
+	var is_going_down := head.rotation.x < LOOK_DOWN_PITCH and not is_zero_approx(towards_rungs)
 	velocity = direction * crawl_speed
-	velocity.y = climb_speed * (-absf(towards_rungs) if is_looking_down else towards_rungs)
+	velocity.y = climb_speed * towards_rungs
+	if is_going_down:
+		# Lines up with the ladder, which guides the feet into a narrow hatch from above.
+		var to_ladder := ladder.global_position - global_position
+		to_ladder.y = 0.0
+		velocity = (to_ladder * STEER_TO_LADDER).limit_length(crawl_speed)
+		velocity.y = -climb_speed * absf(towards_rungs)
 
 
 func _current_speed() -> float:
