@@ -21,7 +21,8 @@ extends Node3D
 const LIGHT_FADE_PART := 0.25
 
 var _far_model_dropped := false
-var _is_only_far_model := false
+## The scene file of a building that shows only its far model, or "" when everything is here.
+var _file_of_insides := ""
 
 
 func _enter_tree() -> void:
@@ -30,7 +31,7 @@ func _enter_tree() -> void:
 
 
 func _ready() -> void:
-	if Engine.is_editor_hint() and (_is_only_far_model or not PlacedScene.holds(self)):
+	if Engine.is_editor_hint() and (not _file_of_insides.is_empty() or not PlacedScene.holds(self)):
 		return
 	if level == null:
 		push_warning("%s has no DetailLevel, so it is always drawn." % get_path())
@@ -58,14 +59,47 @@ func drop_far_model() -> void:
 	old_model.queue_free()
 
 
+## Only stays on in the editor, for a building without its insides. Editable Children and Make Local turn
+## the building into nodes that are saved with the open scene, so then it has to be whole.
+func _process(_delta: float) -> void:
+	if _file_of_insides.is_empty():
+		set_process(false)
+	elif not PlacedScene.is_piece_of_open_scene(self):
+		_load_insides()
+
+
 ## Safe for the open scene: Godot saves a placed scene as a link to its file, never the parts inside.
 func _keep_only_far_model() -> void:
-	_is_only_far_model = true
-	far_model.visibility_range_begin = 0.0
-	for part in get_children():
-		# What was added to the building in the open scene has another owner, and stays.
-		if part != far_model and part.owner == self:
-			part.free()
+	if _file_of_insides.is_empty():
+		_file_of_insides = scene_file_path
+		far_model.visibility_range_begin = 0.0
+		for part in get_children():
+			# What was added to the building in the open scene has another owner, and stays.
+			if part != far_model and part.owner == self:
+				part.free()
+	set_process(true)
+
+
+func _load_insides() -> void:
+	var whole: DetailGroup = load(_file_of_insides).instantiate(PackedScene.GEN_EDIT_STATE_INSTANCE)
+	_file_of_insides = ""
+	far_model.visibility_range_begin = whole.far_model.visibility_range_begin
+	var path_to_source := whole.get_path_to(whole.far_model.source)
+	var parts := whole.find_children("*", "", true, false).filter(
+		func(part: Node) -> bool: return part.owner == whole)
+	for part: Node in parts:
+		part.owner = null
+	for child in whole.get_children():
+		if child != whole.far_model:
+			whole.remove_child(child)
+			add_child(child)
+	# After Make Local the parts belong to the open scene, like the building itself.
+	var new_owner: Node = owner if scene_file_path.is_empty() else self
+	for part: Node in parts:
+		if is_ancestor_of(part):
+			part.owner = new_owner
+	far_model.source = get_node(path_to_source)
+	whole.free()
 
 
 func _adopt_children(parent: Node) -> void:
