@@ -12,8 +12,8 @@ it in the Inspector. Ctrl+Z undoes every step.
 4. Press F6 to walk through the map from its `PlayerStart`.
 
 **Open** works on every map, and on `samples/showcase/sample_valley.tscn`, the demo map with every asset.
-Buildings placed in a map show no outlines of the collision and lamps inside them, because thousands of
-those made the editor slow. Open the building's own scene to see them.
+Big buildings show only their outside while you edit a map, because their thousands of parts made the
+editor freeze. Open the building's own scene to work inside it. Playing the map shows everything.
 
 | Tool | What it does |
 | --- | --- |
