@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/wall_concrete_8m_j_tall_vent.res" id="1_uah4j"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ahuhm"]
+size = Vector3(0.37, 5, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a6xoa"]
+size = Vector3(6.37, 5, 0.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xcybg"]
+size = Vector3(0.9599999, 4.06, 0.15)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_0sltc"]
+size = Vector3(0.33, 4.96, 0.10999999)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_g6fxq"]
+size = Vector3(6.33, 4.96, 0.10999999)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_co2bh"]
+size = Vector3(1, 4.02, 0.10999999)
+
+[node name="WallConcrete8mJTallVent" type="StaticBody3D" unique_id=1478859204]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1712356712]
+mesh = ExtResource("1_uah4j")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=2052578041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.185, 2.5, 0.075)
+shape = SubResource("BoxShape3D_ahuhm")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1060724177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.515, 2.5, 0.075)
+shape = SubResource("BoxShape3D_a6xoa")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=107063482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.84999996, 2.03, 0.075)
+shape = SubResource("BoxShape3D_xcybg")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1958163029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18499999, 2.5, 0.075)
+occluder = SubResource("BoxOccluder3D_0sltc")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1735269180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.515, 2.5, 0.075)
+occluder = SubResource("BoxOccluder3D_g6fxq")
+
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=1474596033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 2.03, 0.075)
+occluder = SubResource("BoxOccluder3D_co2bh")

@@ -8,175 +8,142 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_corner.tscn" id="6_yd2d4"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_half.tscn" id="7_fm4vo"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_drop_end.tscn" id="8_5fayx"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_top_right.tscn" id="9_f2fw6"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_bottom_right.tscn" id="10_emo40"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_1m.tscn" id="11_ufayc"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_half.tscn" id="12_op1gc"]
-[ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_cupboard_tall.tscn" id="22_fyceg"]
-[ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame.tscn" id="23_86nj3"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_hall.tscn" id="x_lowered_ceiling_tower_hall"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_left.tscn" id="x_lowered_ceiling_tower_left"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_right.tscn" id="x_lowered_ceiling_tower_right"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_corridor.tscn" id="x_lowered_ceiling_tower_corridor"]
-[ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_tower_washroom.tscn" id="x_lowered_ceiling_tower_washroom"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame_wall.tscn" id="x_vent_frame_wall"]
 
 [node name="FloorVents" type="Node3D" unique_id=1880611294]
 
 [node name="Ducts" type="Node3D" parent="." unique_id=1561772146]
 
 [node name="VentDuct2m" parent="Ducts" unique_id=441325906 instance=ExtResource("1_igk0i")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.15, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.15, 4.24, -5)
 
 [node name="VentTee" parent="Ducts" unique_id=1246481169 instance=ExtResource("2_fcprv")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 2.65, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 2.65, 4.24, -5)
 
 [node name="VentDuct4m" parent="Ducts" unique_id=1230040888 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.15, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.15, 4.24, -5)
 
 [node name="VentDrop" parent="Ducts" unique_id=1778067779 instance=ExtResource("4_dmkgd")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.6500006, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.65, 4.24, -5)
 
 [node name="VentDuct4m2" parent="Ducts" unique_id=1654325807 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8.150001, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8.15, 4.24, -5)
 
 [node name="VentDuct4m3" parent="Ducts" unique_id=1656091815 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 12.150001, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 12.15, 4.24, -5)
 
 [node name="VentDrop2" parent="Ducts" unique_id=139830536 instance=ExtResource("4_dmkgd")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.650002, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.65, 4.24, -5)
 
 [node name="VentDuct4m4" parent="Ducts" unique_id=1275569462 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 17.150002, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 17.15, 4.24, -5)
 
 [node name="VentDuct4m5" parent="Ducts" unique_id=91218321 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 21.150002, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 21.15, 4.24, -5)
 
 [node name="VentDuct1m" parent="Ducts" unique_id=966022515 instance=ExtResource("5_t2bo0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 25.150002, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 25.15, 4.24, -5)
 
 [node name="VentCorner" parent="Ducts" unique_id=1392300422 instance=ExtResource("6_yd2d4")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 26.650002, 3.0800002, -5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 26.65, 4.24, -5)
 
 [node name="VentDuct4m6" parent="Ducts" unique_id=484914679 instance=ExtResource("3_glvr0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -5.5000005)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -5.5)
 
 [node name="VentDuct1m2" parent="Ducts" unique_id=1595108166 instance=ExtResource("5_t2bo0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -9.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -9.5)
 
 [node name="VentDrop3" parent="Ducts" unique_id=1509435669 instance=ExtResource("4_dmkgd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -11.000001)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -11)
 
 [node name="VentDuct4m7" parent="Ducts" unique_id=1843972171 instance=ExtResource("3_glvr0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -11.500001)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -11.5)
 
 [node name="VentDrop4" parent="Ducts" unique_id=508517814 instance=ExtResource("4_dmkgd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -16)
 
 [node name="VentDuct4m8" parent="Ducts" unique_id=505457862 instance=ExtResource("3_glvr0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -16.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -16.5)
 
 [node name="VentDuct1m3" parent="Ducts" unique_id=1643999000 instance=ExtResource("5_t2bo0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -20.500002)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -20.5)
 
 [node name="VentCorner2" parent="Ducts" unique_id=555233668 instance=ExtResource("6_yd2d4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.650002, 3.0800002, -22.000002)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.65, 4.24, -22)
 
 [node name="VentDuct4m9" parent="Ducts" unique_id=847547099 instance=ExtResource("3_glvr0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 3.0800002, -5.5000005)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 4.24, -5.5)
 
 [node name="VentDuct1m4" parent="Ducts" unique_id=1198453302 instance=ExtResource("5_t2bo0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 3.0800002, -9.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 4.24, -9.5)
 
 [node name="VentDrop5" parent="Ducts" unique_id=1033202961 instance=ExtResource("4_dmkgd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 3.0800002, -11.000001)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 4.24, -11)
 
 [node name="VentDuct4m10" parent="Ducts" unique_id=1003417446 instance=ExtResource("3_glvr0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 3.0800002, -11.500001)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 4.24, -11.5)
 
 [node name="VentDrop6" parent="Ducts" unique_id=305678315 instance=ExtResource("4_dmkgd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 3.0800002, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 4.24, -16)
 
 [node name="VentDuct4m11" parent="Ducts" unique_id=2120070235 instance=ExtResource("3_glvr0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 3.0800002, -16.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 4.24, -16.5)
 
 [node name="VentDuct1m5" parent="Ducts" unique_id=1250028243 instance=ExtResource("5_t2bo0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 3.0800002, -20.500002)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 4.24, -20.5)
 
 [node name="VentCorner3" parent="Ducts" unique_id=1816758349 instance=ExtResource("6_yd2d4")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.65, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.65, 4.24, -22)
 
 [node name="VentDuct4m12" parent="Ducts" unique_id=488837800 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.15, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 3.15, 4.24, -22)
 
 [node name="VentDrop7" parent="Ducts" unique_id=1302650133 instance=ExtResource("4_dmkgd")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.6500006, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.65, 4.24, -22)
 
 [node name="VentDuct4m13" parent="Ducts" unique_id=365351867 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8.150001, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 8.15, 4.24, -22)
 
 [node name="VentDuct2m2" parent="Ducts" unique_id=1272332838 instance=ExtResource("1_igk0i")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 12.150001, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 12.15, 4.24, -22)
 
 [node name="VentDuct1m6" parent="Ducts" unique_id=1472593754 instance=ExtResource("5_t2bo0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 14.150001, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 14.15, 4.24, -22)
 
 [node name="VentTee2" parent="Ducts" unique_id=1330623418 instance=ExtResource("2_fcprv")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 15.650001, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 15.65, 4.24, -22)
 
 [node name="VentDuct4m14" parent="Ducts" unique_id=877383963 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.150002, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.15, 4.24, -22)
 
 [node name="VentDuctHalf" parent="Ducts" unique_id=519057577 instance=ExtResource("7_fm4vo")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 20.150002, 3.0800002, -22.000002)
-
-[node name="VentTee3" parent="Ducts" unique_id=1422327731 instance=ExtResource("2_fcprv")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 20.15, 4.24, -22)
 
 [node name="VentDuct4m15" parent="Ducts" unique_id=1116498058 instance=ExtResource("3_glvr0")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 21.650002, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 21.65, 4.24, -22)
 
 [node name="VentDuctHalf2" parent="Ducts" unique_id=1618151714 instance=ExtResource("7_fm4vo")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 25.650002, 3.0800002, -22.000002)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 25.65, 4.24, -22)
 
 [node name="VentDuct2m3" parent="Ducts" unique_id=240206108 instance=ExtResource("1_igk0i")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.650001, 3.0800002, -21.500002)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.65, 4.24, -21.5)
 
-[node name="WashroomDrop" parent="Ducts" unique_id=458542706 instance=ExtResource("8_5fayx")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.650001, 3.0800002, -19)
+[node name="CorridorDrop" parent="Ducts" instance=ExtResource("4_dmkgd")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 21.15, 4.24, -22)
 
-[node name="VentShaftTopRight" parent="Ducts" unique_id=1755185150 instance=ExtResource("9_f2fw6")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 3.0800002, -21.000002)
+[node name="WashroomTee" parent="Ducts" instance=ExtResource("2_fcprv")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 15.65, 4.24, -19)
 
-[node name="VentShaftBottomRight" parent="Ducts" unique_id=1780477347 instance=ExtResource("10_emo40")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 0.58000004, -21.000002)
+[node name="WashroomDuct" parent="Ducts" instance=ExtResource("7_fm4vo")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.15, 4.24, -19)
 
-[node name="VentShaft1m" parent="Ducts" unique_id=529506123 instance=ExtResource("11_ufayc")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 1.08, -21.000002)
+[node name="WashroomDrop" parent="Ducts" instance=ExtResource("8_5fayx")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 17.15, 4.24, -19)
 
-[node name="VentShaftHalf" parent="Ducts" unique_id=261049611 instance=ExtResource("12_op1gc")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 21.150002, 2.0800002, -21.000002)
-
-[node name="Ceilings" type="Node3D" parent="." unique_id=1596106827]
-
-[node name="LoweredCeilingTowerHall" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_hall")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.52, -4.4)
-
-[node name="LoweredCeilingTowerLeft" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_left")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.52, -12)
-
-[node name="LoweredCeilingTowerRight" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_right")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2.52, -12)
-
-[node name="LoweredCeilingTowerCorridor" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_corridor")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.52, -20)
-
-[node name="LoweredCeilingTowerWashroom" parent="Ceilings" instance=ExtResource("x_lowered_ceiling_tower_washroom")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2.52, -16)
+[node name="StairDuct" parent="Ducts" instance=ExtResource("5_t2bo0")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 14.15, 4.24, -19)
 
 [node name="Grates" type="Node3D" parent="." unique_id=1933867728]
 
-[node name="VentCupboardTall" parent="Grates" unique_id=106802136 instance=ExtResource("22_fyceg")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 21.150002, 0.05, -21.000002)
-
-[node name="CorridorGrate" parent="Grates" unique_id=1875407773 instance=ExtResource("23_86nj3")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 21.150002, 0.58000004, -21.570002)
+[node name="StairGrate" parent="Grates" instance=ExtResource("x_vent_frame_wall")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 13.85, 4.24, -19)

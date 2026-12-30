@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/ceiling_panel_10x12_vent_right.res" id="1_xmenm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yqmio"]
+size = Vector3(4.19, 0.05, 12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rx44x"]
+size = Vector3(4.89, 0.05, 12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uxy3h"]
+size = Vector3(0.9200001, 0.05, 7.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e8r8x"]
+size = Vector3(0.9200001, 0.05, 3.54)
+
+[node name="CeilingPanel10x12VentRight" type="StaticBody3D" unique_id=226270035]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=513072925]
+visibility_range_end = 85.0
+mesh = ExtResource("1_xmenm")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1482232313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.095, 0.025, -6)
+shape = SubResource("BoxShape3D_yqmio")
+
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=21002731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5550003, 0.025, -6)
+shape = SubResource("BoxShape3D_rx44x")
+
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1366056623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 0.025, -8.23)
+shape = SubResource("BoxShape3D_uxy3h")
+
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1843276505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 0.025, -1.77)
+shape = SubResource("BoxShape3D_e8r8x")

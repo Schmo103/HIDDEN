@@ -151,11 +151,18 @@ func _climb(direction: Vector3) -> void:
 	if _is_pushing_over_edge(direction):
 		velocity.y = climb_speed
 	if is_going_down:
-		# Lines up with the ladder, which guides the feet into a narrow hatch from above.
-		var to_ladder := ladder.global_position - global_position
-		to_ladder.y = 0.0
-		velocity = (to_ladder * STEER_TO_LADDER).limit_length(crawl_speed)
+		# Guides the feet into a narrow hatch from above.
+		_line_up_with(ladder)
 		velocity.y = -climb_speed * absf(towards_rungs)
+	elif ladder.centres(self):
+		_line_up_with(ladder)
+
+
+func _line_up_with(ladder: Ladder) -> void:
+	var to_ladder := ladder.global_position - global_position
+	var steering := Vector2(to_ladder.x, to_ladder.z) * STEER_TO_LADDER
+	steering = steering.limit_length(crawl_speed)
+	velocity = Vector3(steering.x, velocity.y, steering.y)
 
 
 ## Slower when carrying a lot.
@@ -185,8 +192,9 @@ func _update_height(delta: float) -> void:
 	elif Input.is_action_pressed("crouch"):
 		wanted = crouching_height
 	# On a ladder nobody stands up, so a climb inside a narrow shaft stays a crawl.
+	# Bumping their head makes them tuck in, to fit into a vent above them.
 	if not ladders.is_empty() and not is_on_floor():
-		wanted = minf(wanted, capsule.height)
+		wanted = crawling_height if is_on_ceiling() else minf(wanted, capsule.height)
 	var free_height := _free_height()
 	if free_height < crouching_height:
 		wanted = crawling_height

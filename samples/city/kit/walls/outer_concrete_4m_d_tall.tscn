@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/walls/meshes/outer_concrete_4m_d_tall.res" id="1_mtcry"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xoqyy"]
+size = Vector3(4, 5, 0.45)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_p1phy"]
+size = Vector3(3.96, 4.96, 0.41)
+
+[node name="OuterConcrete4mDTall" type="StaticBody3D" unique_id=1131190420]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=70484247]
+mesh = ExtResource("1_mtcry")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1147598275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2.5, 0.225)
+shape = SubResource("BoxShape3D_xoqyy")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1116148754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2.5, 0.225)
+occluder = SubResource("BoxOccluder3D_p1phy")

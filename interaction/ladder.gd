@@ -15,6 +15,11 @@ func into_wall() -> Vector3:
 	return -global_basis.z.normalized()
 
 
+## True where the climber has to be right in the middle to fit through.
+func centres(_climber: Player) -> bool:
+	return false
+
+
 func _on_body_entered(body: Node3D) -> void:
 	if body is Player:
 		body.ladders.append(self)

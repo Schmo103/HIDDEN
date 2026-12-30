@@ -272,13 +272,13 @@ transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 0.73, -66.850006
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 8.7300005, -61.950005)
 
 [node name="Tower2Vent4" parent="Tunnels/ClosedVents" unique_id=1403234138 instance=ExtResource("x_vent_louvre")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 11.2300005, -61.950005)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15, 12.39, -61.95)
 
 [node name="Tower2Vent5" parent="Tunnels/ClosedVents" unique_id=1192306689 instance=ExtResource("x_vent_louvre")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 16.730001, -61.950005)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15, 18.73, -61.95)
 
 [node name="Tower2Vent6" parent="Tunnels/ClosedVents" unique_id=40453097 instance=ExtResource("x_vent_louvre")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 19.230001, -61.950005)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15, 22.39, -61.95)
 
 [node name="Apartment2Storey1Vent" parent="Tunnels/ClosedVents" unique_id=1859778695 instance=ExtResource("x_vent_louvre")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.840001, 7.3900003, -109.15)
@@ -293,13 +293,13 @@ transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.840001, 7.3900003, -66.8
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.840001, 14.39, -66.850006)
 
 [node name="Tower2Floor4Vent" parent="Tunnels/ClosedVents" unique_id=1992116870 instance=ExtResource("x_vent_louvre")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 23.230001, -61.950005)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15, 27.39, -61.95)
 
 [node name="Tower2Floor7Vent" parent="Tunnels/ClosedVents" unique_id=1808684397 instance=ExtResource("x_vent_louvre")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 35.230003, -61.950005)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15, 42.39, -61.95)
 
 [node name="Tower2Floor9Vent" parent="Tunnels/ClosedVents" unique_id=160837539 instance=ExtResource("x_vent_louvre")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15.000001, 43.230003, -61.950005)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 15, 52.39, -61.95)
 
 [node name="SewerMain" parent="Tunnels" unique_id=88254585 instance=ExtResource("x_sewer_main")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -38.25)
@@ -460,7 +460,7 @@ fov = 74.0
 far = 900.0
 
 [node name="Office" type="Camera3D" parent="Views" unique_id=1366620461]
-transform = Transform3D(-0.918652, 0.0150328, -0.394782, 0, 0.999276, 0.0380513, 0.395068, 0.0349559, -0.917987, 10.7, 33.95, -60.8)
+transform = Transform3D(-0.918652, 0.0150328, -0.394782, 0, 0.999276, 0.0380513, 0.395068, 0.0349559, -0.917987, 10.7, 39.95, -60.8)
 fov = 74.0
 far = 900.0
 
@@ -470,12 +470,12 @@ fov = 74.0
 far = 900.0
 
 [node name="Canteen" type="Camera3D" parent="Views" unique_id=1788711697]
-transform = Transform3D(-0.918652, 0.0150328, -0.394782, 0, 0.999276, 0.0380513, 0.395068, 0.0349559, -0.917987, 10.7, 17.95, -60.8)
+transform = Transform3D(-0.918652, 0.0150328, -0.394782, 0, 0.999276, 0.0380513, 0.395068, 0.0349559, -0.917987, 10.7, 19.95, -60.8)
 fov = 74.0
 far = 900.0
 
 [node name="ControlRoom" type="Camera3D" parent="Views" unique_id=1454048474]
-transform = Transform3D(0.640184, -0.0576958, 0.766052, 0, 0.997176, 0.0751031, -0.768221, -0.0480798, 0.638376, 21.2, 62.15, -39)
+transform = Transform3D(0.640184, -0.0576958, 0.766052, 0, 0.997176, 0.0751031, -0.768221, -0.0480798, 0.638376, 21.2, 75.15, -39)
 fov = 74.0
 far = 900.0
 
@@ -490,7 +490,7 @@ fov = 74.0
 far = 900.0
 
 [node name="Vent" type="Camera3D" parent="Views" unique_id=817243183]
-transform = Transform3D(1, 0, 0, 0, 0.999978, 0.00666652, 0, -0.00666652, 0.999978, -15, 11.2, -38.5)
+transform = Transform3D(1, 0, 0, 0, 0.999978, 0.00666652, 0, -0.00666652, 0.999978, -15, 12.36, -38.5)
 fov = 72.0
 far = 900.0
 

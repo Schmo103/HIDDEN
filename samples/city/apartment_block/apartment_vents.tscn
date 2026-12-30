@@ -16,6 +16,8 @@
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_tee_right.tscn" id="14_hpoij"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_shaft_top_both.tscn" id="15_gl4i8"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/ceilings/lowered_ceiling_concrete_8x5.tscn" id="x_lowered_ceiling_concrete_8x5"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_duct_67cm.tscn" id="x_vent_duct_67cm"]
+[ext_resource type="PackedScene" path="res://samples/city/vent_fittings/vent_exit.tscn" id="x_vent_exit"]
 
 [node name="ApartmentVents" type="Node3D" unique_id=371597092]
 script = ExtResource("1_5uylb")
@@ -59,9 +61,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 7.2400002, -6.8)
 
 [node name="VentShaft34Cm" parent="Storey1" unique_id=931313724 instance=ExtResource("11_p0wie")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 7.7400002, -6.8)
-
-[node name="VentLouvre" parent="Storey1" unique_id=1557587584 instance=ExtResource("12_7rgdm")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82000005, 7.2400002, -7.6400003)
 
 [node name="VentDuct4m" parent="Storey1" unique_id=1230040888 instance=ExtResource("13_xsxpr")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 15.820001, 7.2400002, -7.6400003)
@@ -142,9 +141,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 13.580001, -6.8)
 [node name="VentShaftTopBoth" parent="Storey3" unique_id=1184775092 instance=ExtResource("15_gl4i8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.5, 14.240001, -6.8)
 
-[node name="VentLouvre" parent="Storey3" unique_id=932151107 instance=ExtResource("12_7rgdm")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82000005, 14.240001, -7.6400003)
-
 [node name="VentDuct1m2" parent="Storey3" unique_id=1282669980 instance=ExtResource("5_1tvyb")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8.820001, 14.240001, -7.6400003)
 
@@ -162,17 +158,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 13.715, -7.09)
 
 [node name="ClosedEnds" type="Node3D" parent="." unique_id=53566937]
 
-[node name="Flat41Left" parent="ClosedEnds" unique_id=1256900900 instance=ExtResource("12_7rgdm")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82000005, 17.740002, -7.6400003)
-
 [node name="Flat41Right" parent="ClosedEnds" unique_id=1226417895 instance=ExtResource("12_7rgdm")]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.82, 17.740002, -7.6400003)
 
 [node name="Flat44Left" parent="ClosedEnds" unique_id=1498366078 instance=ExtResource("12_7rgdm")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 28.820002, 17.740002, -7.6400003)
-
-[node name="Flat44Right" parent="ClosedEnds" unique_id=1246290579 instance=ExtResource("12_7rgdm")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 35.820004, 17.740002, -7.6400003)
 
 [node name="Flat52Left" parent="ClosedEnds" unique_id=47100843 instance=ExtResource("12_7rgdm")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 8.820001, 21.240002, -7.6400003)
@@ -185,9 +175,6 @@ transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20.820002, 21.240002, -7.640
 
 [node name="Flat53Right" parent="ClosedEnds" unique_id=1601874253 instance=ExtResource("12_7rgdm")]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 27.820002, 21.240002, -7.6400003)
-
-[node name="Flat61Left" parent="ClosedEnds" unique_id=445269931 instance=ExtResource("12_7rgdm")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82000005, 24.740002, -7.6400003)
 
 [node name="Flat61Right" parent="ClosedEnds" unique_id=623429628 instance=ExtResource("12_7rgdm")]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 7.82, 24.740002, -7.6400003)
@@ -207,5 +194,34 @@ transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 15.820001, 28.240002, -7.640
 [node name="Flat74Left" parent="ClosedEnds" unique_id=984524805 instance=ExtResource("12_7rgdm")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 28.820002, 28.240002, -7.6400003)
 
-[node name="Flat74Right" parent="ClosedEnds" unique_id=219407469 instance=ExtResource("12_7rgdm")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 35.820004, 28.240002, -7.6400003)
+[node name="Exits" type="Node3D" parent="."]
+
+[node name="LeftDuct1" parent="Exits" instance=ExtResource("x_vent_duct_67cm")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82, 7.24, -7.64)
+
+[node name="LeftExit1" parent="Exits" instance=ExtResource("x_vent_exit")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.15, 7.24, -7.64)
+
+[node name="LeftDuct3" parent="Exits" instance=ExtResource("x_vent_duct_67cm")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82, 14.24, -7.64)
+
+[node name="LeftExit3" parent="Exits" instance=ExtResource("x_vent_exit")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.15, 14.24, -7.64)
+
+[node name="LeftDuct4" parent="Exits" instance=ExtResource("x_vent_duct_67cm")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82, 17.74, -7.64)
+
+[node name="LeftExit4" parent="Exits" instance=ExtResource("x_vent_exit")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.15, 17.74, -7.64)
+
+[node name="LeftDuct6" parent="Exits" instance=ExtResource("x_vent_duct_67cm")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.82, 24.74, -7.64)
+
+[node name="LeftExit6" parent="Exits" instance=ExtResource("x_vent_exit")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.15, 24.74, -7.64)
+
+[node name="RightExit4" parent="Exits" instance=ExtResource("x_vent_exit")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 35.85, 17.74, -7.64)
+
+[node name="RightExit7" parent="Exits" instance=ExtResource("x_vent_exit")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 35.85, 28.24, -7.64)

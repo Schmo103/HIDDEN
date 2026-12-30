@@ -10,6 +10,7 @@ Small parts that make things in the world usable. Drop them onto any scene; noth
 | A sliding or blast door | `SlidingDoor` | Same as `Door`, set `slide` |
 | Furniture that gets knocked over | `LooseProp` | Script on a `RigidBody3D` root. It costs nothing until something touches it |
 | A ladder | `Ladder` | `Area3D` around the rungs, which are on its -Z side. Stacked ladders climb as one |
+| A vent or hatch to climb up into | `ClimbOpening` | `Area3D` just below the lip, with the grate as its `cover`. Works while that is open |
 | A lift | `Lift` and `LiftLanding` | See below |
 
 `Door` and `SlidingDoor` share `Openable`: `locked`, `openness` (preview it in the editor), `seconds_to_open`,

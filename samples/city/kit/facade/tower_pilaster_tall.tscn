@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/facade/meshes/tower_pilaster_tall.res" id="1_8d08v"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i2nub"]
+size = Vector3(0.5, 5, 0.3)
+
+[node name="TowerPilasterTall" type="StaticBody3D" unique_id=2014797387]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=394723584]
+mesh = ExtResource("1_8d08v")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1671351320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+shape = SubResource("BoxShape3D_i2nub")

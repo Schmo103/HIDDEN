@@ -2,6 +2,7 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_frame_deep.res" id="1_4cm8r"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_grate.tscn" id="2_od6nb"]
+[ext_resource type="Script" path="res://interaction/climb_opening.gd" id="climb"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_trk75"]
 size = Vector3(0.05, 1, 0.47)
@@ -14,6 +15,9 @@ size = Vector3(0.05, 1, 0.47)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_jaqnh"]
 size = Vector3(1, 0.05, 0.47)
+
+[sub_resource type="BoxShape3D" id="climb_space"]
+size = Vector3(0.9, 0.44, 0.8)
 
 [node name="VentFrameDeep" type="StaticBody3D" unique_id=827653736]
 
@@ -38,3 +42,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, -0.235)
 shape = SubResource("BoxShape3D_jaqnh")
 
 [node name="Grate" parent="." unique_id=173134337 instance=ExtResource("2_od6nb")]
+
+[node name="ClimbOpening" type="Area3D" parent="." node_paths=PackedStringArray("cover")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.45, 0)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("climb")
+cover = NodePath("../Grate")
+
+[node name="Shape1" type="CollisionShape3D" parent="ClimbOpening"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12, 0.1)
+shape = SubResource("climb_space")

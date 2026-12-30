@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/landing_3p7x1p35.res" id="1_2kqkq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_htufr"]
+size = Vector3(3.7, 0.2, 1.3499985)
+
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_4w05e"]
+size = Vector3(3.66, 0.16, 1.3099942)
+
+[node name="Landing3p7x1p35" type="StaticBody3D" unique_id=249925423]
+
+[node name="Model" type="MeshInstance3D" parent="." unique_id=1355682592]
+mesh = ExtResource("1_2kqkq")
+
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1927300200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.85, -0.1, -0.67499924)
+shape = SubResource("BoxShape3D_htufr")
+
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1751503740]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.85, -0.10000001, -0.6749971)
+occluder = SubResource("BoxOccluder3D_4w05e")

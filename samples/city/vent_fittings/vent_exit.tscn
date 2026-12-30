@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_sleeve.tscn" id="1_tywy0"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_frame.tscn" id="2_14a75"]
+
+[node name="VentExit" type="Node3D" unique_id=1324600917]
+
+[node name="VentSleeve" parent="." unique_id=1942543009 instance=ExtResource("1_tywy0")]
+
+[node name="VentFrame" parent="." unique_id=1875407773 instance=ExtResource("2_14a75")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -0.63)

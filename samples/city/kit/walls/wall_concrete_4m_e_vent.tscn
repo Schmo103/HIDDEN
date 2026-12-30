@@ -9,63 +9,49 @@ size = Vector3(0.52, 3.6, 0.15)
 size = Vector3(2.52, 3.6, 0.15)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_j1lc7"]
-size = Vector3(0.96000004, 0.049999744, 0.15)
+size = Vector3(0.96000004, 0.05, 0.15)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_v6qlq"]
-size = Vector3(0.96000004, 1.54, 0.15)
+size = Vector3(0.96000004, 2.59, 0.15)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_8flny"]
-size = Vector3(0.96000004, 0.09000015, 0.15)
-
-[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_fibj1"]
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_8flny"]
 size = Vector3(0.48, 3.56, 0.10999999)
 
-[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_38r1p"]
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_fibj1"]
 size = Vector3(2.48, 3.56, 0.10999999)
 
-[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_0e7j6"]
-size = Vector3(1, 1.5, 0.10999999)
+[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_38r1p"]
+size = Vector3(1, 2.55, 0.10999999)
 
-[sub_resource type="BoxOccluder3D" id="BoxOccluder3D_jolq1"]
-size = Vector3(1, 0.05000019, 0.10999999)
+[node name="WallConcrete4mEVent" type="StaticBody3D" unique_id=1823777736]
 
-[node name="WallConcrete4mEVent" type="StaticBody3D" unique_id=1472720122]
-
-[node name="Model" type="MeshInstance3D" parent="." unique_id=456234436]
+[node name="Model" type="MeshInstance3D" parent="." unique_id=433495834]
 mesh = ExtResource("1_veecq")
 
-[node name="Shape1" type="CollisionShape3D" parent="." unique_id=311606741]
+[node name="Shape1" type="CollisionShape3D" parent="." unique_id=1483077123]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 1.8, 0.075)
 shape = SubResource("BoxShape3D_3ssri")
 
-[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1655105033]
+[node name="Shape2" type="CollisionShape3D" parent="." unique_id=1951895971]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.74, 1.8, 0.075)
 shape = SubResource("BoxShape3D_0mo07")
 
-[node name="Shape3" type="CollisionShape3D" parent="." unique_id=1504016259]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.024999872, 0.075)
+[node name="Shape3" type="CollisionShape3D" parent="." unique_id=2133400103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.025, 0.075)
 shape = SubResource("BoxShape3D_j1lc7")
 
-[node name="Shape4" type="CollisionShape3D" parent="." unique_id=1006271674]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.7799997, 0.075)
+[node name="Shape4" type="CollisionShape3D" parent="." unique_id=755343248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.3049998, 0.075)
 shape = SubResource("BoxShape3D_v6qlq")
 
-[node name="Shape5" type="CollisionShape3D" parent="." unique_id=1042127187]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.5549998, 0.075)
-shape = SubResource("BoxShape3D_8flny")
-
-[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1825503482]
+[node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1927069346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 1.8, 0.075)
+occluder = SubResource("BoxOccluder3D_8flny")
+
+[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1502020473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.74, 1.8, 0.075)
 occluder = SubResource("BoxOccluder3D_fibj1")
 
-[node name="Occluder2" type="OccluderInstance3D" parent="." unique_id=1476499738]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.74, 1.8, 0.075)
+[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=1338922332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.3049998, 0.075)
 occluder = SubResource("BoxOccluder3D_38r1p")
-
-[node name="Occluder3" type="OccluderInstance3D" parent="." unique_id=1651607512]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.7799997, 0.075)
-occluder = SubResource("BoxOccluder3D_0e7j6")
-
-[node name="Occluder4" type="OccluderInstance3D" parent="." unique_id=577980494]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.5549998, 0.075)
-occluder = SubResource("BoxOccluder3D_jolq1")
