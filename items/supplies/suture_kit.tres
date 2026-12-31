@@ -3,12 +3,17 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/supplies/suture_kit.png" id="2_icon"]
 [ext_resource type="Script" path="res://survival/effects/treatment.gd" id="effect"]
+[ext_resource type="Script" path="res://inventory/uses/body_use.gd" id="use"]
 
 [sub_resource type="Resource" id="Effect"]
 script = ExtResource("effect")
 verb = "Stitch"
 seconds = 6.0
 care = 4
+
+[sub_resource type="Resource" id="Use"]
+script = ExtResource("use")
+verb = "Stitch"
 
 [resource]
 script = ExtResource("1_data")
@@ -21,3 +26,4 @@ icon_angle = Vector3(55, 0, 0)
 scene = "res://items/supplies/suture_kit.tscn"
 effect = SubResource("Effect")
 uses = 4
+use = SubResource("Use")

@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="ToolJob" format=3]
+
+[ext_resource type="Script" path="res://interaction/tools/tool_job.gd" id="1_job"]
+[ext_resource type="Script" path="res://interaction/tools/tool_way.gd" id="2_way"]
+
+[sub_resource type="Resource" id="way_1"]
+script = ExtResource("2_way")
+tool = 1
+verb = "Unscrew"
+time = 1.6
+
+[sub_resource type="Resource" id="way_2"]
+script = ExtResource("2_way")
+tool = 2
+verb = "Pry apart"
+recovered = 0.75
+
+[sub_resource type="Resource" id="way_3"]
+script = ExtResource("2_way")
+tool = 6
+verb = "Saw up"
+time = 1.4
+recovered = 0.75
+
+[sub_resource type="Resource" id="way_4"]
+script = ExtResource("2_way")
+tool = 3
+verb = "Smash"
+recovered = 0.5
+
+[sub_resource type="Resource" id="way_5"]
+script = ExtResource("2_way")
+tool = 5
+verb = "Chop up"
+time = 0.5
+recovered = 0.5
+
+[resource]
+script = ExtResource("1_job")
+ways = Array[ExtResource("2_way")]([SubResource("way_1"), SubResource("way_2"), SubResource("way_3"), SubResource("way_4"), SubResource("way_5")])

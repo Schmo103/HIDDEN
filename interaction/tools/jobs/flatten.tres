@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ToolJob" format=3]
+
+[ext_resource type="Script" path="res://interaction/tools/tool_job.gd" id="1_job"]
+[ext_resource type="Script" path="res://interaction/tools/tool_way.gd" id="2_way"]
+
+[sub_resource type="Resource" id="way_1"]
+script = ExtResource("2_way")
+tool = 3
+verb = "Flatten"
+
+[resource]
+script = ExtResource("1_job")
+ways = Array[ExtResource("2_way")]([SubResource("way_1")])

@@ -21,6 +21,20 @@ extends Resource
 ## The scene that lies in the world, with a Collectable in it.
 @export_file("*.tscn") var scene := ""
 
+@export_group("In the hands")
+## Keeps both hands busy.
+@export var two_handed := false
+## The jobs it can be used for by holding E.
+@export var tools: Array[Tool.Kind] = []
+## How fast it works. A power drill is quicker than a screwdriver, and a pipe is a poor crowbar.
+@export_range(0.1, 5.0, 0.05) var tool_speed := 1.0
+## What a click does while it is the active item.
+@export var use: ItemUse
+## Where the hand holds the model, as a part of its size. The middle is (0.5, 0.5, 0.5).
+@export var grip := Vector3(0.5, 0.5, 0.5)
+## How the model is turned in the hand.
+@export_custom(PROPERTY_HINT_NONE, "suffix:°") var hold_angle := Vector3.ZERO
+
 @export_group("Survival")
 ## What it does to the body when it is eaten or applied. Empty for most items.
 @export var effect: BodyEffect
@@ -43,6 +57,21 @@ func cells(turns := 0) -> Array[Vector2i]:
 ## Columns and rows it needs after a number of quarter turns.
 func size(turns := 0) -> Vector2i:
 	return _bounds(cells(turns))
+
+
+## Tools go straight to a free hand when they are picked up.
+func is_tool() -> bool:
+	return not tools.is_empty() or use is LightUse
+
+
+## How it handles, in one or two short sentences.
+func handling() -> String:
+	var sentences: Array[String] = ["Both hands." if two_handed else "One hand."]
+	if not tools.is_empty():
+		sentences.append("Works as %s." % Tool.list(tools, "and"))
+	if use:
+		sentences.append("Click: %s." % use.verb.to_lower())
+	return " ".join(sentences)
 
 
 static func _bounds(of_cells: Array[Vector2i]) -> Vector2i:

@@ -78,7 +78,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func _refresh() -> void:
 	if not visible:
 		return
-	if _task.is_valid() and _task_stack not in _carried():
+	if _task.is_valid() and _task_stack not in body.inventory.all_stacks():
 		_stop_task()
 	_figure.refresh()
 	_list_wounds()
@@ -104,7 +104,7 @@ func _list_wounds() -> void:
 func _list_food() -> void:
 	_clear(_food)
 	var listed: Array[ItemData] = []
-	for stack in _carried():
+	for stack in body.inventory.all_stacks():
 		var effect := stack.item.effect
 		if effect == null or effect is Treatment or stack.item in listed:
 			continue
@@ -123,7 +123,7 @@ func _find_tools() -> Dictionary[int, ItemStack]:
 	var tools: Dictionary[int, ItemStack] = {}
 	for care: int in WoundKind.CARE_NAMES:
 		tools[care] = null
-		for stack in _carried():
+		for stack in body.inventory.all_stacks():
 			var treatment := stack.item.effect as Treatment
 			if treatment and treatment.care & care and _is_simpler(stack, tools[care]):
 				tools[care] = stack
@@ -137,13 +137,6 @@ func _is_simpler(stack: ItemStack, than: ItemStack) -> bool:
 	var a: Treatment = stack.item.effect
 	var b: Treatment = than.item.effect
 	return a.care < b.care or (a.care == b.care and a.seconds < b.seconds)
-
-
-func _carried() -> Array[ItemStack]:
-	var stacks: Array[ItemStack] = []
-	for grid in body.inventory.storage():
-		stacks.append_array(grid.stacks)
-	return stacks
 
 
 func _start_treating(wound: Wound, care: WoundKind.Care) -> void:

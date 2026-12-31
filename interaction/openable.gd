@@ -48,8 +48,10 @@ func _ready() -> void:
 	if Engine.is_editor_hint():
 		set_physics_process(false)
 		return
-	_interactables.assign(find_children("*", "Interactable", true, false))
-	for interactable in _interactables:
+	for interactable: Interactable in find_children("*", "Interactable", true, false):
+		if interactable is Fastening:
+			continue
+		_interactables.append(interactable)
 		interactable.used.connect(toggle)
 		interactable.rammed.connect(ram)
 	goal = openness
@@ -84,6 +86,18 @@ func open(by: Node3D = null) -> void:
 
 func close() -> void:
 	goal = 0.0
+
+
+## Leaves an open hole, for a cover that was torn off.
+func remove_panels() -> void:
+	for part in _parts:
+		part.queue_free()
+	_parts.clear()
+	_interactables.clear()
+	_rammer = null
+	goal = 1.0
+	set_physics_process(false)
+	opened.emit()
 
 
 ## Bursts open for somebody running into it, who passes through while it swings.

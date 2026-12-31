@@ -1,6 +1,7 @@
 extends Camera3D
 ## Switches the sample valley between walking around and a fly camera.
-## V changes mode, number keys and left/right jump between ../Views, N switches day and night.
+## V changes mode, N switches day and night. While flying, number keys and left/right jump
+## between ../Views.
 
 @export var speed := 5.0
 @export var fast_speed := 20.0
@@ -11,7 +12,7 @@ extends Camera3D
 @export var night: LightingPreset
 @export var stats: Label
 
-const WALK_HELP := "WASD move   Shift sprint   Ctrl crouch   C crawl   Space jump   E use   F torch   Esc free mouse"
+const WALK_HELP := "WASD move   Shift sprint   Ctrl crouch   C crawl   Space jump   E interact   Tab inventory\n1 / 2 or wheel choose hand   F torch   Esc free mouse"
 const FLY_HELP := "right mouse + WASD/QE fly   1-9 or left/right change view"
 
 var _view_index := 0
@@ -75,7 +76,7 @@ func _handle_key(key: Key) -> void:
 		KEY_RIGHT:
 			go_to(_view_index + 1)
 		_:
-			if key >= KEY_1 and key <= KEY_9:
+			if current and key >= KEY_1 and key <= KEY_9:
 				go_to(key - KEY_1)
 
 

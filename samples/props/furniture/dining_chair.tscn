@@ -7,6 +7,7 @@
 [ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
 [ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/timber.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8f1wi"]
 size = Vector3(0.45, 0.46, 0.46)
@@ -35,6 +36,7 @@ shape = SubResource("BoxShape3D_back")
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "chair"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_wood"): 3,

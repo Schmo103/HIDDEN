@@ -21,6 +21,12 @@
 [ext_resource type="PackedScene" path="res://samples/props/furniture/armchair.tscn" id="19_2dhhq"]
 [ext_resource type="PackedScene" path="res://samples/props/furniture/stool.tscn" id="20_a137x"]
 [ext_resource type="PackedScene" path="res://samples/props/furniture/television.tscn" id="21_ry7kc"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/screwdriver.tscn" id="22_screwdriver"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/wrench.tscn" id="23_wrench"]
+[ext_resource type="PackedScene" path="res://samples/props/tools/fire_extinguisher.tscn" id="24_extinguisher"]
+[ext_resource type="PackedScene" path="res://items/supplies/disinfectant.tscn" id="disinfectant"]
+[ext_resource type="PackedScene" path="res://items/supplies/suture_kit.tscn" id="suture_kit"]
+[ext_resource type="PackedScene" path="res://items/supplies/painkillers.tscn" id="painkillers"]
 
 [node name="StartingGear" type="Node3D" unique_id=1504681244]
 
@@ -78,8 +84,26 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 0.745, -0.6)
 [node name="Crowbar" parent="." unique_id=48030082 instance=ExtResource("13_ylbfd")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.45, 0.745, -1.1)
 
+[node name="Disinfectant" parent="." instance=ExtResource("disinfectant")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.47, 0.745, 0.06)
+
+[node name="SutureKit" parent="." instance=ExtResource("suture_kit")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.58, 0.745, -0.62)
+
+[node name="Painkillers" parent="." instance=ExtResource("painkillers")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.46, 0.745, -0.1)
+
 [node name="Hammer" parent="." unique_id=250786691 instance=ExtResource("14_s3b3j")]
 transform = Transform3D(0.9659258, -0.25881904, -1.131334e-08, 0, -4.371139e-08, 1, -0.25881904, -0.9659258, -4.222196e-08, 0.72, 0.745, -1.12)
+
+[node name="Screwdriver" parent="." instance=ExtResource("22_screwdriver")]
+transform = Transform3D(0.9659258, -0.25881904, -1.131334e-08, 0, -4.371139e-08, 1, -0.25881904, -0.9659258, -4.222196e-08, 0.95, 0.745, -0.95)
+
+[node name="Wrench" parent="." instance=ExtResource("23_wrench")]
+transform = Transform3D(0.9659258, 0.25881904, 1.131334e-08, 0, -4.371139e-08, 1, 0.25881904, -0.9659258, -4.222196e-08, 0.95, 0.745, -0.35)
+
+[node name="FireExtinguisher" parent="." instance=ExtResource("24_extinguisher")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.15, 0, 1.75)
 
 [node name="Axe" parent="." unique_id=1559533424 instance=ExtResource("15_nsquh")]
 transform = Transform3D(-0.1736482, -0.9848077, -4.304731e-08, 0, -4.371139e-08, 1, -0.9848077, 0.1736482, 7.590404e-09, 0.35, 0, 1.35)

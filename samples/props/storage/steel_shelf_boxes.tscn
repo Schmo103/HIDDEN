@@ -7,6 +7,7 @@
 [ext_resource type="Resource" path="res://items/parts/paper.tres" id="part_paper"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://items/supplies/instant_noodles.tres" id="part_instant_noodles"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/steel.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rdl1u"]
 size = Vector3(1.62, 2.05, 0.5)
@@ -23,11 +24,14 @@ shape = SubResource("BoxShape3D_rdl1u")
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "shelf"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_scrap_metal"): 8,
 ExtResource("part_paper"): 12,
-ExtResource("part_screws"): 20,
+ExtResource("part_screws"): 20
+})
+contents = Dictionary[ExtResource("item"), int]({
 ExtResource("part_instant_noodles"): 3
 })
 hold_seconds = 4.0

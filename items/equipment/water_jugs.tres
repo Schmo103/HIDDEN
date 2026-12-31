@@ -3,11 +3,16 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/equipment/water_jugs.png" id="2_icon"]
 [ext_resource type="Script" path="res://survival/effects/nourishment.gd" id="effect"]
+[ext_resource type="Script" path="res://inventory/uses/body_use.gd" id="use"]
 
 [sub_resource type="Resource" id="Effect"]
 script = ExtResource("effect")
 verb = "Drink"
 water = 35.0
+
+[sub_resource type="Resource" id="Use"]
+script = ExtResource("use")
+verb = "Drink"
 
 [resource]
 script = ExtResource("1_data")
@@ -20,5 +25,7 @@ XXXX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(12, -10, 0)
 scene = "res://samples/props/storage/water_jugs.tscn"
+two_handed = true
 effect = SubResource("Effect")
 uses = 30
+use = SubResource("Use")

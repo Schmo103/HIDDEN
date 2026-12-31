@@ -2,6 +2,11 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/tools/flashlight.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/light_use.gd" id="use"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+verb = "Switch on or off"
 
 [resource]
 script = ExtResource("1_data")
@@ -12,3 +17,4 @@ shape = "XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(25, -15, 0)
 scene = "res://samples/props/tools/flashlight.tscn"
+use = SubResource("use")

@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://items/effects/paint_mark.png" id="1_mark"]
+
+[node name="PaintMark" type="Decal"]
+size = Vector3(0.7, 0.3, 0.7)
+texture_albedo = ExtResource("1_mark")
+upper_fade = 0.01
+lower_fade = 0.01
+distance_fade_enabled = true

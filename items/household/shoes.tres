@@ -2,6 +2,20 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/household/shoes.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/convert_use.gd" id="use"]
+[ext_resource type="Resource" path="res://items/parts/rubber.tres" id="give_rubber"]
+[ext_resource type="Resource" path="res://items/parts/cloth.tres" id="give_cloth"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/fabric.tres" id="job"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+gives = Dictionary[ExtResource("1_data"), int]({
+ExtResource("give_rubber"): 1,
+ExtResource("give_cloth"): 1
+})
+job = ExtResource("job")
+verb = "Cut up"
+seconds = 2.0
 
 [resource]
 script = ExtResource("1_data")
@@ -12,3 +26,4 @@ shape = "XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(35, 0, 0)
 scene = "res://samples/props/decor/shoes.tscn"
+use = SubResource("use")

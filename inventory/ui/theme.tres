@@ -42,13 +42,33 @@ content_margin_right = 14.0
 content_margin_bottom = 5.0
 bg_color = Color(0.13, 0.18, 0.22, 1)
 
+[sub_resource type="StyleBoxFlat" id="Hand"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.067, 0.098, 0.122, 0.6)
+border_width_bottom = 3
+border_color = Color(0.25, 0.34, 0.38, 0.6)
+
+[sub_resource type="StyleBoxFlat" id="ActiveHand"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.13, 0.2, 0.24, 0.85)
+border_width_bottom = 3
+border_color = Color(0.851, 0.635, 0.267, 1)
+
 [resource]
 default_font = ExtResource("1_medium")
 default_font_size = 20
+ActiveHand/base_type = &"PanelContainer"
+ActiveHand/styles/panel = SubResource("ActiveHand")
 Button/colors/font_color = Color(0.94, 0.91, 0.83, 1)
 Button/colors/font_disabled_color = Color(0.45, 0.51, 0.54, 1)
 Button/constants/h_separation = 8
-Button/constants/icon_max_width = 30
+Button/constants/icon_max_width = 22
 Button/styles/disabled = SubResource("ButtonDisabled")
 Button/styles/hover = SubResource("ButtonHover")
 Button/styles/normal = SubResource("Button")
@@ -57,6 +77,8 @@ GridView/colors/cell = Color(0.13, 0.18, 0.22, 1)
 GridView/colors/cell_blocked = Color(0.45, 0.24, 0.36, 1)
 GridView/colors/cell_free = Color(0.24, 0.52, 0.46, 1)
 GridView/constants/cell_size = 52
+Hand/base_type = &"PanelContainer"
+Hand/styles/panel = SubResource("Hand")
 HeavyBar/base_type = &"ProgressBar"
 HeavyBar/styles/fill = SubResource("HeavyFill")
 Heading/base_type = &"Label"

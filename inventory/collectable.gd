@@ -10,7 +10,7 @@ var stack: ItemStack
 
 
 ## Puts a stack in the world as a loose prop that falls to the floor.
-static func spawn(new_stack: ItemStack, parent: Node, at: Vector3) -> Node3D:
+static func spawn(new_stack: ItemStack, parent: Node, at: Vector3) -> LooseProp:
 	var prop: LooseProp = load(new_stack.item.scene).instantiate()
 	(Interactable.of(prop) as Collectable).stack = new_stack
 	prop.position = parent.global_transform.affine_inverse() * at if parent is Node3D else at

@@ -3,6 +3,12 @@
 [ext_resource type="Script" path="res://interaction/door.gd" id="1_m8fom"]
 [ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_grate.res" id="2_6snwm"]
 [ext_resource type="Script" path="res://interaction/interactable.gd" id="3_l1cqp"]
+[ext_resource type="Script" path="res://interaction/tools/fastening.gd" id="4_fasten"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/screwed_grate.tres" id="5_job"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/kick_out.tres" id="6_kick"]
+[ext_resource type="Script" path="res://inventory/item_data.gd" id="7_item"]
+[ext_resource type="Resource" path="res://items/parts/screws.tres" id="8_screws"]
+[ext_resource type="PackedScene" path="res://samples/city/vents/vent_grate_torn.tscn" id="9_torn"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_re43s"]
 size = Vector3(0.87, 0.87, 0.04)
@@ -24,6 +30,17 @@ mesh = ExtResource("2_6snwm")
 [node name="Shape1" type="CollisionShape3D" parent="Leaf" unique_id=1092900491]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.435, 0, 0)
 shape = SubResource("BoxShape3D_re43s")
+
+[node name="Screws" type="Node" parent="Leaf" node_paths=PackedStringArray("cover")]
+script = ExtResource("4_fasten")
+cover = NodePath("../..")
+way_from_inside = ExtResource("6_kick")
+parts = Dictionary[ExtResource("7_item"), int]({
+ExtResource("8_screws"): 4
+})
+torn_off = ExtResource("9_torn")
+job = ExtResource("5_job")
+hold_seconds = 3.0
 
 [node name="Interactable" type="Node" parent="Leaf" unique_id=379616580]
 script = ExtResource("3_l1cqp")

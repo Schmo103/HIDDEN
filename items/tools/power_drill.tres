@@ -13,3 +13,5 @@ X.."
 icon = ExtResource("2_icon")
 icon_angle = Vector3(0, 0, 0)
 scene = "res://samples/props/tools/power_drill.tscn"
+tools = Array[int]([1])
+tool_speed = 2.5

@@ -13,3 +13,4 @@ X"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(10, -40, 0)
 scene = "res://samples/props/kitchen/knife_block.tscn"
+tools = Array[int]([7])

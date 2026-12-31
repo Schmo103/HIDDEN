@@ -15,6 +15,25 @@ signal rammed(by: Node3D)
 @export_range(0.0, 20.0, 0.1, "suffix:s") var hold_seconds := 0.0
 
 
+## The words on the screen for somebody who looks at it.
+func prompt_for(_by: Node3D) -> String:
+	return prompt
+
+
+## How long this person has to hold the key.
+func seconds_for(_by: Node3D) -> float:
+	return hold_seconds
+
+
+## False when they can only read the prompt, for example because they lack a tool.
+func can_use(_by: Node3D) -> bool:
+	return true
+
+
+func use(by: Node3D) -> void:
+	used.emit(by)
+
+
 ## Returns the Interactable of a body or area, or null when it has none.
 static func of(object: Node) -> Interactable:
 	if object:

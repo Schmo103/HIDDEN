@@ -2,6 +2,13 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/supplies/rope.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/hang_rope_use.gd" id="use"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+rope = "res://items/effects/hanging_rope.tscn"
+verb = "Hang over edge"
+seconds = 2.0
 
 [resource]
 script = ExtResource("1_data")
@@ -13,3 +20,4 @@ XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(50, 0, 0)
 scene = "res://items/supplies/rope.tscn"
+use = SubResource("use")

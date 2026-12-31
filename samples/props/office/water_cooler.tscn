@@ -8,6 +8,7 @@
 [ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
 [ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
 [ext_resource type="Resource" path="res://items/supplies/water_bottle.tres" id="part_water_bottle"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tcomw"]
 size = Vector3(0.32, 1.315, 0.385)
@@ -29,11 +30,14 @@ shape = SubResource("BoxShape3D_tcomw")
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "water cooler"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_plastic"): 4,
 ExtResource("part_metal_pipe"): 1,
-ExtResource("part_electronics"): 1,
+ExtResource("part_electronics"): 1
+})
+contents = Dictionary[ExtResource("item"), int]({
 ExtResource("part_water_bottle"): 2
 })
 hold_seconds = 2.0

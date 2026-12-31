@@ -70,8 +70,13 @@ func _rebuild() -> void:
 	custom_minimum_size = Vector2(grid.size) * cell_size() if grid else Vector2.ZERO
 	if grid:
 		for stack in grid.stacks:
-			var view: ItemView = ITEM_VIEW.instantiate()
-			add_child(view)
-			view.stack = stack
-			view.position = Vector2(stack.cell) * cell_size()
+			_add_view(stack)
 	queue_redraw()
+
+
+func _add_view(stack: ItemStack) -> ItemView:
+	var view: ItemView = ITEM_VIEW.instantiate()
+	add_child(view)
+	view.stack = stack
+	view.position = Vector2(stack.cell) * cell_size()
+	return view
