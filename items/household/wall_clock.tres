@@ -2,6 +2,20 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/household/wall_clock.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/convert_use.gd" id="use"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="give_electronics"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="give_plastic"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+gives = Dictionary[ExtResource("1_data"), int]({
+ExtResource("give_electronics"): 1,
+ExtResource("give_plastic"): 1
+})
+job = ExtResource("job")
+verb = "Take apart"
+seconds = 2.0
 
 [resource]
 script = ExtResource("1_data")
@@ -13,3 +27,4 @@ XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(0, 0, 0)
 scene = "res://samples/props/decor/wall_clock.tscn"
+use = SubResource("use")

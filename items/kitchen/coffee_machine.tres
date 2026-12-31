@@ -2,6 +2,24 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/kitchen/coffee_machine.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/convert_use.gd" id="use"]
+[ext_resource type="Resource" path="res://items/parts/electronics.tres" id="give_electronics"]
+[ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="give_scrap_metal"]
+[ext_resource type="Resource" path="res://items/parts/wire.tres" id="give_wire"]
+[ext_resource type="Resource" path="res://items/parts/plastic.tres" id="give_plastic"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+gives = Dictionary[ExtResource("1_data"), int]({
+ExtResource("give_electronics"): 2,
+ExtResource("give_scrap_metal"): 2,
+ExtResource("give_wire"): 1,
+ExtResource("give_plastic"): 2
+})
+job = ExtResource("job")
+verb = "Take apart"
+seconds = 5.0
 
 [resource]
 script = ExtResource("1_data")
@@ -14,3 +32,5 @@ XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(12, -25, 0)
 scene = "res://samples/props/office/coffee_machine.tscn"
+two_handed = true
+use = SubResource("use")

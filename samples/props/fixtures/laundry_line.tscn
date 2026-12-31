@@ -5,6 +5,7 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
 [ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 [ext_resource type="Resource" path="res://items/supplies/rope.tres" id="part_rope"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/fabric.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gqy6t"]
 size = Vector3(3.4, 0.04, 0.02)
@@ -20,9 +21,12 @@ shape = SubResource("BoxShape3D_gqy6t")
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "laundry"
 parts = Dictionary[ExtResource("item"), int]({
-ExtResource("part_cloth"): 6,
+ExtResource("part_cloth"): 6
+})
+contents = Dictionary[ExtResource("item"), int]({
 ExtResource("part_rope"): 1
 })
 hold_seconds = 1.0

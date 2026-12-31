@@ -31,7 +31,9 @@ shape = SubResource("BoxShape3D_ginop")
 script = ExtResource("break")
 label = "box"
 parts = Dictionary[ExtResource("item"), int]({
-ExtResource("part_paper"): 3,
+ExtResource("part_paper"): 3
+})
+contents = Dictionary[ExtResource("item"), int]({
 ExtResource("part_batteries"): 2,
 ExtResource("part_instant_noodles"): 2
 })

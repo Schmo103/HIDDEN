@@ -31,7 +31,9 @@ script = ExtResource("break")
 label = "box"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_paper"): 5,
-ExtResource("part_plastic"): 2,
+ExtResource("part_plastic"): 2
+})
+contents = Dictionary[ExtResource("item"), int]({
 ExtResource("part_water_bottle"): 1
 })
 hold_seconds = 1.0

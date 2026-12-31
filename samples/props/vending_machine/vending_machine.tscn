@@ -10,6 +10,7 @@
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://items/supplies/water_bottle.tres" id="part_water_bottle"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lk5hr"]
 size = Vector3(1.0152617, 1.8330001, 0.769)
@@ -35,13 +36,16 @@ light_energy = 0.9
 
 [node name="Breakable" type="Node" parent="Collision" node_paths=PackedStringArray("prop")]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "vending machine"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_scrap_metal"): 10,
 ExtResource("part_glass"): 3,
 ExtResource("part_electronics"): 4,
 ExtResource("part_wire"): 4,
-ExtResource("part_screws"): 24,
+ExtResource("part_screws"): 24
+})
+contents = Dictionary[ExtResource("item"), int]({
 ExtResource("part_water_bottle"): 6
 })
 prop = NodePath("../..")

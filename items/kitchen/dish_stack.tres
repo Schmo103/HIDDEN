@@ -2,6 +2,16 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/kitchen/dish_stack.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/convert_use.gd" id="use"]
+[ext_resource type="Resource" path="res://items/parts/ceramic.tres" id="give_ceramic"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+gives = Dictionary[ExtResource("1_data"), int]({
+ExtResource("give_ceramic"): 2
+})
+verb = "Smash"
+seconds = 1.0
 
 [resource]
 script = ExtResource("1_data")
@@ -11,3 +21,5 @@ weight = 2.0
 shape = "XXX"
 icon = ExtResource("2_icon")
 scene = "res://samples/props/diner/dish_stack.tscn"
+two_handed = true
+use = SubResource("use")

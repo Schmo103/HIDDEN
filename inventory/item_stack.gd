@@ -10,6 +10,13 @@ var cell := Vector2i.ZERO
 var turns := 0
 ## What is inside, when the item is a bag.
 var contents: InventoryGrid
+## What is left of the battery, the fuel or the portions of the one on top. 1 is full.
+var charge := 1.0
+## Whether it shines, for something that can be switched on.
+var is_on := false
+
+## Less charge than this counts as nothing.
+const EMPTY := 0.001
 
 
 func _init(of_item: ItemData, amount := 1) -> void:
@@ -24,6 +31,8 @@ func portion(amount: int) -> ItemStack:
 	var part := ItemStack.new(item, amount)
 	part.contents = contents
 	part.turns = turns
+	part.charge = charge
+	part.is_on = is_on
 	return part
 
 

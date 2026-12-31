@@ -2,6 +2,13 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/tools/fire_extinguisher.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/spray_use.gd" id="use"]
+[ext_resource type="PackedScene" path="res://items/effects/fog_puff.tscn" id="use_cloud"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+cloud = ExtResource("use_cloud")
+verb = "Spray"
 
 [resource]
 script = ExtResource("1_data")
@@ -16,3 +23,7 @@ XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(5, -20, 0)
 scene = "res://samples/props/tools/fire_extinguisher.tscn"
+two_handed = true
+tools = Array[int]([3])
+tool_speed = 0.6
+use = SubResource("use")

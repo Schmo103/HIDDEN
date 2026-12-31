@@ -7,6 +7,11 @@
 [ext_resource type="PackedScene" path="res://inventory/ui/inventory_screen.tscn" id="5_screen"]
 [ext_resource type="Script" path="res://inventory/ui/notices.gd" id="6_notices"]
 [ext_resource type="Theme" path="res://inventory/ui/theme.tres" id="7_theme"]
+[ext_resource type="Script" path="res://inventory/hands/hands.gd" id="9_hands"]
+[ext_resource type="PackedScene" path="res://inventory/hands/held_items.tscn" id="10_held"]
+[ext_resource type="Script" path="res://interaction/hold_bar.gd" id="11_bar"]
+[ext_resource type="PackedScene" path="res://inventory/hands/hands_hud.tscn" id="12_hud"]
+[ext_resource type="PackedScene" path="res://inventory/ui/reader.tscn" id="14_reader"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jwt7a"]
 radius = 0.32
@@ -47,9 +52,18 @@ target_position = Vector3(0, 1.17, 0)
 script = ExtResource("2_push")
 character = NodePath("..")
 
-[node name="Inventory" type="Node" parent="." node_paths=PackedStringArray("hands")]
+[node name="Inventory" type="Node" parent="." node_paths=PackedStringArray("view")]
 script = ExtResource("4_inventory")
-hands = NodePath("../Head/Camera")
+view = NodePath("../Head/Camera")
+
+[node name="Hands" type="Node" parent="." node_paths=PackedStringArray("user", "inventory", "view", "interactor", "hold_bar", "reader")]
+script = ExtResource("9_hands")
+user = NodePath("..")
+inventory = NodePath("../Inventory")
+view = NodePath("../Head/Camera")
+interactor = NodePath("../Head/Camera/Interactor")
+hold_bar = NodePath("../Hud/HoldBar")
+reader = NodePath("../Hud/Reader")
 
 [node name="Head" type="Node3D" parent="." unique_id=1516815569]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0)
@@ -76,6 +90,11 @@ shadow_enabled = true
 spot_range = 22.0
 spot_angle = 30.0
 
+[node name="HeldItems" parent="Head/Camera" node_paths=PackedStringArray("inventory", "hold_bar", "torch") instance=ExtResource("10_held")]
+inventory = NodePath("../../../Inventory")
+hold_bar = NodePath("../../../Hud/HoldBar")
+torch = NodePath("../Torch")
+
 [node name="Hud" type="CanvasLayer" parent="."]
 
 [node name="Crosshair" type="Panel" parent="Hud"]
@@ -94,9 +113,9 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_crosshair")
 [node name="Prompt" type="Label" parent="Hud"]
 anchors_preset = -1
 anchor_left = 0.5
-anchor_top = 0.82
+anchor_top = 0.68
 anchor_right = 0.5
-anchor_bottom = 0.82
+anchor_bottom = 0.68
 grow_horizontal = 2
 theme = ExtResource("7_theme")
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
@@ -119,6 +138,10 @@ theme = ExtResource("7_theme")
 max_value = 1.0
 step = 0.001
 show_percentage = false
+script = ExtResource("11_bar")
+
+[node name="HandsHud" parent="Hud" node_paths=PackedStringArray("inventory") instance=ExtResource("12_hud")]
+inventory = NodePath("../../Inventory")
 
 [node name="Notices" type="VBoxContainer" parent="Hud" node_paths=PackedStringArray("inventory")]
 anchors_preset = 3
@@ -139,3 +162,6 @@ inventory = NodePath("../../Inventory")
 [node name="InventoryScreen" parent="Hud" node_paths=PackedStringArray("inventory") instance=ExtResource("5_screen")]
 visible = false
 inventory = NodePath("../../Inventory")
+
+[node name="Reader" parent="Hud" instance=ExtResource("14_reader")]
+visible = false

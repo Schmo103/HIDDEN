@@ -13,3 +13,7 @@ shape = "XXXX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(15, -8, 0)
 scene = "res://items/parts/metal_pipe.tscn"
+tools = Array[int]([2, 3])
+tool_speed = 0.4
+grip = Vector3(0.2, 0.5, 0.5)
+hold_angle = Vector3(20, 70, 55)

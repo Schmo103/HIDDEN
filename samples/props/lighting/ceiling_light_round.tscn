@@ -6,6 +6,7 @@
 [ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
 [ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vljlf"]
 size = Vector3(0.47, 0.09, 0.47)
@@ -32,6 +33,7 @@ omni_attenuation = 0.8
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "ceiling light"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_plastic"): 1,

@@ -9,6 +9,8 @@ extends Control
 @onready var _back_view: GridView = %BackView
 @onready var _pockets_view: GridView = %PocketsView
 @onready var _bag_view: GridView = %BagView
+@onready var _left_view: HandView = %LeftView
+@onready var _right_view: HandView = %RightView
 @onready var _bag_title: Label = %BagTitle
 @onready var _no_bag: Control = %NoBag
 @onready var _weight_text: Label = %WeightText
@@ -18,6 +20,7 @@ extends Control
 @onready var _details_name: Label = %DetailsName
 @onready var _details_weight: Label = %DetailsWeight
 @onready var _details_text: Label = %DetailsText
+@onready var _details_handling: Label = %DetailsHandling
 @onready var _held_view: ItemView = %HeldView
 
 var _hovered: ItemStack
@@ -59,6 +62,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		_rotate_held()
 	elif visible and event.is_action_pressed("drop_item"):
 		_drop_hovered()
+	elif visible and event.is_action_pressed("left_hand"):
+		_hold_hovered(inventory.left_hand)
+	elif visible and event.is_action_pressed("right_hand"):
+		_hold_hovered(inventory.right_hand)
 	else:
 		return
 	get_viewport().set_input_as_handled()
@@ -133,6 +140,11 @@ func _drop_hovered() -> void:
 		inventory.drop(_hovered)
 
 
+func _hold_hovered(hand: HandSlot) -> void:
+	if _hovered and _held == null:
+		inventory.hold(_hovered, hand)
+
+
 func _update_mouse(point: Vector2) -> void:
 	_clear_marks()
 	if _held == null:
@@ -163,12 +175,15 @@ func _hover(stack: ItemStack) -> void:
 		_details_name.text = stack.item.name
 		_details_weight.text = _describe_weight(stack)
 		_details_text.text = stack.item.description
+		_details_handling.text = stack.item.handling()
 
 
 func _refresh() -> void:
 	if _held and inventory.grid_of(_held) == null:
 		_let_go()
 	var bag := inventory.worn_bag()
+	_left_view.grid = inventory.left_hand
+	_right_view.grid = inventory.right_hand
 	_back_view.grid = inventory.back
 	_pockets_view.grid = inventory.pockets
 	_bag_view.grid = bag.contents if bag else null
@@ -189,6 +204,8 @@ func _refresh_weight() -> void:
 
 
 func _describe_weight(stack: ItemStack) -> String:
+	if stack.charge < 1.0:
+		return "%.2f kg   %d%% left" % [stack.weight(), ceili(stack.charge * 100.0)]
 	if stack.count > 1:
 		return "%.2f kg   %d x %.2f kg" % [stack.weight(), stack.count, stack.item.weight]
 	return "%.2f kg" % stack.weight()
@@ -224,4 +241,4 @@ func _clear_marks() -> void:
 
 
 func _grid_views() -> Array[GridView]:
-	return [_back_view, _bag_view, _pockets_view]
+	return [_left_view, _right_view, _back_view, _bag_view, _pockets_view]

@@ -42,7 +42,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.475)
 shape = SubResource("BoxShape3D_uocug")
 
 [node name="Grate" parent="." unique_id=173134337 instance=ExtResource("2_d4af0")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -0.478, 0)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, -0.478, 0)
 swing = 90.0
 
 [node name="ClimbOpening" type="Area3D" parent="." node_paths=PackedStringArray("cover")]

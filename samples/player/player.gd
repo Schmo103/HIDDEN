@@ -1,6 +1,7 @@
 class_name Player
 extends CharacterBody3D
-## First-person character: walk, sprint, crouch, crawl, jump, climb ladders, a torch and an inventory.
+## First-person character: walk, sprint, crouch, crawl, jump, climb ladders and carry an inventory.
+## What it does with the items it holds is in Hands.
 ## The keys are actions in Project Settings > Input Map.
 
 @export_group("Movement")
@@ -29,12 +30,12 @@ extends CharacterBody3D
 
 @onready var head: Node3D = $Head
 @onready var camera: Camera3D = $Head/Camera
-@onready var torch: SpotLight3D = $Head/Camera/Torch
 @onready var capsule: CapsuleShape3D = $Shape.shape
 @onready var shape: CollisionShape3D = $Shape
 @onready var headroom: ShapeCast3D = $Headroom
 @onready var pusher: BodyPusher = $BodyPusher
 @onready var inventory: Inventory = $Inventory
+@onready var hands: Hands = $Hands
 @onready var interactor: Interactor = $Head/Camera/Interactor
 @onready var hud: CanvasLayer = $Hud
 @onready var inventory_screen: InventoryScreen = $Hud/InventoryScreen
@@ -78,8 +79,6 @@ func _unhandled_input(event: InputEvent) -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	elif event.is_action_pressed("ui_cancel"):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	elif event.is_action_pressed("torch"):
-		torch.visible = not torch.visible
 
 
 ## Turns the character on or off, for example while another camera is in use.
@@ -87,6 +86,7 @@ func set_active(active: bool) -> void:
 	set_physics_process(active)
 	set_process_unhandled_input(active)
 	interactor.set_process_unhandled_input(active)
+	hands.set_process_unhandled_input(active)
 	inventory_screen.close()
 	hud.visible = active
 	hud.process_mode = PROCESS_MODE_INHERIT if active else PROCESS_MODE_DISABLED
