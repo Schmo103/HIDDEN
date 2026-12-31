@@ -3,7 +3,7 @@ class_name PaintUse
 extends ItemUse
 ## Leaves a mark on a wall or floor for the others to find.
 
-## A scene whose +Y side points away from the surface, such as a Decal.
+## A scene whose +Y side points away from the surface.
 @export var mark: PackedScene
 @export_range(1, 100) var portions := 20
 

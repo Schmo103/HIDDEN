@@ -23,3 +23,4 @@ icon = ExtResource("2_icon")
 icon_angle = Vector3(60, 0, 0)
 scene = "res://samples/props/decor/magazines.tscn"
 use = SubResource("use")
+hold_angle = Vector3(50, 0, 0)

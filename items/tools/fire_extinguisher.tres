@@ -27,3 +27,4 @@ two_handed = true
 tools = Array[int]([3])
 tool_speed = 0.6
 use = SubResource("use")
+hold_angle = Vector3(0, -25, 0)

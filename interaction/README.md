@@ -6,6 +6,7 @@ Small parts that make things in the world usable. Drop them onto any scene; noth
 | --- | --- | --- |
 | Something the player can use | `Interactable` | Add as a child of its body, connect `used`. `rammed` tells when somebody sprints into it, `aimed_at` when somebody looks at it. Set `hold_seconds` for things that take a while |
 | Something to pick up, or break down for parts | `Collectable`, `Breakable` | See `inventory/README.md` |
+| Something that takes a tool, or is screwed or nailed shut | `ToolTask`, `Fastening` | See `tools/README.md` |
 | A hinged door, grate, hatch or lid | `Door` | Root of the scene, with an `AnimatableBody3D` child named `Leaf`. Optional `SecondLeaf` |
 | A sliding or blast door | `SlidingDoor` | Same as `Door`, set `slide` |
 | Furniture that gets knocked over | `LooseProp` | Script on a `RigidBody3D` root. It costs nothing until something touches it |
