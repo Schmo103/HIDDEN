@@ -18,3 +18,4 @@ icon = ExtResource("2_icon")
 icon_angle = Vector3(25, -15, 0)
 scene = "res://samples/props/tools/flashlight.tscn"
 use = SubResource("use")
+hold_angle = Vector3(5, 78, 0)

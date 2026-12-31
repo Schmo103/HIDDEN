@@ -2,9 +2,20 @@
 
 [ext_resource type="Texture2D" path="res://items/effects/paint_mark.png" id="1_mark"]
 
-[node name="PaintMark" type="Decal"]
-size = Vector3(0.7, 0.3, 0.7)
-texture_albedo = ExtResource("1_mark")
-upper_fade = 0.01
-lower_fade = 0.01
-distance_fade_enabled = true
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_paint"]
+transparency = 1
+albedo_texture = ExtResource("1_mark")
+roughness = 0.9
+render_priority = 1
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_mark"]
+material = SubResource("StandardMaterial3D_paint")
+size = Vector2(0.7, 0.7)
+
+[node name="PaintMark" type="Node3D"]
+
+[node name="Model" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+cast_shadow = 0
+visibility_range_end = 60.0
+mesh = SubResource("PlaneMesh_mark")

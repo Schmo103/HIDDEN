@@ -3,7 +3,7 @@
 [ext_resource type="Script" path="res://inventory/hands/hand_panel.gd" id="1_panel"]
 
 [node name="HandPanel" type="PanelContainer"]
-custom_minimum_size = Vector2(84, 84)
+custom_minimum_size = Vector2(66, 66)
 mouse_filter = 2
 theme_type_variation = &"Hand"
 script = ExtResource("1_panel")
