@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://survival/ui/stat_bars.gd" id="1_bars"]
+[ext_resource type="PackedScene" path="res://survival/ui/stat_bar.tscn" id="bar"]
+[ext_resource type="Texture2D" path="res://survival/ui/icons/health.svg" id="health"]
+[ext_resource type="Texture2D" path="res://survival/ui/icons/food.svg" id="food"]
+[ext_resource type="Texture2D" path="res://survival/ui/icons/water.svg" id="water"]
+[ext_resource type="Texture2D" path="res://survival/ui/icons/stamina.svg" id="stamina"]
+
+[node name="StatBars" type="VBoxContainer"]
+mouse_filter = 2
+theme_override_constants/separation = 6
+script = ExtResource("1_bars")
+
+[node name="Health" parent="." instance=ExtResource("bar")]
+layout_mode = 2
+stat = "health"
+icon = ExtResource("health")
+colour = Color(0.8, 0.3, 0.29, 1)
+caption = "Health"
+
+[node name="Food" parent="." instance=ExtResource("bar")]
+layout_mode = 2
+stat = "food"
+icon = ExtResource("food")
+colour = Color(0.85, 0.635, 0.267, 1)
+caption = "Food"
+
+[node name="Water" parent="." instance=ExtResource("bar")]
+layout_mode = 2
+stat = "water"
+icon = ExtResource("water")
+colour = Color(0.36, 0.62, 0.78, 1)
+caption = "Water"
+
+[node name="Stamina" parent="." instance=ExtResource("bar")]
+layout_mode = 2
+stat = "stamina"
+icon = ExtResource("stamina")
+colour = Color(0.52, 0.72, 0.5, 1)
+caption = "Stamina"

@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://survival/fall_damage.gd" id="1_fall"]
+[ext_resource type="Script" path="res://survival/fall_wound.gd" id="2_wound"]
+[ext_resource type="Resource" path="res://survival/wounds/bruise.tres" id="bruise"]
+[ext_resource type="Resource" path="res://survival/wounds/scrape.tres" id="scrape"]
+[ext_resource type="Resource" path="res://survival/wounds/cut.tres" id="cut"]
+[ext_resource type="Resource" path="res://survival/wounds/deep_wound.tres" id="deep_wound"]
+[ext_resource type="Resource" path="res://survival/wounds/sprain.tres" id="sprain"]
+[ext_resource type="Resource" path="res://survival/wounds/fracture.tres" id="fracture"]
+
+[sub_resource type="Resource" id="Ankle"]
+script = ExtResource("2_wound")
+kind = ExtResource("sprain")
+where = Array[StringName]([&"LeftFoot", &"RightFoot"])
+from_height = 3.0
+worst_height = 5.0
+
+[sub_resource type="Resource" id="Knees"]
+script = ExtResource("2_wound")
+kind = ExtResource("bruise")
+where = Array[StringName]([&"LeftThigh", &"RightThigh", &"LeftShin", &"RightShin"])
+from_height = 3.5
+worst_height = 7.0
+
+[sub_resource type="Resource" id="Palms"]
+script = ExtResource("2_wound")
+kind = ExtResource("scrape")
+where = Array[StringName]([&"LeftHand", &"RightHand"])
+from_height = 4.0
+worst_height = 7.0
+
+[sub_resource type="Resource" id="Leg"]
+script = ExtResource("2_wound")
+kind = ExtResource("fracture")
+where = Array[StringName]([&"LeftShin", &"RightShin"])
+from_height = 5.0
+worst_height = 9.0
+
+[sub_resource type="Resource" id="Arm"]
+script = ExtResource("2_wound")
+kind = ExtResource("cut")
+where = Array[StringName]([&"LeftForearm", &"RightForearm"])
+from_height = 6.0
+worst_height = 10.0
+
+[sub_resource type="Resource" id="Ribs"]
+script = ExtResource("2_wound")
+kind = ExtResource("bruise")
+where = Array[StringName]([&"Chest", &"Belly"])
+from_height = 6.0
+worst_height = 10.0
+
+[sub_resource type="Resource" id="OpenLeg"]
+script = ExtResource("2_wound")
+kind = ExtResource("deep_wound")
+where = Array[StringName]([&"LeftThigh", &"RightThigh", &"LeftShin", &"RightShin"])
+from_height = 8.0
+worst_height = 12.0
+
+[sub_resource type="Resource" id="HeadBlow"]
+script = ExtResource("2_wound")
+kind = ExtResource("cut")
+where = Array[StringName]([&"Head"])
+from_height = 9.0
+worst_height = 13.0
+
+[sub_resource type="Resource" id="SecondBreak"]
+script = ExtResource("2_wound")
+kind = ExtResource("fracture")
+where = Array[StringName]([&"LeftUpperArm", &"RightUpperArm", &"LeftThigh", &"RightThigh"])
+from_height = 9.0
+worst_height = 13.0
+
+[node name="FallDamage" type="Node"]
+script = ExtResource("1_fall")
+wounds = Array[ExtResource("2_wound")]([SubResource("Ankle"), SubResource("Knees"), SubResource("Palms"), SubResource("Leg"), SubResource("Arm"), SubResource("Ribs"), SubResource("OpenLeg"), SubResource("HeadBlow"), SubResource("SecondBreak")])

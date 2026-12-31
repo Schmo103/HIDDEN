@@ -21,6 +21,12 @@ extends Resource
 ## The scene that lies in the world, with a Collectable in it.
 @export_file("*.tscn") var scene := ""
 
+@export_group("Survival")
+## What it does to the body when it is eaten or applied. Empty for most items.
+@export var effect: BodyEffect
+## How often one of these can be used before it is gone.
+@export_range(1, 100) var uses := 1
+
 var _cells: Array[Vector2i] = [Vector2i.ZERO]
 
 
