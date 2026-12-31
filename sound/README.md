@@ -11,7 +11,7 @@ Everything the game can be heard doing. All recordings are real ones, made by pe
 | `doors/` | One `OpeningSounds` for each kind of door, lid and hatch |
 | `ambience/` | What places sound like: day, night, inside, vent, sewer, bunker |
 | `character/` | What a player can be heard doing. `character_sounds.tscn` is part of the player |
-| `buses.tres` | The mixer. Open it in the Audio panel at the bottom of the editor |
+| `buses.tres` | The mixer. Open it in the Audio panel at the bottom of the editor. The Ambience fader sets how loud all surroundings are |
 
 ## Changing a sound
 

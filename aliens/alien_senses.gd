@@ -118,7 +118,7 @@ func _nearest_in_sight() -> Player:
 
 
 func _on_noise_made(at: Vector3, reach: float, maker: Node) -> void:
-	if prey or not _can_hear(at, reach) or _is_from_alien(at, maker):
+	if not can_process() or prey or not _can_hear(at, reach) or _is_from_alien(at, maker):
 		return
 	var guess := Vector2.from_angle(randf() * TAU) * randf() * vagueness * alien.eyes().distance_to(at)
 	clue = at + Vector3(guess.x, 0.0, guess.y)
