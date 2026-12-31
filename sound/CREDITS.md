@@ -114,3 +114,8 @@ The year is that of the bundle.
 | TS Sound | Obnoxious Sips | 2016 | items/drink |
 | UberDuo | The Cabin Audio Playset | 2018 | items/batteries |
 | Wav Junction Sound Effects | Tools | 2020 | tools/hammer |
+| Airborne Sound | Variety 1 Sound Effects | 2018 | aliens/breathe |
+| RDGSFX002 | Creatures | 2015 | aliens/breathe, aliens/notice, aliens/spotted |
+| Articulated Sounds | Yeti Monster | 2018 | aliens/sniff |
+| MatiasMacSD | CREATURES ZONE | 2017 | aliens/attack |
+| Mattia Cellotto | The Borax Experiment | 2015 | aliens/strike |

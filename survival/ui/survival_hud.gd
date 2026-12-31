@@ -4,7 +4,7 @@ extends VBoxContainer
 
 @export var body: Body
 
-@onready var _debug_note: Control = $DebugNote
+@onready var _debug_note: Label = $DebugNote
 @onready var _plate: Control = $Plate
 @onready var _bars: StatBars = $Plate/Bars
 @onready var _injuries: Label = $Injuries
@@ -13,6 +13,7 @@ extends VBoxContainer
 func _ready() -> void:
 	_bars.body = body
 	DebugMode.switched.connect(_refresh.unbind(1))
+	DebugMode.enemies_switched.connect(_refresh)
 	body.wounds_changed.connect(_refresh)
 	_refresh()
 
@@ -20,6 +21,8 @@ func _ready() -> void:
 func _refresh() -> void:
 	var count := body.all_wounds().size()
 	_debug_note.visible = DebugMode.is_on
+	_debug_note.text = "Debug mode: survival is off   F1 turns it on\nEnemies are %s   F2 turns them %s" % (
+		["on", "off"] if DebugMode.enemies_on else ["off", "on"])
 	_plate.visible = not DebugMode.is_on
 	_injuries.visible = count > 0
 	_injuries.text = "%d %s%s   H" % [

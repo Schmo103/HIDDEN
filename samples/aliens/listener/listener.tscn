@@ -22,8 +22,12 @@
 [ext_resource type="Script" path="res://aliens/behaviours/roam.gd" id="roam"]
 [ext_resource type="Resource" path="res://survival/wounds/cut.tres" id="cut"]
 [ext_resource type="Resource" path="res://survival/wounds/deep_wound.tres" id="deep"]
-[ext_resource type="Resource" path="res://sound/library/breaking/cloth.tres" id="strike"]
-[ext_resource type="Resource" path="res://sound/library/details/creak.tres" id="notice"]
+[ext_resource type="Resource" path="res://sound/library/aliens/breathe.tres" id="sound_breathe"]
+[ext_resource type="Resource" path="res://sound/library/aliens/sniff.tres" id="sound_sniff"]
+[ext_resource type="Resource" path="res://sound/library/aliens/notice.tres" id="sound_notice"]
+[ext_resource type="Resource" path="res://sound/library/aliens/spotted.tres" id="sound_spotted"]
+[ext_resource type="Resource" path="res://sound/library/aliens/attack.tres" id="sound_attack"]
+[ext_resource type="Resource" path="res://sound/library/aliens/strike.tres" id="sound_strike"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gga57"]
 radius = 0.4
@@ -236,8 +240,12 @@ script = ExtResource("roam")
 script = ExtResource("sounds")
 alien = NodePath("..")
 brain = NodePath("../Brain")
-notice = ExtResource("notice")
-strike = ExtResource("strike")
+breathe = ExtResource("sound_breathe")
+sniff = ExtResource("sound_sniff")
+notice = ExtResource("sound_notice")
+spotted = ExtResource("sound_spotted")
+attack = ExtResource("sound_attack")
+strike = ExtResource("sound_strike")
 
 [node name="DebugLabel" type="Label3D" parent="." node_paths=PackedStringArray("brain")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)

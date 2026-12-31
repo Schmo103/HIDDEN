@@ -102,6 +102,8 @@ var _skull_shown := 0.0
 
 func _ready() -> void:
 	_show_openness()
+	DebugMode.enemies_switched.connect(_come_or_go)
+	_come_or_go()
 	# The ground can only be found once the physics world is running.
 	set_physics_process(false)
 	await get_tree().physics_frame
@@ -119,6 +121,12 @@ func _physics_process(delta: float) -> void:
 	_move_head(delta)
 	_move_skull(delta)
 	_move_cloak(delta)
+
+
+## Debug mode can take all enemies out of the game.
+func _come_or_go() -> void:
+	visible = DebugMode.has_enemies()
+	process_mode = PROCESS_MODE_INHERIT if visible else PROCESS_MODE_DISABLED
 
 
 ## Keeps walking at this velocity until told otherwise.

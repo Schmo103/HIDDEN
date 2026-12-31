@@ -12,7 +12,7 @@ Keeps a character alive, or not: health, food, water and stamina, and the wounds
 
 ## Debug mode
 
-F1 switches it. While it is on, nobody gets hungry, tired or hurt, and turning it on heals everything.
+F1 switches it, and F2 takes all enemies out while it is on. While it is on, nobody gets hungry, tired or hurt, and turning it on heals everything.
 The game starts with it on. To change that, open `debug/debug_mode.tscn` and untick **Is On**.
 
 ## Changing the balance

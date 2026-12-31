@@ -9,8 +9,8 @@ Drop its scene into a map that has an `AlienTerritory`, and it roams and hunts b
 | `Senses` | hears `Sounds.noise_made` and sees people, and remembers the last clue |
 | `Brain` | picks one of its children: the first one from the top that wants to happen |
 | `Navigation` | Godot's own path finding |
-| `Sounds` | steps, noticing and striking |
-| `DebugLabel` | shows what it is thinking while debug mode (F1) is on |
+| `Sounds` | steps and voice. The recordings are in `sound/library/aliens/` |
+| `DebugLabel` | shows what it is thinking while debug mode (F1) is on. F2 takes all aliens out of the game |
 
 ## What it does
 
