@@ -8,6 +8,7 @@
 [node name="Door" type="Node3D" unique_id=198619251]
 script = ExtResource("1_t5hl2")
 sounds = ExtResource("sounds")
+aliens_can_open = true
 
 [node name="Frame" type="StaticBody3D" parent="." unique_id=164483056 instance=ExtResource("2_0hos4")]
 

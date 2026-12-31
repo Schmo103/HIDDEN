@@ -46,7 +46,8 @@ Everything the game can be heard doing. All recordings are real ones, made by pe
 ## For aliens that listen
 
 `Sounds.noise_made(at, reach, maker)` is sent for every noise that could give somebody away. `reach` is how many
-metres away it can be heard, and already counts sneaking and how hard something fell. Nothing listens to it yet.
+metres away it can be heard, and already counts sneaking and how hard something fell. The [aliens](../aliens/README.md)
+hunt by it.
 
 ## Playing online
 
