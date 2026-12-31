@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" path="res://items/parts/meshes/wire.res" id="2_383ft"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/plastic.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6wien"]
 size = Vector3(0.21980347, 0.07, 0.18910348)
@@ -12,6 +13,7 @@ size = Vector3(0.21980347, 0.07, 0.18910348)
 collision_layer = 4
 collision_mask = 7
 mass = 2.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("1_ruqr2")
 

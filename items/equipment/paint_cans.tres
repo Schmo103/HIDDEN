@@ -4,12 +4,14 @@
 [ext_resource type="Texture2D" path="res://items/equipment/paint_cans.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/paint_use.gd" id="use"]
 [ext_resource type="PackedScene" path="res://items/effects/paint_mark.tscn" id="use_mark"]
+[ext_resource type="Resource" path="res://sound/library/items/spray.tres" id="sound_spray"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
 mark = ExtResource("use_mark")
 verb = "Paint a mark"
 seconds = 1.0
+work_sound = ExtResource("sound_spray")
 
 [resource]
 script = ExtResource("1_data")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SoundDef" format=3]
+
+[ext_resource type="Script" path="res://sound/sound_def.gd" id="script"]
+
+[resource]
+script = ExtResource("script")
+folder = "res://sound/library/details/gust"
+volume_db = -8.0
+volume_jitter_db = 3.0
+pitch_min = 0.85
+pitch_max = 1.1
+range_m = 40.0

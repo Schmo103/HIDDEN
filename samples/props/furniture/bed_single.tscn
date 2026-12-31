@@ -8,6 +8,7 @@
 [ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/timber.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/upholstery.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ldpgr"]
 size = Vector3(1.05, 0.56, 2.08)
@@ -16,6 +17,7 @@ size = Vector3(1.05, 0.56, 2.08)
 size = Vector3(1.05, 0.4, 0.05)
 
 [node name="BedSingle" type="StaticBody3D" unique_id=1556401985]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1064263723]
 visibility_range_end = 54.0

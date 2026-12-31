@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" path="res://items/supplies/meshes/disinfectant.res" id="2_mesh"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="3_collect"]
 [ext_resource type="Resource" path="res://items/supplies/disinfectant.tres" id="4_item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/glass.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="Box"]
 size = Vector3(0.079, 0.184, 0.082)
@@ -12,6 +13,7 @@ size = Vector3(0.079, 0.184, 0.082)
 collision_layer = 4
 collision_mask = 7
 mass = 0.3
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("1_loose")
 

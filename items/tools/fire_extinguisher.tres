@@ -4,11 +4,13 @@
 [ext_resource type="Texture2D" path="res://items/tools/fire_extinguisher.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/spray_use.gd" id="use"]
 [ext_resource type="PackedScene" path="res://items/effects/fog_puff.tscn" id="use_cloud"]
+[ext_resource type="Resource" path="res://sound/library/items/extinguish.tres" id="sound_extinguish"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
 cloud = ExtResource("use_cloud")
 verb = "Spray"
+sound = ExtResource("sound_extinguish")
 
 [resource]
 script = ExtResource("1_data")

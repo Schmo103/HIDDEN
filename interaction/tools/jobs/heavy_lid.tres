@@ -2,11 +2,13 @@
 
 [ext_resource type="Script" path="res://interaction/tools/tool_job.gd" id="1_job"]
 [ext_resource type="Script" path="res://interaction/tools/tool_way.gd" id="2_way"]
+[ext_resource type="Resource" path="res://sound/library/tools/lift_lid.tres" id="sound_lift_lid"]
 
 [sub_resource type="Resource" id="way_1"]
 script = ExtResource("2_way")
 tool = 2
 verb = "Lift"
+sound = ExtResource("sound_lift_lid")
 
 [resource]
 script = ExtResource("1_job")

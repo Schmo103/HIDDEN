@@ -7,11 +7,13 @@
 [ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/timber.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_iyv6u"]
 size = Vector3(2.06, 0.96, 0.76)
 
 [node name="ShopCounter" type="StaticBody3D" unique_id=891696739]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=346444274]
 visibility_range_end = 52.0

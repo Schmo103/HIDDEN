@@ -8,11 +8,13 @@
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5flr3"]
 size = Vector3(0.28, 1.03, 1.22)
 
 [node name="Turnstile" type="StaticBody3D" unique_id=1625711797]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=746708217]
 visibility_range_end = 43.0

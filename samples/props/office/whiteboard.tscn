@@ -7,11 +7,13 @@
 [ext_resource type="Resource" path="res://items/parts/plastic.tres" id="part_plastic"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/plastic.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_m3tg4"]
 size = Vector3(2, 1.26, 0.0975)
 
 [node name="Whiteboard" type="StaticBody3D" unique_id=236687678]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=24457932]
 visibility_range_end = 51.0

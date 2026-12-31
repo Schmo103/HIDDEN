@@ -3,6 +3,7 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/equipment/field_radio.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/read_use.gd" id="use"]
+[ext_resource type="Resource" path="res://sound/library/items/radio_voice.tres" id="sound_radio_voice"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
@@ -11,6 +12,7 @@ text = "\"...all units, all units. Pull back to the ring road. Do not use your l
 
 \"They come to the signal. I repeat, they come to the si...\""
 verb = "Listen"
+sound = ExtResource("sound_radio_voice")
 
 [resource]
 script = ExtResource("1_data")

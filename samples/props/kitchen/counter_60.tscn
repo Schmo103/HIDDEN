@@ -6,11 +6,13 @@
 [ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/timber.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_2mhtn"]
 size = Vector3(0.6, 0.86, 0.64)
 
 [node name="Counter60" type="StaticBody3D" unique_id=362384277]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=885339305]
 visibility_range_end = 36.0

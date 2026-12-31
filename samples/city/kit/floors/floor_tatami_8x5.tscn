@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_tatami_8x5.res" id="1_44o1u"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/carpet.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tlbwn"]
 size = Vector3(8, 0.05, 5)
 
 [node name="FloorTatami8x5" type="StaticBody3D" unique_id=1440488881]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=651243015]
 visibility_range_end = 85.0

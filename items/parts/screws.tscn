@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" path="res://items/parts/meshes/screws.res" id="2_olimi"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g52ph"]
 size = Vector3(0.13, 0.07584649, 0.102553055)
@@ -12,6 +13,7 @@ size = Vector3(0.13, 0.07584649, 0.102553055)
 collision_layer = 4
 collision_mask = 7
 mass = 2.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("1_bcdot")
 

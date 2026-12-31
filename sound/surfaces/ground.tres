@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Ground" format=3]
+
+[ext_resource type="Script" path="res://sound/surfaces/ground.gd" id="script"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/dirt.tres" id="dirt"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/grass.tres" id="grass"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/gravel.tres" id="gravel"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/leaves.tres" id="leaves"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/stone.tres" id="stone"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/water.tres" id="water"]
+[ext_resource type="Script" path="res://sound/surfaces/surface.gd" id="surface"]
+
+[resource]
+script = ExtResource("script")
+land = Array[ExtResource("surface")]([ExtResource("grass"), ExtResource("stone"), ExtResource("grass"), ExtResource("leaves"), ExtResource("dirt"), ExtResource("dirt"), ExtResource("gravel"), ExtResource("stone"), ExtResource("stone"), ExtResource("stone")])
+water = ExtResource("water")

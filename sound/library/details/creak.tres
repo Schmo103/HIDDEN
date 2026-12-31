@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SoundDef" format=3]
+
+[ext_resource type="Script" path="res://sound/sound_def.gd" id="script"]
+
+[resource]
+script = ExtResource("script")
+folder = "res://sound/library/details/creak"
+volume_db = -8.0
+volume_jitter_db = 4.0
+pitch_min = 0.8
+pitch_max = 1.05
+range_m = 40.0

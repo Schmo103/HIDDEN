@@ -8,11 +8,13 @@
 [ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/plumbing.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rmtu1"]
 size = Vector3(1.2, 0.86, 0.64)
 
 [node name="SinkUnit" type="StaticBody3D" unique_id=1238308339]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=648957261]
 visibility_range_end = 43.0

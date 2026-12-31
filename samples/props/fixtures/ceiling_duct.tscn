@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/ceiling_duct.res" id="1_dpqn6"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0hh7f"]
 size = Vector3(4, 0.36, 0.6)
 
 [node name="CeilingDuct" type="StaticBody3D" unique_id=1603968470]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=85304059]
 visibility_range_end = 60.0

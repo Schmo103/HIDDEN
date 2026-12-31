@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_wall_tile_3x3.res" id="1_sg816"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/tile.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_36bol"]
 size = Vector3(3, 0.05, 3)
 
 [node name="FloorWallTile3x3" type="StaticBody3D" unique_id=1416111026]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=180192817]
 visibility_range_end = 85.0

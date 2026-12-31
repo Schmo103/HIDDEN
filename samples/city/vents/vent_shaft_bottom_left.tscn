@@ -2,6 +2,7 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_shaft_bottom_left.res" id="1_gp5uu"]
 [ext_resource type="Script" path="res://interaction/ladder.gd" id="2_gqxwm"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/tin.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5dvxi"]
 size = Vector3(0.88, 0.95, 0.88)
@@ -19,6 +20,7 @@ size = Vector3(1, 1, 0.05)
 size = Vector3(1, 1, 0.05)
 
 [node name="VentShaftBottomLeft" type="StaticBody3D" unique_id=3141856]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=24078039]
 visibility_range_end = 60.0

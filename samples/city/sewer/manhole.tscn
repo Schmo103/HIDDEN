@@ -9,6 +9,8 @@
 [ext_resource type="Script" path="res://interaction/tools/fastening.gd" id="fasten"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/heavy_lid.tres" id="job"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/push_up.tres" id="push"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
+[ext_resource type="Resource" path="res://sound/doors/manhole.tres" id="sounds"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_sccos"]
 size = Vector3(1.08, 0.11, 0.12)
@@ -29,6 +31,7 @@ size = Vector3(0.9, 1.15, 0.9)
 size = Vector3(0.82, 0.05, 0.82)
 
 [node name="Manhole" type="StaticBody3D" unique_id=2083437684]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=816038896]
 layers = 4
@@ -70,9 +73,11 @@ hinge = Vector3(0, 0, 1)
 both_ways = false
 label = "manhole"
 seconds_to_open = 1.0
+sounds = ExtResource("sounds")
 
 [node name="Leaf" type="AnimatableBody3D" parent="Lid" unique_id=1859039707]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0, 0)
+physics_material_override = ExtResource("surface")
 sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="Lid/Leaf" unique_id=993243778]

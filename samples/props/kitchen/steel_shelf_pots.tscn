@@ -7,11 +7,13 @@
 [ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/steel.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_w87ex"]
 size = Vector3(1.4, 1.8, 0.45)
 
 [node name="SteelShelfPots" type="StaticBody3D" unique_id=1205744321]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=514882483]
 visibility_range_end = 52.0

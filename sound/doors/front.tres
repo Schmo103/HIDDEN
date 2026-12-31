@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="OpeningSounds" format=3]
+
+[ext_resource type="Script" path="res://sound/doors/opening_sounds.gd" id="script"]
+[ext_resource type="Resource" path="res://sound/library/doors/front_open.tres" id="opening"]
+[ext_resource type="Resource" path="res://sound/library/doors/front_shut.tres" id="shut"]
+[ext_resource type="Resource" path="res://sound/library/doors/locked.tres" id="locked"]
+[ext_resource type="Resource" path="res://sound/library/doors/burst.tres" id="burst"]
+
+[resource]
+script = ExtResource("script")
+opening = ExtResource("opening")
+shut = ExtResource("shut")
+locked = ExtResource("locked")
+burst = ExtResource("burst")

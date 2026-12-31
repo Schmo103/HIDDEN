@@ -5,6 +5,8 @@
 [ext_resource type="Script" path="res://inventory/uses/board_up_use.gd" id="use"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="use_nails"]
 [ext_resource type="Script" path="res://survival/effects/treatment.gd" id="effect"]
+[ext_resource type="Resource" path="res://sound/library/items/nail.tres" id="sound_nail"]
+[ext_resource type="Resource" path="res://sound/library/items/bandage.tres" id="sound_bandage"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
@@ -12,12 +14,14 @@ boards = "res://items/effects/boards.tscn"
 nails = ExtResource("use_nails")
 verb = "Board up door"
 seconds = 5.0
+work_sound = ExtResource("sound_nail")
 
 [sub_resource type="Resource" id="Effect"]
 script = ExtResource("effect")
 verb = "Splint"
 seconds = 5.0
 care = 8
+sound = ExtResource("sound_bandage")
 
 [resource]
 script = ExtResource("1_data")

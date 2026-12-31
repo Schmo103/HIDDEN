@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="ToolWay" format=3]
 
 [ext_resource type="Script" path="res://interaction/tools/tool_way.gd" id="1_way"]
+[ext_resource type="Resource" path="res://sound/library/tools/shove.tres" id="sound_shove"]
 
 [resource]
 script = ExtResource("1_way")
@@ -9,3 +10,4 @@ verb = "Kick out"
 time = 0.5
 recovered = 0.0
 breaks = true
+sound = ExtResource("sound_shove")

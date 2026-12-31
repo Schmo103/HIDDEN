@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/stairs/meshes/railing_bars_1p85m.res" id="1_gdqo7"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_80ftx"]
 size = Vector3(1.85, 1.1, 0.12)
 
 [node name="RailingBars1p85m" type="StaticBody3D" unique_id=1067458977]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1713937689]
 mesh = ExtResource("1_gdqo7")

@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/sign_tool_shop.res" id="1_dcy1w"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kg6sn"]
 size = Vector3(4.4, 1.14, 0.24201)
 
 [node name="SignToolShop" type="StaticBody3D" unique_id=1665245402]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1940093001]
 visibility_range_end = 60.0

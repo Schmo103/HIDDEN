@@ -8,6 +8,7 @@
 [ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/plumbing.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/plastic.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8husp"]
 size = Vector3(0.04, 1.95, 1.5)
@@ -16,6 +17,7 @@ size = Vector3(0.04, 1.95, 1.5)
 size = Vector3(0.04, 1.95, 1.5)
 
 [node name="ToiletStall" type="StaticBody3D" unique_id=272145723]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=915912751]
 visibility_range_end = 56.0

@@ -5,11 +5,13 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
 [ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/fabric.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/fabric.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fv80m"]
 size = Vector3(1.9, 0.52, 0.32)
 
 [node name="Sandbags" type="StaticBody3D" unique_id=1064289105]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=617929791]
 visibility_range_end = 46.0

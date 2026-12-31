@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/downpipe_tall.res" id="1_a3hw8"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_76nfy"]
 size = Vector3(0.2, 5, 0.13230811)
 
 [node name="DownpipeTall" type="StaticBody3D" unique_id=1180784121]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=52504544]
 visibility_range_end = 60.0

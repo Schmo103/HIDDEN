@@ -15,6 +15,8 @@ extends ToolTask
 @export var parts: Dictionary[ItemData, int] = {}
 ## Falls down in place of a cover that was torn off.
 @export var torn_off: PackedScene
+## Heard when it comes loose, unless the cover is torn off.
+@export var undone: SoundDef
 ## Disappears together with the fastening. Optional.
 @export var model: Node3D
 
@@ -43,10 +45,14 @@ func _on_used(by: Node3D) -> void:
 	var way := way_for(by)
 	Inventory.of(by).take_parts(parts, way.recovered, get_parent().global_position)
 	cover.locked = false
+	var leaf: Node3D = get_parent()
 	if way.breaks and torn_off:
+		Sounds.play(Surface.of(leaf).broken, leaf.global_position, leaf)
 		_tear_off()
 	elif opens_cover:
 		cover.open(by)
+	if not way.breaks:
+		Sounds.play(undone, leaf.global_position, leaf)
 	if model:
 		model.queue_free()
 	queue_free()

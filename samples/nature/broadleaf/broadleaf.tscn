@@ -2,6 +2,7 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/nature/broadleaf/broadleaf_mesh.res" id="1_jepiw"]
 [ext_resource type="ArrayMesh" path="res://samples/nature/broadleaf/broadleaf_leaves.res" id="2_enlut"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_1oxjy"]
 height = 4.0
@@ -16,6 +17,7 @@ mesh = ExtResource("1_jepiw")
 mesh = ExtResource("2_enlut")
 
 [node name="Collision" type="StaticBody3D" parent="." unique_id=1820007144]
+physics_material_override = ExtResource("surface")
 
 [node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=2034801289]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)

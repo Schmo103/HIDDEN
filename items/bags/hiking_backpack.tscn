@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" path="res://items/bags/meshes/hiking_backpack.res" id="2_cdfwb"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
 [ext_resource type="Resource" path="res://items/bags/hiking_backpack.tres" id="item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/fabric.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_b1fcr"]
 size = Vector3(0.4, 0.6, 0.3)
@@ -12,6 +13,7 @@ size = Vector3(0.4, 0.6, 0.3)
 collision_layer = 4
 collision_mask = 7
 mass = 1.8
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("1_4w3su")
 

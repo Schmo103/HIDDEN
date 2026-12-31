@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" path="res://items/household/toilet_roll.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/convert_use.gd" id="use"]
 [ext_resource type="Resource" path="res://items/parts/paper.tres" id="give_paper"]
+[ext_resource type="Resource" path="res://sound/library/items/bandage.tres" id="sound_bandage"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
@@ -12,6 +13,7 @@ ExtResource("give_paper"): 1
 })
 verb = "Unroll"
 seconds = 1.0
+work_sound = ExtResource("sound_bandage")
 
 [resource]
 script = ExtResource("1_data")

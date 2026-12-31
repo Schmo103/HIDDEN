@@ -2,6 +2,7 @@
 
 [ext_resource type="Material" path="res://samples/materials/interior/floorboards.tres" id="1_x8n7b"]
 [ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_bx4qq"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [resource]
 script = ExtResource("2_bx4qq")
@@ -9,3 +10,4 @@ label = "Floorboards"
 material = ExtResource("1_x8n7b")
 tint = Color(0.957, 0.957, 0.965, 1)
 tile_size = Vector2(2, 2)
+surface = ExtResource("surface")

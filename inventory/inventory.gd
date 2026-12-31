@@ -9,6 +9,10 @@ extends Node
 ## Anything about what is carried changed.
 signal changed
 signal taken(item: ItemData, count: int)
+## Something was put down or let go.
+signal dropped
+## Something went from one place to another: a hand, a bag or a pocket.
+signal rearranged
 ## Something could not be picked up. The reason can be shown to the player.
 signal refused(reason: String)
 
@@ -122,6 +126,14 @@ func tool_speed(kind: Tool.Kind) -> float:
 	return best if best > 0.0 else 1.0
 
 
+## What doing it this way sounds like, with the tool that is in the hands.
+func work_sound(way: ToolWay) -> SoundDef:
+	for stack in held():
+		if way.tool in stack.item.tools and stack.item.work_sound:
+			return stack.item.work_sound
+	return way.sound
+
+
 func weight() -> float:
 	return back.weight() + pockets.weight() + left_hand.weight() + right_hand.weight()
 
@@ -185,6 +197,7 @@ func hold(stack: ItemStack, hand := active_hand) -> bool:
 			_put_back(moved, places)
 			refused.emit("No room to put away %s" % each.item.name)
 			return false
+	rearranged.emit()
 	changed.emit()
 	return true
 
@@ -197,6 +210,7 @@ func put_away(stack: ItemStack) -> bool:
 		hand.place(stack, Vector2i.ZERO, 0)
 		refused.emit("No room to put away %s" % stack.item.name)
 		return false
+	rearranged.emit()
 	changed.emit()
 	return true
 
@@ -230,6 +244,7 @@ func move(stack: ItemStack, count: int, to: InventoryGrid, cell: Vector2i, turns
 	else:
 		_remove(stack, count)
 		to.place(stack, cell, turns)
+	rearranged.emit()
 	changed.emit()
 	return true
 
@@ -244,6 +259,7 @@ func move_across(stack: ItemStack) -> bool:
 			left = 0
 		if left < stack.count:
 			_remove(stack, stack.count - left)
+			rearranged.emit()
 			changed.emit()
 			return true
 	return false
@@ -254,6 +270,7 @@ func drop(stack: ItemStack, count := stack.count) -> LooseProp:
 	var part := stack.portion(count)
 	_remove(stack, count)
 	var prop := Collectable.spawn(part, owner.get_parent(), _drop_position())
+	dropped.emit()
 	changed.emit()
 	return prop
 

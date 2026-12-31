@@ -2,6 +2,7 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/nature/conifer_b/conifer_b_mesh.res" id="1_xecnn"]
 [ext_resource type="ArrayMesh" path="res://samples/nature/conifer_b/conifer_b_leaves.res" id="2_l3dyo"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_rm1t7"]
 height = 4.0
@@ -16,6 +17,7 @@ mesh = ExtResource("1_xecnn")
 mesh = ExtResource("2_l3dyo")
 
 [node name="Collision" type="StaticBody3D" parent="." unique_id=1533648633]
+physics_material_override = ExtResource("surface")
 
 [node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1168846810]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)

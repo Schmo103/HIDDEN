@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/awning_teal.res" id="1_mp2fy"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/fabric.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_36406"]
 size = Vector3(4, 0.72, 1.2009145)
 
 [node name="AwningTeal" type="StaticBody3D" unique_id=1284685616]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1131903612]
 visibility_range_end = 60.0

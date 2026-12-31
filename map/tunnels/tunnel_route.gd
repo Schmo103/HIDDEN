@@ -3,12 +3,14 @@ class_name TunnelRoute
 extends Node3D
 ## A sewer, bunker or other way below the ground, made of kit pieces that snap end to end.
 ##
-## While the camera is inside it, LightingRig switches off the sun and the haze. The route marks that
-## space by itself from the pieces it has when the game starts.
+## While the camera is inside it, LightingRig switches off the sun and the haze, and it sounds like
+## its Ambience. The route marks that space by itself from the pieces it has when the game starts.
 
 const UNDERGROUND_LAYER := 16
 const MARGIN := 0.3
 
+## What it sounds like in there.
+@export var ambience: Ambience = preload("res://sound/ambience/sewer.tres")
 ## The faint light that is left where no lamp reaches.
 @export var darkness := Color(0.3, 0.36, 0.4)
 @export_range(0.0, 2.0, 0.05) var darkness_energy := 0.5
@@ -27,11 +29,10 @@ func pieces() -> Array[Node3D]:
 
 
 func _mark_underground() -> void:
-	var area := Area3D.new()
+	var area := SoundZone.new()
 	area.name = "Underground"
-	area.collision_layer = UNDERGROUND_LAYER
-	area.collision_mask = 0
-	area.monitoring = false
+	area.collision_layer |= UNDERGROUND_LAYER
+	area.ambience = ambience
 	var whole := AABB()
 	for piece in pieces():
 		var box := piece.transform * MeshBounds.of(piece)

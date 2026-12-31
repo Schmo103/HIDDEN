@@ -2,18 +2,25 @@
 
 [ext_resource type="Script" path="res://interaction/tools/tool_job.gd" id="1_job"]
 [ext_resource type="Script" path="res://interaction/tools/tool_way.gd" id="2_way"]
+[ext_resource type="Resource" path="res://sound/library/tools/unscrew.tres" id="sound_unscrew"]
+[ext_resource type="Resource" path="res://sound/library/tools/pry.tres" id="sound_pry"]
+[ext_resource type="Resource" path="res://sound/library/tools/saw.tres" id="sound_saw"]
+[ext_resource type="Resource" path="res://sound/library/tools/hammer.tres" id="sound_hammer"]
+[ext_resource type="Resource" path="res://sound/library/tools/chop.tres" id="sound_chop"]
 
 [sub_resource type="Resource" id="way_1"]
 script = ExtResource("2_way")
 tool = 1
 verb = "Unscrew"
 time = 1.6
+sound = ExtResource("sound_unscrew")
 
 [sub_resource type="Resource" id="way_2"]
 script = ExtResource("2_way")
 tool = 2
 verb = "Pry apart"
 recovered = 0.75
+sound = ExtResource("sound_pry")
 
 [sub_resource type="Resource" id="way_3"]
 script = ExtResource("2_way")
@@ -21,12 +28,14 @@ tool = 6
 verb = "Saw up"
 time = 1.4
 recovered = 0.75
+sound = ExtResource("sound_saw")
 
 [sub_resource type="Resource" id="way_4"]
 script = ExtResource("2_way")
 tool = 3
 verb = "Smash"
 recovered = 0.5
+sound = ExtResource("sound_hammer")
 
 [sub_resource type="Resource" id="way_5"]
 script = ExtResource("2_way")
@@ -34,6 +43,7 @@ tool = 5
 verb = "Chop up"
 time = 0.5
 recovered = 0.5
+sound = ExtResource("sound_chop")
 
 [resource]
 script = ExtResource("1_job")

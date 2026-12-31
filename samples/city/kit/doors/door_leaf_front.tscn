@@ -2,11 +2,13 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/doors/meshes/door_leaf_front.res" id="1_cg3of"]
 [ext_resource type="Script" path="res://interaction/interactable.gd" id="2_use"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_od862"]
 size = Vector3(0.915, 2.055, 0.04)
 
 [node name="DoorLeafFront" type="AnimatableBody3D" unique_id=551105064]
+physics_material_override = ExtResource("surface")
 sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1438969853]

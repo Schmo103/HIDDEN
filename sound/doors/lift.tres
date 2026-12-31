@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="OpeningSounds" format=3]
+
+[ext_resource type="Script" path="res://sound/doors/opening_sounds.gd" id="script"]
+[ext_resource type="Resource" path="res://sound/library/lift/doors_open.tres" id="opening"]
+[ext_resource type="Resource" path="res://sound/library/lift/doors_shut.tres" id="closing"]
+
+[resource]
+script = ExtResource("script")
+opening = ExtResource("opening")
+closing = ExtResource("closing")

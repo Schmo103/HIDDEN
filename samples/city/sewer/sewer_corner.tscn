@@ -7,6 +7,9 @@
 [sub_resource type="BoxOccluder3D" id="BoxOccluder3D_k2a5r"]
 size = Vector3(5, 0.1, 5)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_wading"]
+size = Vector3(4.8, 0.5, 4.8)
+
 [node name="SewerCorner" type="StaticBody3D" unique_id=1778009738]
 
 [node name="Water" type="MeshInstance3D" parent="." unique_id=1419676711]
@@ -24,3 +27,12 @@ shape = ExtResource("3_sii7r")
 [node name="Occluder1" type="OccluderInstance3D" parent="." unique_id=1785820475]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0)
 occluder = SubResource("BoxOccluder3D_k2a5r")
+
+[node name="Wading" type="Area3D" parent="."]
+collision_layer = 32
+collision_mask = 0
+monitoring = false
+
+[node name="Shape" type="CollisionShape3D" parent="Wading"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, -0.49, 1.6)
+shape = SubResource("BoxShape3D_wading")

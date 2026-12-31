@@ -14,3 +14,5 @@ extends Resource
 @export var mist_density := 0.0
 @export var lamps_on := false
 @export var exposure := 1.0
+## What the open air sounds like.
+@export var ambience: Ambience

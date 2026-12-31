@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/sign_diner.res" id="1_yunrh"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wjkao"]
 size = Vector3(4.4, 1.14, 0.24201)
 
 [node name="SignDiner" type="StaticBody3D" unique_id=413733670]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=623566532]
 visibility_range_end = 60.0

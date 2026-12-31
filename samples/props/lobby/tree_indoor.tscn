@@ -6,6 +6,7 @@
 [ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
 [ext_resource type="Resource" path="res://items/parts/ceramic.tres" id="part_ceramic"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/timber.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/plant.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_iapjb"]
 size = Vector3(0.8, 0.6, 0.8)
@@ -14,6 +15,7 @@ size = Vector3(0.8, 0.6, 0.8)
 size = Vector3(0.2, 1.6, 0.2)
 
 [node name="TreeIndoor" type="StaticBody3D" unique_id=1183440419]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1873109813]
 visibility_range_end = 60.0

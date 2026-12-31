@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Ambience" format=3]
+
+[ext_resource type="Script" path="res://sound/ambience/ambience.gd" id="script"]
+[ext_resource type="Script" path="res://sound/sound_def.gd" id="sound"]
+[ext_resource type="Resource" path="res://sound/library/ambience/bunker.tres" id="bunker"]
+[ext_resource type="Resource" path="res://sound/library/ambience/tunnel.tres" id="tunnel"]
+[ext_resource type="Resource" path="res://sound/library/details/clank.tres" id="clank"]
+[ext_resource type="Resource" path="res://sound/library/details/creak.tres" id="creak"]
+[ext_resource type="Resource" path="res://sound/library/details/groan.tres" id="groan"]
+[ext_resource type="Resource" path="res://sound/library/details/drip.tres" id="drip"]
+
+[resource]
+script = ExtResource("script")
+beds = Array[ExtResource("sound")]([ExtResource("bunker"), ExtResource("tunnel")])
+details = Array[ExtResource("sound")]([ExtResource("clank"), ExtResource("creak"), ExtResource("groan"), ExtResource("drip")])
+seconds_between = Vector2(12, 45)
+echo = 0.7
+outdoors_heard = 0.0

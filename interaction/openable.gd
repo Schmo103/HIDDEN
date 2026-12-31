@@ -23,6 +23,8 @@ signal closed
 		if is_node_ready():
 			_place_parts(openness)
 @export_range(0.05, 10.0, 0.05, "suffix:s") var seconds_to_open := 0.7
+## What it sounds like. Leave empty for something silent.
+@export var sounds: OpeningSounds
 
 const CHARACTER_LAYER := 2
 const PROP_LAYER := 4
@@ -40,6 +42,7 @@ var _parts: Array[PhysicsBody3D] = []
 var _interactables: Array[Interactable] = []
 ## Whoever is running through it right now.
 var _rammer: PhysicsBody3D
+var _has_moved := false
 
 
 func _ready() -> void:
@@ -61,6 +64,7 @@ func _physics_process(delta: float) -> void:
 	if is_equal_approx(openness, goal):
 		_arrive()
 		return
+	_has_moved = true
 	var before := openness
 	var speed := (RAM_SPEED_UP if _rammer else 1.0) / seconds_to_open
 	openness = move_toward(openness, goal, speed * delta)
@@ -80,11 +84,17 @@ func toggle(by: Node3D = null) -> void:
 
 
 func open(by: Node3D = null) -> void:
-	if not locked:
-		goal = _open_goal(by)
+	if locked:
+		_play_sound(&"locked")
+		return
+	if not is_open():
+		_play_sound(&"burst" if _rammer else &"opening")
+	goal = _open_goal(by)
 
 
 func close() -> void:
+	if is_open():
+		_play_sound(&"closing")
 	goal = 0.0
 
 
@@ -134,6 +144,8 @@ func _arrive() -> void:
 	if is_open():
 		opened.emit()
 	else:
+		if _has_moved:
+			_play_sound(&"shut")
 		closed.emit()
 
 
@@ -152,6 +164,12 @@ func _is_blocked() -> bool:
 				elif hit.collider != _rammer:
 					return true
 	return false
+
+
+## Plays one of its OpeningSounds.
+func _play_sound(moment: StringName) -> void:
+	if sounds and not _parts.is_empty():
+		Sounds.play(sounds.get(moment), _parts[0].global_position, _parts[0])
 
 
 func _update_prompts() -> void:

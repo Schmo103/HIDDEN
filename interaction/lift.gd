@@ -12,6 +12,11 @@ extends Node3D
 @export_range(1, 20) var buttons_per_column := 7
 @export var button_scene: PackedScene
 
+@export_group("Sounds")
+@export var departure: SoundDef
+@export var arrival: SoundDef
+@export var bell: SoundDef
+
 @export_group("Floor numbers")
 ## Height of floor 1 above the lift's own origin, which is on the ground floor, "G".
 @export var first_floor_height := 4.0
@@ -28,6 +33,8 @@ const ALIGNMENT := 0.3
 ## The first button goes here and the rest follow upwards and to the right.
 @onready var panel: Marker3D = $Car/Panel
 @onready var indicator: Label3D = $Car/Indicator
+## Hums while the car moves.
+@onready var motor: LoopingSound = $Car/Motor
 
 ## All landings it serves, from the lowest to the highest.
 var stops: Array[LiftLanding] = []
@@ -92,6 +99,8 @@ func _set_off() -> void:
 	_direction = signf(_height(next) - car.position.y)
 	_speed = 0.0
 	state = State.MOVING
+	motor.is_on = true
+	Sounds.play(departure, motor.global_position, car)
 
 
 func _move(delta: float) -> void:
@@ -101,7 +110,14 @@ func _move(delta: float) -> void:
 	car.position.y = move_toward(car.position.y, _height(_here), _speed * delta)
 	_show_floor()
 	if is_equal_approx(car.position.y, _height(_here)):
-		_open_doors()
+		_arrive()
+
+
+func _arrive() -> void:
+	motor.is_on = false
+	Sounds.play(arrival, motor.global_position, car)
+	Sounds.play(bell, indicator.global_position, car)
+	_open_doors()
 
 
 func _open_doors() -> void:

@@ -3,6 +3,7 @@
 [ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_frame_wall.res" id="1_sjf3a"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_grate.tscn" id="2_op6sp"]
 [ext_resource type="Script" path="res://interaction/climb_opening.gd" id="climb"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/tin.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fv6jf"]
 size = Vector3(0.05, 1, 0.29)
@@ -20,6 +21,7 @@ size = Vector3(1, 0.05, 0.29)
 size = Vector3(0.9, 0.44, 0.8)
 
 [node name="VentFrameWall" type="StaticBody3D" unique_id=1341994452]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1434367420]
 visibility_range_end = 60.0

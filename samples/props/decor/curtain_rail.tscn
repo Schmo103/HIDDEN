@@ -6,11 +6,13 @@
 [ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/steel.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_34ma1"]
 size = Vector3(3.62, 0.056000005, 0.118)
 
 [node name="CurtainRail" type="StaticBody3D" unique_id=1577346255]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=601967548]
 visibility_range_end = 60.0

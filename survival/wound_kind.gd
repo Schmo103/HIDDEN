@@ -14,6 +14,8 @@ const CARE_NAMES: Dictionary[int, String] = {
 }
 
 @export var name := "Wound"
+## Heard at the moment it happens, such as a bone that breaks. Most wounds have none.
+@export var sound: SoundDef
 ## Health lost at the moment it happens.
 @export_range(0.0, 100.0, 0.5) var damage := 10.0
 ## Health lost through bleeding, until it is closed.

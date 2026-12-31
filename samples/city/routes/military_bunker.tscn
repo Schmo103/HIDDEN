@@ -53,6 +53,8 @@
 [ext_resource type="PackedScene" path="res://samples/props/storage/sandbags.tscn" id="51_jakaq"]
 [ext_resource type="PackedScene" path="res://samples/props/tools/fire_extinguisher.tscn" id="52_bxr5k"]
 [ext_resource type="Material" path="res://samples/materials/decal.tres" id="53_kfwol"]
+[ext_resource type="Script" path="res://sound/ambience/sound_zone.gd" id="sound_zone"]
+[ext_resource type="Resource" path="res://sound/ambience/bunker.tres" id="ambience"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_aov8h"]
 size = Vector2(1.3, 0.65)
@@ -372,9 +374,11 @@ cast_shadow = 0
 mesh = SubResource("QuadMesh_yk8ry")
 
 [node name="Underground" type="Area3D" parent="." unique_id=200517496]
-collision_layer = 16
+collision_layer = 80
 collision_mask = 0
 monitoring = false
+script = ExtResource("sound_zone")
+ambience = ExtResource("ambience")
 
 [node name="Shape1" type="CollisionShape3D" parent="Underground" unique_id=1148137799]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8000002, -8.5, -8.599998)

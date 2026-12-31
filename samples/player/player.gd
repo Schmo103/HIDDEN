@@ -6,6 +6,10 @@ extends CharacterBody3D
 
 ## Hit the ground at this many metres per second.
 signal landed(speed: float)
+## A foot, or in a vent a knee, came down.
+signal stepped
+signal climbed(ladder: Ladder)
+signal jumped
 
 @export_group("Movement")
 @export var walk_speed := 3.4
@@ -28,7 +32,7 @@ signal landed(speed: float)
 @export_group("View")
 @export var mouse_sensitivity := 0.0022
 @export var bob_height := 0.035
-## Metres walked for one full step cycle.
+## Metres walked for one full step cycle, a step with each foot. Faster means longer strides.
 @export var stride_length := 2.6
 
 @onready var head: Node3D = $Head
@@ -42,6 +46,7 @@ signal landed(speed: float)
 @onready var hands: Hands = $Hands
 @onready var interactor: Interactor = $Head/Camera/Interactor
 @onready var hud: CanvasLayer = $Hud
+@onready var hold_bar: HoldBar = $Hud/HoldBar
 @onready var inventory_screen: InventoryScreen = $Hud/InventoryScreen
 @onready var health_screen: HealthScreen = $Hud/HealthScreen
 @onready var spawn_point := global_transform
@@ -49,11 +54,17 @@ signal landed(speed: float)
 ## Looking further down than this turns climbing up into climbing down.
 const LOOK_DOWN_PITCH := -0.6
 const STEER_TO_LADDER := 6.0
+## The stride of somebody who barely moves, as a part of the walking stride.
+const SHORTEST_STRIDE := 0.33
+## Metres between two grips on a ladder.
+const RUNG_DISTANCE := 0.45
 
 ## The ladders within reach. They add and remove themselves.
 var ladders: Array[Ladder] = []
 
-var _distance_walked := 0.0
+## In step cycles.
+var _cycles_walked := 0.0
+var _distance_climbed := 0.0
 
 
 func _physics_process(delta: float) -> void:
@@ -73,7 +84,9 @@ func _physics_process(delta: float) -> void:
 	if pusher.push(velocity_before, direction * _current_speed()):
 		velocity = velocity_before
 
-	_bob_head(delta)
+	_take_steps(delta)
+	_climb_rungs(delta)
+	_bob_head()
 	if global_position.y < -50.0:
 		respawn()
 
@@ -225,6 +238,7 @@ func _apply_gravity_and_jump(delta: float) -> void:
 		velocity += get_gravity() * delta
 	elif _wants_to_jump() and body.spend_stamina(body.jump_cost):
 		velocity.y = sqrt(2.0 * get_gravity().length() * jump_height)
+		jumped.emit()
 
 
 func _wants_to_jump() -> bool:
@@ -256,8 +270,26 @@ func _free_height() -> float:
 	return headroom.position.y + reach + ball.radius
 
 
-func _bob_head(delta: float) -> void:
-	if is_on_floor():
-		_distance_walked += Vector2(velocity.x, velocity.z).length() * delta
-	var bob := sin(_distance_walked / stride_length * TAU) * bob_height
+func _take_steps(delta: float) -> void:
+	if not is_on_floor():
+		return
+	var speed := Vector2(velocity.x, velocity.z).length()
+	var stride := stride_length * lerpf(SHORTEST_STRIDE, 1.0, speed / walk_speed)
+	var steps_before := floori(_cycles_walked * 2.0)
+	_cycles_walked += speed * delta / stride
+	if floori(_cycles_walked * 2.0) > steps_before:
+		stepped.emit()
+
+
+func _climb_rungs(delta: float) -> void:
+	if ladders.is_empty() or is_on_floor():
+		return
+	_distance_climbed += absf(velocity.y) * delta
+	if _distance_climbed > RUNG_DISTANCE:
+		_distance_climbed = 0.0
+		climbed.emit(ladders.back())
+
+
+func _bob_head() -> void:
+	var bob := sin(_cycles_walked * TAU) * bob_height
 	head.position.y = capsule.height - eye_offset + bob

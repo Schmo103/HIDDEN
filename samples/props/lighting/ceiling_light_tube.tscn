@@ -7,11 +7,15 @@
 [ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
+[ext_resource type="Script" path="res://sound/looping_sound.gd" id="looping"]
+[ext_resource type="Resource" path="res://sound/library/machines/lamp.tres" id="sound_lamp"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vgs4y"]
 size = Vector3(1.3, 0.094021134, 0.14)
 
 [node name="CeilingLightTube" type="StaticBody3D" unique_id=1777322522]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=186493480]
 visibility_range_end = 36.0
@@ -41,3 +45,8 @@ ExtResource("part_glass"): 1,
 ExtResource("part_wire"): 1
 })
 hold_seconds = 1.5
+
+[node name="Hum" type="AudioStreamPlayer3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("looping")
+def = ExtResource("sound_lamp")
