@@ -4,6 +4,13 @@
 [ext_resource type="Script" path="res://survival/ui/survival_hud.gd" id="2_hud"]
 [ext_resource type="PackedScene" path="res://survival/ui/stat_bars.tscn" id="3_bars"]
 
+[sub_resource type="StyleBoxFlat" id="Plate"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+bg_color = Color(0.067, 0.098, 0.122, 0.6)
+
 [node name="SurvivalHud" type="VBoxContainer"]
 anchors_preset = 2
 anchor_top = 1.0
@@ -30,5 +37,10 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 6
 text = "2 injuries, bleeding   H"
 
-[node name="Bars" parent="." instance=ExtResource("3_bars")]
+[node name="Plate" type="PanelContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("Plate")
+
+[node name="Bars" parent="Plate" instance=ExtResource("3_bars")]
 layout_mode = 2

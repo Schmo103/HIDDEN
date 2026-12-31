@@ -7,16 +7,19 @@ signal chosen(part: BodyPart)
 
 var body: Body
 
+## Collected once, because tooltips also become children for as long as they show.
+var _shapes: Array[BodyPartShape] = []
 var _chosen: BodyPartShape
 var _hovered: BodyPartShape
 
 
 func _ready() -> void:
+	_shapes.assign(get_children())
 	mouse_exited.connect(_hover.bind(null))
 
 
 func refresh() -> void:
-	for shape: BodyPartShape in get_children():
+	for shape in _shapes:
 		shape.show_part(body.part(shape.name))
 
 
@@ -43,12 +46,12 @@ func _hover(shape: BodyPartShape) -> void:
 
 
 func _update_edges() -> void:
-	for shape: BodyPartShape in get_children():
+	for shape in _shapes:
 		shape.is_pointed_at = shape == _hovered or shape == _chosen
 
 
 func _shape_at(point: Vector2) -> BodyPartShape:
-	for shape: BodyPartShape in get_children():
+	for shape in _shapes:
 		if shape.has_point(point):
 			return shape
 	return null

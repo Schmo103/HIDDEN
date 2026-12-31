@@ -5,7 +5,8 @@ extends VBoxContainer
 @export var body: Body
 
 @onready var _debug_note: Control = $DebugNote
-@onready var _bars: StatBars = $Bars
+@onready var _plate: Control = $Plate
+@onready var _bars: StatBars = $Plate/Bars
 @onready var _injuries: Label = $Injuries
 
 
@@ -19,7 +20,7 @@ func _ready() -> void:
 func _refresh() -> void:
 	var count := body.all_wounds().size()
 	_debug_note.visible = DebugMode.is_on
-	_bars.visible = not DebugMode.is_on
+	_plate.visible = not DebugMode.is_on
 	_injuries.visible = count > 0
 	_injuries.text = "%d %s%s   H" % [
 		count,
