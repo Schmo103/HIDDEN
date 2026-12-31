@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_terrazzo_6x8.res" id="1_eu1kb"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/tile.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_74ogi"]
 size = Vector3(6, 0.05, 8)
 
 [node name="FloorTerrazzo6x8" type="StaticBody3D" unique_id=1270137470]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=423549238]
 visibility_range_end = 85.0

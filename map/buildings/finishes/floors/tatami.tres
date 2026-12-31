@@ -2,9 +2,11 @@
 
 [ext_resource type="Material" path="res://samples/materials/interior/tatami.tres" id="1_eketu"]
 [ext_resource type="Script" path="res://map/buildings/finish.gd" id="2_btl14"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/carpet.tres" id="surface"]
 
 [resource]
 script = ExtResource("2_btl14")
 label = "Tatami"
 material = ExtResource("1_eketu")
 tile_size = Vector2(2, 2)
+surface = ExtResource("surface")

@@ -33,7 +33,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_released("interact"):
 		stop()
 	elif target and event.is_action_pressed("interact") and target.can_use(user):
-		hold_bar.start(target.seconds_for(user), _use_target)
+		hold_bar.start(target.seconds_for(user), _use_target, target.work_sound_for(user))
 
 
 ## Lets go of the key, for example because the tool that was used is no longer in the hands.

@@ -7,11 +7,13 @@
 [ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/steel.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_e0afe"]
 size = Vector3(1.2, 1.9, 0.5)
 
 [node name="Lockers" type="StaticBody3D" unique_id=1144136566]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1349421749]
 visibility_range_end = 50.0

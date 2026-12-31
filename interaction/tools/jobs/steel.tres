@@ -2,11 +2,14 @@
 
 [ext_resource type="Script" path="res://interaction/tools/tool_job.gd" id="1_job"]
 [ext_resource type="Script" path="res://interaction/tools/tool_way.gd" id="2_way"]
+[ext_resource type="Resource" path="res://sound/library/tools/wrench.tres" id="sound_wrench"]
+[ext_resource type="Resource" path="res://sound/library/tools/pry.tres" id="sound_pry"]
 
 [sub_resource type="Resource" id="way_1"]
 script = ExtResource("2_way")
 tool = 4
 verb = "Unbolt"
+sound = ExtResource("sound_wrench")
 
 [sub_resource type="Resource" id="way_2"]
 script = ExtResource("2_way")
@@ -14,6 +17,7 @@ tool = 2
 verb = "Wrench apart"
 time = 1.2
 recovered = 0.5
+sound = ExtResource("sound_pry")
 
 [resource]
 script = ExtResource("1_job")

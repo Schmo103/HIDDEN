@@ -7,6 +7,7 @@
 [ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
 [ext_resource type="Resource" path="res://items/parts/rubber.tres" id="part_rubber"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/plumbing.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/barrel.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uruwl"]
 size = Vector3(0.3, 1.06, 0.30048323)
@@ -15,6 +16,7 @@ size = Vector3(0.3, 1.06, 0.30048323)
 collision_layer = 4
 collision_mask = 7
 mass = 25.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("loose")
 

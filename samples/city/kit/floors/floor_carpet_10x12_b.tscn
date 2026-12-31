@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_carpet_10x12_b.res" id="1_ya0as"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/carpet.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6sf1b"]
 size = Vector3(10, 0.05, 12)
 
 [node name="FloorCarpet10x12B" type="StaticBody3D" unique_id=51664508]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=853352195]
 visibility_range_end = 85.0

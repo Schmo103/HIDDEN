@@ -3,9 +3,11 @@
 [ext_resource type="Script" path="res://interaction/door.gd" id="1_04ip1"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_frame.tscn" id="2_p3622"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/doors/door_leaf_inner.tscn" id="3_dpyui"]
+[ext_resource type="Resource" path="res://sound/doors/wood.tres" id="sounds"]
 
 [node name="Door" type="Node3D" unique_id=1555006898]
 script = ExtResource("1_04ip1")
+sounds = ExtResource("sounds")
 
 [node name="Frame" type="StaticBody3D" parent="." unique_id=1018429305 instance=ExtResource("2_p3622")]
 

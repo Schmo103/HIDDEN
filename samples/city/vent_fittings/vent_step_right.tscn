@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/vent_fittings/meshes/vent_step_right.res" id="1_luvf3"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/tin.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hgreb"]
 size = Vector3(1.84, 0.050000012, 0.8499999)
@@ -30,6 +31,7 @@ size = Vector3(1, 0.05, 0.33)
 size = Vector3(0.050000012, 0.9, 0.33)
 
 [node name="VentStepRight" type="StaticBody3D" unique_id=970669972]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=708427180]
 visibility_range_end = 60.0

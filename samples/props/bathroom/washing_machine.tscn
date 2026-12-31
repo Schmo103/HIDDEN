@@ -9,11 +9,13 @@
 [ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/electronics.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_61467"]
 size = Vector3(0.62, 0.895, 0.635)
 
 [node name="WashingMachine" type="StaticBody3D" unique_id=2076158160]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1567848246]
 visibility_range_end = 36.0

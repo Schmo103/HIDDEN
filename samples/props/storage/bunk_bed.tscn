@@ -8,6 +8,7 @@
 [ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/steel.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tpa3q"]
 size = Vector3(0.9, 0.3, 2)
@@ -28,6 +29,7 @@ size = Vector3(0.06, 1.85, 0.06)
 size = Vector3(0.06, 1.85, 0.06)
 
 [node name="BunkBed" type="StaticBody3D" unique_id=1082454611]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1329863228]
 visibility_range_end = 58.0

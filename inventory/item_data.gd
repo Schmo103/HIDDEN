@@ -28,6 +28,8 @@ extends Resource
 @export var tools: Array[Tool.Kind] = []
 ## How fast it works. A power drill is quicker than a screwdriver, and a pipe is a poor crowbar.
 @export_range(0.1, 5.0, 0.05) var tool_speed := 1.0
+## What working with it sounds like, when that differs from other tools of its kind.
+@export var work_sound: SoundDef
 ## What a click does while it is the active item.
 @export var use: ItemUse
 ## Where the hand holds the model, as a part of its size. The middle is (0.5, 0.5, 0.5).

@@ -6,6 +6,7 @@
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_button.res" id="4_7y74o"]
 [ext_resource type="Script" path="res://interaction/interactable.gd" id="5_j3xjn"]
 [ext_resource type="Material" path="res://samples/city/kit/lifts/button_aimed.tres" id="6_aimed"]
+[ext_resource type="Resource" path="res://sound/library/lift/button.tres" id="sound_button"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qabfb"]
 size = Vector3(0.145, 0.108, 0.06)
@@ -18,6 +19,7 @@ script = ExtResource("1_b5chh")
 unlit_material = ExtResource("2_y1cfj")
 lit_material = ExtResource("3_5wgj8")
 aimed_material = ExtResource("6_aimed")
+click = ExtResource("sound_button")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1726672051]
 visibility_range_end = 12.0

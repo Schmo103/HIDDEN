@@ -89,6 +89,7 @@ func _build_part(sections: Array[Transform3D], first: int, last: int) -> void:
 	model.mesh = builder.commit()
 	_add_part(model)
 	var body := StaticBody3D.new()
+	body.physics_material_override = style.surface.surface if style.surface else null
 	var shape := CollisionShape3D.new()
 	shape.shape = model.mesh.create_trimesh_shape()
 	body.add_child(shape)

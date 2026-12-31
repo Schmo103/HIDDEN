@@ -6,6 +6,12 @@
 [ext_resource type="Script" path="res://interaction/sliding_door.gd" id="4_pr5fs"]
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_leaf_left.res" id="5_06lu5"]
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_leaf_right.res" id="6_wrrne"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
+[ext_resource type="Resource" path="res://sound/library/lift/start.tres" id="sound_start"]
+[ext_resource type="Resource" path="res://sound/library/lift/stop.tres" id="sound_stop"]
+[ext_resource type="Resource" path="res://sound/library/lift/bell.tres" id="sound_bell"]
+[ext_resource type="Script" path="res://sound/looping_sound.gd" id="looping"]
+[ext_resource type="Resource" path="res://sound/library/lift/ride.tres" id="sound_ride"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_nxfh5"]
 size = Vector3(2.04, 0.12799999, 2.2050002)
@@ -40,8 +46,12 @@ size = Vector3(0.7, 2.2, 0.04)
 [node name="Lift" type="Node3D" unique_id=467253844]
 script = ExtResource("1_mqmv3")
 button_scene = ExtResource("2_ynuuc")
+departure = ExtResource("sound_start")
+arrival = ExtResource("sound_stop")
+bell = ExtResource("sound_bell")
 
 [node name="Car" type="AnimatableBody3D" parent="." unique_id=1135952887]
+physics_material_override = ExtResource("surface")
 sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="Car" unique_id=325934112]
@@ -88,6 +98,7 @@ label = "lift"
 seconds_to_open = 1.1
 
 [node name="Leaf" type="AnimatableBody3D" parent="Car/Doors" unique_id=1690394437]
+physics_material_override = ExtResource("surface")
 sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="Car/Doors/Leaf" unique_id=1543991834]
@@ -99,6 +110,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.1, 0)
 shape = SubResource("BoxShape3D_r0j2j")
 
 [node name="SecondLeaf" type="AnimatableBody3D" parent="Car/Doors" unique_id=588085344]
+physics_material_override = ExtResource("surface")
 sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="Car/Doors/SecondLeaf" unique_id=1046193035]
@@ -130,3 +142,9 @@ distance_fade_begin = 26.0
 distance_fade_length = 8.0
 omni_range = 4.0
 omni_attenuation = 0.8
+
+[node name="Motor" type="AudioStreamPlayer3D" parent="Car"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3, -1)
+script = ExtResource("looping")
+def = ExtResource("sound_ride")
+is_on = false

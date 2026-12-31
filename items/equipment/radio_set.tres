@@ -3,6 +3,7 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/equipment/radio_set.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/read_use.gd" id="use"]
+[ext_resource type="Resource" path="res://sound/library/items/radio_voice.tres" id="sound_radio_voice"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
@@ -11,6 +12,7 @@ text = "\"This is a recorded message. Stay indoors. Close your curtains. Switch 
 
 \"If something stands outside your window, do not look at it for longer than you have to. This is a recorded message.\""
 verb = "Listen"
+sound = ExtResource("sound_radio_voice")
 
 [resource]
 script = ExtResource("1_data")

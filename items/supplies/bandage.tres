@@ -4,11 +4,13 @@
 [ext_resource type="Texture2D" path="res://items/supplies/bandage.png" id="2_icon"]
 [ext_resource type="Script" path="res://survival/effects/treatment.gd" id="effect"]
 [ext_resource type="Script" path="res://inventory/uses/body_use.gd" id="use"]
+[ext_resource type="Resource" path="res://sound/library/items/bandage.tres" id="sound_bandage"]
 
 [sub_resource type="Resource" id="Effect"]
 script = ExtResource("effect")
 verb = "Bandage"
 care = 1
+sound = ExtResource("sound_bandage")
 
 [sub_resource type="Resource" id="Use"]
 script = ExtResource("use")

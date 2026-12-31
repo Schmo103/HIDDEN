@@ -4,6 +4,7 @@
 [ext_resource type="Script" path="res://interaction/loose_prop.gd" id="loose"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
 [ext_resource type="Resource" path="res://items/equipment/field_radio.tres" id="item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/electronics.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6atq6"]
 size = Vector3(0.37048563, 0.5256512, 0.12674999)
@@ -12,6 +13,7 @@ size = Vector3(0.37048563, 0.5256512, 0.12674999)
 collision_layer = 4
 collision_mask = 7
 mass = 7.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("loose")
 

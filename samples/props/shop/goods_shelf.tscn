@@ -9,11 +9,13 @@
 [ext_resource type="Resource" path="res://items/supplies/instant_noodles.tres" id="part_instant_noodles"]
 [ext_resource type="Resource" path="res://items/supplies/batteries.tres" id="part_batteries"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/steel.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1teod"]
 size = Vector3(1.5, 1.65, 0.87)
 
 [node name="GoodsShelf" type="StaticBody3D" unique_id=1856732650]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=736170070]
 visibility_range_end = 52.0

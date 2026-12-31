@@ -18,6 +18,7 @@ signal pressed
 @export var unlit_material: Material
 @export var lit_material: Material
 @export var aimed_material: Material
+@export var click: SoundDef
 
 var _is_aimed_at := false
 
@@ -29,7 +30,7 @@ var _is_aimed_at := false
 func _ready() -> void:
 	_refresh()
 	if not Engine.is_editor_hint():
-		_interactable.used.connect(func(_by: Node3D) -> void: pressed.emit())
+		_interactable.used.connect(_on_used)
 		_interactable.aimed_at.connect(_on_aimed_at)
 
 
@@ -41,6 +42,11 @@ func _refresh() -> void:
 		_model.material_override = aimed_material if _is_aimed_at else unlit_material
 	if text:
 		_interactable.prompt = "Ground floor" if text == "G" else "Floor %s" % text
+
+
+func _on_used(_by: Node3D) -> void:
+	Sounds.play(click, global_position, self)
+	pressed.emit()
 
 
 func _on_aimed_at(is_aimed_at: bool) -> void:

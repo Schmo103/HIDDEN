@@ -5,11 +5,13 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
 [ext_resource type="Resource" path="res://items/parts/cloth.tres" id="part_cloth"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/fabric.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/fabric.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rua2y"]
 size = Vector3(0.858, 2.54, 0.07977721)
 
 [node name="CurtainTeal" type="StaticBody3D" unique_id=1296438098]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1246911190]
 visibility_range_end = 56.0

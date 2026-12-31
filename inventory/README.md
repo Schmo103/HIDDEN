@@ -58,6 +58,8 @@ Add a `Breakable` node to the body of the prop. Set the label, how long the key 
 the parts it gives, the `contents` that were kept inside, and the `job` that says which tools work. The jobs
 are listed in `interaction/tools/README.md`. Parts that do not fit in the inventory land on the floor.
 
+What a prop sounds like comes from the `Surface` on its body. See `sound/README.md`.
+
 ## Carrying
 
 Put an `Inventory` node under a character and point `view` at the camera. The pocket size and the weight

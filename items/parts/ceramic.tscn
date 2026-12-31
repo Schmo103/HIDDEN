@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" path="res://items/parts/meshes/ceramic.res" id="2_2ldro"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
 [ext_resource type="Resource" path="res://items/parts/ceramic.tres" id="item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/ceramic.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q2o7b"]
 size = Vector3(0.21000001, 0.047656562, 0.17243361)
@@ -12,6 +13,7 @@ size = Vector3(0.21000001, 0.047656562, 0.17243361)
 collision_layer = 4
 collision_mask = 7
 mass = 2.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("1_jyrqa")
 

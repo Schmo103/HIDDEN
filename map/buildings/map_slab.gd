@@ -45,6 +45,7 @@ func area() -> Rect2:
 
 
 func _build(builder: SolidBuilder) -> void:
+	physics_material_override = top.surface if top else null
 	var whole := Rect2(Vector2.ZERO, size)
 	for part in SolidBuilder.cut(whole, holes):
 		_build_plate(builder, part)

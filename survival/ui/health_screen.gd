@@ -3,6 +3,9 @@ extends Control
 ## The screen on which a player checks their body, takes care of wounds, eats and drinks.
 ## It only shows the Body and asks it to change. The player can keep walking meanwhile.
 
+signal task_started(sound: SoundDef)
+signal task_stopped
+
 @export var body: Body
 @export var row_scene: PackedScene
 @export var button_scene: PackedScene
@@ -161,6 +164,7 @@ func _start_task(task_name: String, seconds: float, stack: ItemStack, task: Call
 	_seconds_busy = 0.0
 	_task_name.text = task_name
 	_task_bar.modulate.a = 1.0
+	task_started.emit(stack.item.effect.sound)
 
 
 func _finish_task() -> void:
@@ -170,6 +174,8 @@ func _finish_task() -> void:
 
 
 func _stop_task() -> void:
+	if _task.is_valid():
+		task_stopped.emit()
 	_task = Callable()
 	_task_name.text = ""
 	# Transparent instead of hidden, so that the panel keeps its size.

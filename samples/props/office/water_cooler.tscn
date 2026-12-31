@@ -9,6 +9,7 @@
 [ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
 [ext_resource type="Resource" path="res://items/supplies/water_bottle.tres" id="part_water_bottle"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/plastic.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tcomw"]
 size = Vector3(0.32, 1.315, 0.385)
@@ -17,6 +18,7 @@ size = Vector3(0.32, 1.315, 0.385)
 collision_layer = 4
 collision_mask = 7
 mass = 18.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("loose")
 

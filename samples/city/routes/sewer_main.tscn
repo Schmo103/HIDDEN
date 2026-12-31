@@ -23,6 +23,8 @@
 [ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_valve_1m.tscn" id="21_jj7ye"]
 [ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_4m.tscn" id="22_4smvk"]
 [ext_resource type="PackedScene" path="res://samples/city/pipes/pipe_1m.tscn" id="23_4l78c"]
+[ext_resource type="Script" path="res://sound/ambience/sound_zone.gd" id="sound_zone"]
+[ext_resource type="Resource" path="res://sound/ambience/sewer.tres" id="ambience"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_imc7a"]
 size = Vector2(1.5, 0.75)
@@ -283,9 +285,11 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10,
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -11.25, -4.84, 2.3000002)
 
 [node name="Underground" type="Area3D" parent="." unique_id=833488018]
-collision_layer = 16
+collision_layer = 80
 collision_mask = 0
 monitoring = false
+script = ExtResource("sound_zone")
+ambience = ExtResource("ambience")
 
 [node name="Shape1" type="CollisionShape3D" parent="Underground" unique_id=603397008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.25, 2)

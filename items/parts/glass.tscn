@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" path="res://items/parts/meshes/glass.res" id="2_mdqd4"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
 [ext_resource type="Resource" path="res://items/parts/glass.tres" id="item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/glass.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7stwb"]
 size = Vector3(0.246308, 0.044916905, 0.20234206)
@@ -12,6 +13,7 @@ size = Vector3(0.246308, 0.044916905, 0.20234206)
 collision_layer = 4
 collision_mask = 7
 mass = 2.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("1_8uiuk")
 

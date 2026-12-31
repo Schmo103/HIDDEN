@@ -22,6 +22,10 @@ func seconds_for(_stack: ItemStack, hands: Hands) -> float:
 	return seconds * job.way_with_anything_carried(hands.inventory).time if job else seconds
 
 
+func work_sound_for(_stack: ItemStack, hands: Hands) -> SoundDef:
+	return hands.inventory.work_sound(job.way_with_anything_carried(hands.inventory)) if job else work_sound
+
+
 func apply(stack: ItemStack, hands: Hands) -> void:
 	var share := job.way_with_anything_carried(hands.inventory).recovered if job else 1.0
 	for i in amount:

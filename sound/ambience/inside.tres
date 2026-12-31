@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Ambience" format=3]
+
+[ext_resource type="Script" path="res://sound/ambience/ambience.gd" id="script"]
+[ext_resource type="Script" path="res://sound/sound_def.gd" id="sound"]
+[ext_resource type="Resource" path="res://sound/library/ambience/inside.tres" id="inside"]
+[ext_resource type="Resource" path="res://sound/library/details/creak.tres" id="creak"]
+[ext_resource type="Resource" path="res://sound/library/details/groan.tres" id="groan"]
+
+[resource]
+script = ExtResource("script")
+beds = Array[ExtResource("sound")]([ExtResource("inside")])
+details = Array[ExtResource("sound")]([ExtResource("creak"), ExtResource("groan")])
+seconds_between = Vector2(25, 90)
+echo = 0.3
+outdoors_heard = 0.2

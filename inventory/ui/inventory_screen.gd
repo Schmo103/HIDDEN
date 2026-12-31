@@ -3,6 +3,9 @@ extends Control
 ## The screen in which a player looks through and rearranges what they carry.
 ## It only shows the Inventory and asks it to change. The player can keep walking meanwhile.
 
+signal opened
+signal closed
+
 @export var inventory: Inventory
 
 @onready var _panel: Control = %Panel
@@ -42,9 +45,12 @@ func open() -> void:
 	_refresh()
 	show()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	opened.emit()
 
 
 func close() -> void:
+	if visible:
+		closed.emit()
 	_let_go()
 	hide()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

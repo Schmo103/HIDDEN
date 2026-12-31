@@ -2,12 +2,14 @@
 
 [ext_resource type="Script" path="res://interaction/tools/tool_job.gd" id="1_job"]
 [ext_resource type="Script" path="res://interaction/tools/tool_way.gd" id="2_way"]
+[ext_resource type="Resource" path="res://sound/library/tools/cut.tres" id="sound_cut"]
 
 [sub_resource type="Resource" id="way_1"]
 script = ExtResource("2_way")
 tool = 7
 verb = "Cut up"
 time = 0.5
+sound = ExtResource("sound_cut")
 
 [sub_resource type="Resource" id="way_2"]
 script = ExtResource("2_way")
@@ -15,6 +17,7 @@ tool = 0
 verb = "Tear up"
 time = 1.5
 recovered = 0.75
+sound = ExtResource("sound_cut")
 
 [resource]
 script = ExtResource("1_job")

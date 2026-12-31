@@ -6,11 +6,13 @@
 [ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
 [ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
 [ext_resource type="Resource" path="res://items/parts/paper.tres" id="part_paper"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8v4lh"]
 size = Vector3(0.6, 0.45, 0.024)
 
 [node name="PictureCity" type="StaticBody3D" unique_id=875814869]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1664874590]
 visibility_range_end = 29.0

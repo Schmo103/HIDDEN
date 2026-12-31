@@ -7,6 +7,7 @@
 [ext_resource type="Resource" path="res://items/parts/wood.tres" id="part_wood"]
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/timber.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rqim1"]
 size = Vector3(0.5, 0.3, 0.49635443)
@@ -15,6 +16,7 @@ size = Vector3(0.5, 0.3, 0.49635443)
 collision_layer = 4
 collision_mask = 7
 mass = 12.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("loose")
 

@@ -5,6 +5,8 @@
 [ext_resource type="Script" path="res://inventory/uses/convert_use.gd" id="use"]
 [ext_resource type="Resource" path="res://items/supplies/bandage.tres" id="give_bandage"]
 [ext_resource type="Script" path="res://survival/effects/treatment.gd" id="effect"]
+[ext_resource type="Resource" path="res://sound/library/tools/cut.tres" id="sound_cut"]
+[ext_resource type="Resource" path="res://sound/library/items/bandage.tres" id="sound_bandage"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
@@ -14,12 +16,14 @@ ExtResource("give_bandage"): 1
 })
 verb = "Tear into a bandage"
 seconds = 2.0
+work_sound = ExtResource("sound_cut")
 
 [sub_resource type="Resource" id="Effect"]
 script = ExtResource("effect")
 verb = "Bandage"
 seconds = 4.0
 care = 1
+sound = ExtResource("sound_bandage")
 
 [resource]
 script = ExtResource("1_data")

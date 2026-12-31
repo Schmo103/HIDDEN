@@ -7,11 +7,13 @@
 [ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/steel.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/fabric.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y48iw"]
 size = Vector3(0.61769086, 0.522, 0.085)
 
 [node name="TowelRail" type="StaticBody3D" unique_id=1774509363]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=182564336]
 visibility_range_end = 29.0

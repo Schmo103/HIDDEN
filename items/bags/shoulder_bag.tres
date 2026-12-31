@@ -3,11 +3,13 @@
 [ext_resource type="Script" path="res://inventory/bag_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/bags/shoulder_bag.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/wear_use.gd" id="use"]
+[ext_resource type="Resource" path="res://sound/library/items/wear.tres" id="sound_wear"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
 verb = "Put on"
 seconds = 0.8
+work_sound = ExtResource("sound_wear")
 
 [resource]
 script = ExtResource("1_data")

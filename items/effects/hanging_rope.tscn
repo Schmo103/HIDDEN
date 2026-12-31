@@ -4,6 +4,7 @@
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="2_collect"]
 [ext_resource type="Resource" path="res://items/supplies/rope.tres" id="3_item"]
 [ext_resource type="Material" path="res://samples/materials/interior/cardboard.tres" id="4_look"]
+[ext_resource type="Resource" path="res://sound/library/items/rope.tres" id="sound_rope"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_climb"]
 resource_local_to_scene = true
@@ -28,6 +29,7 @@ radial_segments = 8
 collision_layer = 8
 collision_mask = 2
 script = ExtResource("1_rope")
+climb_sound = ExtResource("sound_rope")
 
 [node name="Model" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, -0.32)

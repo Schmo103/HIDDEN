@@ -6,6 +6,7 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
 [ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
 [ext_resource type="Resource" path="res://items/parts/ceramic.tres" id="part_ceramic"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/ceramic.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4rrr8"]
 size = Vector3(0.447605, 0.2171795, 0.32751477)
@@ -14,6 +15,7 @@ size = Vector3(0.447605, 0.2171795, 0.32751477)
 collision_layer = 4
 collision_mask = 7
 mass = 2.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("loose")
 

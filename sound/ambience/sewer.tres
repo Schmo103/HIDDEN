@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Ambience" format=3]
+
+[ext_resource type="Script" path="res://sound/ambience/ambience.gd" id="script"]
+[ext_resource type="Script" path="res://sound/sound_def.gd" id="sound"]
+[ext_resource type="Resource" path="res://sound/library/ambience/sewer.tres" id="sewer"]
+[ext_resource type="Resource" path="res://sound/library/details/drip.tres" id="drip"]
+[ext_resource type="Resource" path="res://sound/library/details/clank.tres" id="clank"]
+
+[resource]
+script = ExtResource("script")
+beds = Array[ExtResource("sound")]([ExtResource("sewer")])
+details = Array[ExtResource("sound")]([ExtResource("drip"), ExtResource("drip"), ExtResource("drip"), ExtResource("clank")])
+seconds_between = Vector2(2, 9)
+echo = 0.8
+outdoors_heard = 0.0

@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" path="res://survival/ui/survival_hud.tscn" id="survival_hud"]
 [ext_resource type="PackedScene" path="res://survival/ui/death_screen.tscn" id="death_screen"]
 [ext_resource type="Script" path="res://survival/ui/hurt_vignette.gd" id="hurt_vignette"]
+[ext_resource type="PackedScene" path="res://sound/character/character_sounds.tscn" id="character_sounds"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jwt7a"]
 radius = 0.32
@@ -118,6 +119,8 @@ spot_angle = 30.0
 inventory = NodePath("../../../Inventory")
 hold_bar = NodePath("../../../Hud/HoldBar")
 torch = NodePath("../Torch")
+
+[node name="CharacterSounds" parent="." instance=ExtResource("character_sounds")]
 
 [node name="Hud" type="CanvasLayer" parent="."]
 

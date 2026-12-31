@@ -11,6 +11,9 @@
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://items/supplies/water_bottle.tres" id="part_water_bottle"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/electronics.tres" id="surface"]
+[ext_resource type="Script" path="res://sound/looping_sound.gd" id="looping"]
+[ext_resource type="Resource" path="res://sound/library/machines/vending.tres" id="sound_vending"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lk5hr"]
 size = Vector3(1.0152617, 1.8330001, 0.769)
@@ -24,6 +27,7 @@ mesh = ExtResource("1_hyk47")
 mesh = ExtResource("2_1idjr")
 
 [node name="Collision" type="StaticBody3D" parent="." unique_id=457521388]
+physics_material_override = ExtResource("surface")
 
 [node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=250111305]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0068308115, 0.9135, 0.014499992)
@@ -50,3 +54,8 @@ ExtResource("part_water_bottle"): 6
 })
 prop = NodePath("../..")
 hold_seconds = 6.0
+
+[node name="Hum" type="AudioStreamPlayer3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+script = ExtResource("looping")
+def = ExtResource("sound_vending")

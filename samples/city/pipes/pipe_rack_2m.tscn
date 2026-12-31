@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/pipes/meshes/pipe_rack_2m.res" id="1_ec8ij"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y7xb0"]
 size = Vector3(0.88, 0.29, 2)
 
 [node name="PipeRack2m" type="StaticBody3D" unique_id=155277365]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1496478486]
 layers = 4

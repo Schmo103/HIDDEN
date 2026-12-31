@@ -25,6 +25,11 @@ func seconds_for(_by: Node3D) -> float:
 	return hold_seconds
 
 
+## What it sounds like while they hold the key. Null is silent.
+func work_sound_for(_by: Node3D) -> SoundDef:
+	return null
+
+
 ## False when they can only read the prompt, for example because they lack a tool.
 func can_use(_by: Node3D) -> bool:
 	return true

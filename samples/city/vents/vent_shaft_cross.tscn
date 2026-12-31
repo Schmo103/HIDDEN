@@ -2,6 +2,7 @@
 
 [ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_shaft_cross.res" id="1_3mbyr"]
 [ext_resource type="Script" path="res://interaction/ladder.gd" id="2_exywd"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/tin.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_126b6"]
 size = Vector3(0.88, 1, 0.88)
@@ -13,6 +14,7 @@ size = Vector3(1, 1, 0.05)
 size = Vector3(1, 1, 0.05)
 
 [node name="VentShaftCross" type="StaticBody3D" unique_id=1003531265]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=402719189]
 visibility_range_end = 60.0

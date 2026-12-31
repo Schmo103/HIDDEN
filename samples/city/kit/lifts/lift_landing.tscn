@@ -6,6 +6,8 @@
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_leaf_left.res" id="4_0ltfy"]
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/lifts/meshes/lift_leaf_right.res" id="5_6id5r"]
 [ext_resource type="PackedScene" path="res://samples/city/kit/lifts/lift_button.tscn" id="6_x6klc"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
+[ext_resource type="Resource" path="res://sound/doors/lift.tres" id="sounds"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6lmlk"]
 size = Vector3(1.4, 0.052, 0.26)
@@ -20,6 +22,7 @@ size = Vector3(0.7, 2.2, 0.04)
 script = ExtResource("1_gba1a")
 
 [node name="Frame" type="StaticBody3D" parent="." unique_id=1063847938]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="Frame" unique_id=1884418458]
 visibility_range_end = 60.0
@@ -35,8 +38,10 @@ script = ExtResource("3_865xf")
 slide = Vector3(-0.68, 0, 0)
 label = "lift"
 seconds_to_open = 1.1
+sounds = ExtResource("sounds")
 
 [node name="Leaf" type="AnimatableBody3D" parent="Doors" unique_id=1062518364]
+physics_material_override = ExtResource("surface")
 sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="Doors/Leaf" unique_id=1148655722]
@@ -48,6 +53,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.1, 0)
 shape = SubResource("BoxShape3D_kftme")
 
 [node name="SecondLeaf" type="AnimatableBody3D" parent="Doors" unique_id=1172330204]
+physics_material_override = ExtResource("surface")
 sync_to_physics = false
 
 [node name="Model" type="MeshInstance3D" parent="Doors/SecondLeaf" unique_id=1934809070]

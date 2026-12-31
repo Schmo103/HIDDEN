@@ -10,6 +10,7 @@ extends Node
 signal wounds_changed
 ## Health was lost at once, rather than bit by bit.
 signal struck(damage: float)
+signal wounded(wound: Wound)
 ## Something to tell the player.
 signal felt(message: String)
 signal died
@@ -109,6 +110,7 @@ func hurt(where: BodyPart, kind: WoundKind, severity := 1.0) -> void:
 		return
 	var wound := Wound.new(kind, severity)
 	where.wounds.append(wound)
+	wounded.emit(wound)
 	felt.emit("%s: %s" % [where.label, kind.name.to_lower()])
 	wounds_changed.emit()
 	lose_health(kind.damage * wound.severity)

@@ -1,11 +1,15 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/props/fixtures/meshes/blade_sign_ramen.res" id="1_ki274"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
+[ext_resource type="Script" path="res://sound/looping_sound.gd" id="looping"]
+[ext_resource type="Resource" path="res://sound/library/machines/neon.tres" id="sound_neon"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4aqu2"]
 size = Vector3(0.26400006, 4, 1.47)
 
 [node name="BladeSignRamen" type="StaticBody3D" unique_id=1530705884]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=587499691]
 visibility_range_end = 60.0
@@ -14,3 +18,8 @@ mesh = ExtResource("1_ki274")
 [node name="Shape1" type="CollisionShape3D" parent="." unique_id=958003329]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0.735)
 shape = SubResource("BoxShape3D_4aqu2")
+
+[node name="Hum" type="AudioStreamPlayer3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("looping")
+def = ExtResource("sound_neon")

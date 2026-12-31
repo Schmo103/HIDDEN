@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Ambience" format=3]
+
+[ext_resource type="Script" path="res://sound/ambience/ambience.gd" id="script"]
+[ext_resource type="Script" path="res://sound/sound_def.gd" id="sound"]
+[ext_resource type="Resource" path="res://sound/library/ambience/night.tres" id="night"]
+[ext_resource type="Resource" path="res://sound/library/ambience/city.tres" id="city"]
+[ext_resource type="Resource" path="res://sound/library/details/gust.tres" id="gust"]
+
+[resource]
+script = ExtResource("script")
+beds = Array[ExtResource("sound")]([ExtResource("night"), ExtResource("city")])
+details = Array[ExtResource("sound")]([ExtResource("gust")])
+seconds_between = Vector2(15, 50)
+echo = 0.05
+outdoors_heard = 1.0

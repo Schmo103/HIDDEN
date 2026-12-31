@@ -3,6 +3,8 @@ extends Node
 ## What a player does with the items in their hands: use, throw, put down, swap and put away.
 ## What each hand holds is kept in the Inventory. What a click does is up to the item's ItemUse.
 
+signal thrown
+
 @export var user: CharacterBody3D
 @export var inventory: Inventory
 @export var view: Camera3D
@@ -19,6 +21,7 @@ extends Node
 ## Stamina that a throw takes.
 const THROW_EFFORT := 5.0
 const REACH := 2.4
+const SOUND_DISTANCE := 0.4
 const SOLID_LAYERS := 0b10101
 ## Only things that lie on something flatter than this are put down upright.
 const FLAT := 0.7
@@ -94,14 +97,19 @@ func _start_use(stack: ItemStack) -> void:
 	if problem:
 		inventory.refused.emit(problem)
 	else:
-		hold_bar.start(use.seconds_for(stack, self), _finish_use)
+		hold_bar.start(use.seconds_for(stack, self), _finish_use, use.work_sound_for(stack, self))
 
 
 ## Checks again, because the player may have turned away while holding the button.
 func _finish_use() -> void:
 	var stack := inventory.active_item()
 	if stack and stack.item.use and stack.item.use.problem(stack, self).is_empty():
-		stack.item.use.apply(stack, self)
+		_apply(stack)
+
+
+func _apply(stack: ItemStack) -> void:
+	Sounds.play(stack.item.use.sound, point_ahead(SOUND_DISTANCE), user)
+	stack.item.use.apply(stack, self)
 
 
 func _throw(stack: ItemStack) -> void:
@@ -110,6 +118,7 @@ func _throw(stack: ItemStack) -> void:
 	prop.linear_velocity = user.velocity - view.global_basis.z * speed + Vector3.UP
 	prop.angular_velocity = view.global_basis.x * -speed
 	Body.of(user).spend_stamina(THROW_EFFORT)
+	thrown.emit()
 
 
 ## Sets it upright on the floor or table that the player looks at, facing them.
@@ -140,7 +149,7 @@ func _start_torch(torch: ItemStack) -> void:
 	if problem:
 		inventory.refused.emit(problem)
 	else:
-		torch.item.use.apply(torch, self)
+		_apply(torch)
 
 
 func _find_torch() -> ItemStack:

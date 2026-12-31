@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" path="res://samples/showcase/lighting_preset.gd" id="1_j58fx"]
 [ext_resource type="Material" path="res://samples/materials/sky_night.tres" id="2_mh2v8"]
+[ext_resource type="Resource" path="res://sound/ambience/night.tres" id="ambience"]
 
 [resource]
 script = ExtResource("1_j58fx")
@@ -16,3 +17,4 @@ fog_density = 0.012
 mist_density = 0.016
 lamps_on = true
 exposure = 1.25
+ambience = ExtResource("ambience")

@@ -17,6 +17,11 @@ config/icon="res://icon.svg"
 [autoload]
 
 DebugMode="*res://debug/debug_mode.tscn"
+Sounds="*res://sound/sounds.tscn"
+
+[audio]
+
+buses/default_bus_layout="res://sound/buses.tres"
 
 [editor_plugins]
 
@@ -140,6 +145,8 @@ debug_mode={
 3d_physics/layer_3="Loose props"
 3d_physics/layer_4="Buttons"
 3d_physics/layer_5="Underground"
+3d_physics/layer_6="Water"
+3d_physics/layer_7="Sound zones"
 
 [physics]
 

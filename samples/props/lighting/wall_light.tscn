@@ -6,11 +6,13 @@
 [ext_resource type="Resource" path="res://items/parts/glass.tres" id="part_glass"]
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_u0frv"]
 size = Vector3(0.15203977, 0.2, 0.17484082)
 
 [node name="WallLight" type="StaticBody3D" unique_id=1311342135]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1222775031]
 cast_shadow = 0

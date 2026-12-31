@@ -41,6 +41,7 @@ func _on_used(by: Node3D) -> void:
 	var body := Body.of(by)
 	if body:
 		body.spend_stamina(EFFORT)
+	Sounds.play(Surface.of(get_parent()).broken, prop.global_position, get_parent())
 	LooseProp.wake_props_on(get_parent())
 	prop.queue_free()
 	inventory.take_parts(contents, 1.0, prop.global_position)

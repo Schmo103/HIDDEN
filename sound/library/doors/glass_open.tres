@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SoundDef" format=3]
+
+[ext_resource type="Script" path="res://sound/sound_def.gd" id="script"]
+
+[resource]
+script = ExtResource("script")
+folder = "res://sound/library/doors/glass_open"
+volume_db = -10.0
+range_m = 22.0
+noise_m = 10.0

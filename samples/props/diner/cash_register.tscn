@@ -9,6 +9,7 @@
 [ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/electronics.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_t53oa"]
 size = Vector3(0.4, 0.38, 0.43307763)
@@ -17,6 +18,7 @@ size = Vector3(0.4, 0.38, 0.43307763)
 collision_layer = 4
 collision_mask = 7
 mass = 10.0
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("loose")
 

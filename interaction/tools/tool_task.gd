@@ -27,6 +27,11 @@ func seconds_for(by: Node3D) -> float:
 	return hold_seconds * way.time / Inventory.of(by).tool_speed(way.tool) if way else 0.0
 
 
+func work_sound_for(by: Node3D) -> SoundDef:
+	var way := way_for(by)
+	return Inventory.of(by).work_sound(way) if way else null
+
+
 func can_use(by: Node3D) -> bool:
 	return job == null or way_for(by) != null or _tool_put_away(by) != null
 

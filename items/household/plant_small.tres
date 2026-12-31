@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" path="res://items/household/plant_small.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/convert_use.gd" id="use"]
 [ext_resource type="Resource" path="res://items/parts/ceramic.tres" id="give_ceramic"]
+[ext_resource type="Resource" path="res://sound/library/breaking/ceramic.tres" id="sound_ceramic"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
@@ -12,6 +13,7 @@ ExtResource("give_ceramic"): 1
 })
 verb = "Break the pot"
 seconds = 1.0
+sound = ExtResource("sound_ceramic")
 
 [resource]
 script = ExtResource("1_data")

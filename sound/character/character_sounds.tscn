@@ -1,0 +1,61 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sound/character/character_sounds.gd" id="root"]
+[ext_resource type="Script" path="res://sound/character/footsteps.gd" id="foot"]
+[ext_resource type="Script" path="res://sound/character/body_sounds.gd" id="body"]
+[ext_resource type="Script" path="res://sound/character/carrying_sounds.gd" id="carry"]
+[ext_resource type="Script" path="res://sound/character/work_sounds.gd" id="work"]
+[ext_resource type="Script" path="res://sound/sound_voice.gd" id="voice"]
+[ext_resource type="Resource" path="res://sound/library/body/jump.tres" id="jump"]
+[ext_resource type="Resource" path="res://sound/library/steps/rung.tres" id="rung"]
+[ext_resource type="Resource" path="res://sound/library/body/hurt.tres" id="hurt"]
+[ext_resource type="Resource" path="res://sound/library/body/hurt_badly.tres" id="hurt_badly"]
+[ext_resource type="Resource" path="res://sound/library/body/die.tres" id="died"]
+[ext_resource type="Resource" path="res://sound/library/items/take.tres" id="take"]
+[ext_resource type="Resource" path="res://sound/library/items/put_away.tres" id="put_away"]
+[ext_resource type="Resource" path="res://sound/library/items/throw.tres" id="throw"]
+[ext_resource type="Resource" path="res://sound/library/items/bag_open.tres" id="open_bag"]
+[ext_resource type="Resource" path="res://sound/library/items/bag_close.tres" id="close_bag"]
+[ext_resource type="Resource" path="res://sound/library/items/rummage.tres" id="pockets"]
+[ext_resource type="AudioStream" path="res://sound/library/body/panting/panting_01.ogg" id="panting"]
+[ext_resource type="AudioStream" path="res://sound/library/body/heartbeat/heartbeat_01.ogg" id="heartbeat"]
+
+[node name="CharacterSounds" type="Node3D"]
+script = ExtResource("root")
+
+[node name="Footsteps" type="Node" parent="."]
+script = ExtResource("foot")
+jump = ExtResource("jump")
+rung = ExtResource("rung")
+
+[node name="BodySounds" type="Node" parent="." node_paths=PackedStringArray("panting", "heartbeat")]
+script = ExtResource("body")
+hurt = ExtResource("hurt")
+hurt_badly = ExtResource("hurt_badly")
+died = ExtResource("died")
+panting = NodePath("Panting")
+heartbeat = NodePath("Heartbeat")
+
+[node name="Panting" type="AudioStreamPlayer" parent="BodySounds"]
+stream = ExtResource("panting")
+bus = &"Body"
+
+[node name="Heartbeat" type="AudioStreamPlayer" parent="BodySounds"]
+stream = ExtResource("heartbeat")
+bus = &"Body"
+
+[node name="CarryingSounds" type="Node" parent="."]
+script = ExtResource("carry")
+take = ExtResource("take")
+put_away = ExtResource("put_away")
+throw = ExtResource("throw")
+open_bag = ExtResource("open_bag")
+close_bag = ExtResource("close_bag")
+pockets = ExtResource("pockets")
+
+[node name="WorkSounds" type="Node3D" parent="." node_paths=PackedStringArray("voice")]
+script = ExtResource("work")
+voice = NodePath("Voice")
+
+[node name="Voice" type="AudioStreamPlayer3D" parent="WorkSounds"]
+script = ExtResource("voice")

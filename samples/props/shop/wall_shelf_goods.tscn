@@ -8,11 +8,13 @@
 [ext_resource type="Resource" path="res://items/supplies/canned_food.tres" id="part_canned_food"]
 [ext_resource type="Resource" path="res://items/supplies/batteries.tres" id="part_batteries"]
 [ext_resource type="Resource" path="res://interaction/tools/jobs/timber.tres" id="job"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/metal.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_3s0uv"]
 size = Vector3(1.5, 2.1, 0.45)
 
 [node name="WallShelfGoods" type="StaticBody3D" unique_id=1587804897]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=904471277]
 visibility_range_end = 55.0

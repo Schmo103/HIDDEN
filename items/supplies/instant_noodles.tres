@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" path="res://items/supplies/instant_noodles.png" id="2_icon"]
 [ext_resource type="Script" path="res://survival/effects/nourishment.gd" id="effect"]
 [ext_resource type="Script" path="res://inventory/uses/body_use.gd" id="use"]
+[ext_resource type="Resource" path="res://sound/library/items/crackers.tres" id="sound_crackers"]
 
 [sub_resource type="Resource" id="Effect"]
 script = ExtResource("effect")
@@ -11,6 +12,7 @@ verb = "Eat"
 seconds = 3.0
 food = 25.0
 water = -8.0
+sound = ExtResource("sound_crackers")
 
 [sub_resource type="Resource" id="Use"]
 script = ExtResource("use")

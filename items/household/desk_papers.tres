@@ -3,6 +3,7 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/household/desk_papers.png" id="2_icon"]
 [ext_resource type="Script" path="res://inventory/uses/read_use.gd" id="use"]
+[ext_resource type="Resource" path="res://sound/library/items/page.tres" id="sound_page"]
 
 [sub_resource type="Resource" id="use"]
 script = ExtResource("use")
@@ -13,6 +14,7 @@ text = "1. Residents are told that this is a gas leak.
 
 Point 3 has been crossed out, and then written back in."
 verb = "Read"
+sound = ExtResource("sound_page")
 
 [resource]
 script = ExtResource("1_data")

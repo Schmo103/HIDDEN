@@ -12,5 +12,9 @@ func seconds_for(stack: ItemStack, _hands: Hands) -> float:
 	return stack.item.effect.seconds
 
 
+func work_sound_for(stack: ItemStack, _hands: Hands) -> SoundDef:
+	return stack.item.effect.sound
+
+
 func apply(stack: ItemStack, hands: Hands) -> void:
 	Body.of(hands.user).use(stack)

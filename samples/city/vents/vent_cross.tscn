@@ -1,6 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/vents/meshes/vent_cross.res" id="1_ecvrl"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/tin.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qqway"]
 size = Vector3(1, 0.05, 1)
@@ -9,6 +10,7 @@ size = Vector3(1, 0.05, 1)
 size = Vector3(1, 0.05, 1)
 
 [node name="VentCross" type="StaticBody3D" unique_id=1136296416]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1415918655]
 visibility_range_end = 60.0

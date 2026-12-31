@@ -1,0 +1,16 @@
+[gd_resource type="PhysicsMaterial" script_class="Surface" format=3]
+
+[ext_resource type="Script" path="res://sound/surfaces/surface.gd" id="script"]
+[ext_resource type="Resource" path="res://sound/library/steps/stone.tres" id="step"]
+[ext_resource type="Resource" path="res://sound/library/crawl/soft.tres" id="crawl"]
+[ext_resource type="Resource" path="res://sound/library/land/stone.tres" id="landing"]
+[ext_resource type="Resource" path="res://sound/library/hits/ceramic.tres" id="hit"]
+[ext_resource type="Resource" path="res://sound/library/breaking/ceramic.tres" id="broken"]
+
+[resource]
+script = ExtResource("script")
+step = ExtResource("step")
+crawl = ExtResource("crawl")
+landing = ExtResource("landing")
+hit = ExtResource("hit")
+broken = ExtResource("broken")

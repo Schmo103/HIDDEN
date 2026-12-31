@@ -4,6 +4,7 @@
 [ext_resource type="ArrayMesh" path="res://items/supplies/meshes/water_bottle.res" id="2_0kbjd"]
 [ext_resource type="Script" path="res://inventory/collectable.gd" id="collect"]
 [ext_resource type="Resource" path="res://items/supplies/water_bottle.tres" id="item"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/plastic.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_77oou"]
 size = Vector3(0.076, 0.235, 0.07751)
@@ -12,6 +13,7 @@ size = Vector3(0.076, 0.235, 0.07751)
 collision_layer = 4
 collision_mask = 7
 mass = 0.5
+physics_material_override = ExtResource("surface")
 freeze = true
 script = ExtResource("1_t8c4q")
 

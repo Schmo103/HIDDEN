@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sound/sounds.gd" id="sounds"]
+[ext_resource type="Script" path="res://sound/ambience/surroundings.gd" id="surroundings"]
+[ext_resource type="Resource" path="res://sound/ambience/day.tres" id="day"]
+[ext_resource type="Resource" path="res://sound/ambience/inside.tres" id="inside"]
+
+[node name="Sounds" type="Node"]
+script = ExtResource("sounds")
+outdoors = ExtResource("day")
+
+[node name="Surroundings" type="Node" parent="."]
+script = ExtResource("surroundings")
+indoors = ExtResource("inside")

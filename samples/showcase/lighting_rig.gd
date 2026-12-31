@@ -51,6 +51,9 @@ func apply() -> void:
 	environment.volumetric_fog_density = preset.mist_density
 	environment.tonemap_exposure = preset.exposure
 
+	if not Engine.is_editor_hint():
+		Sounds.outdoors = preset.ambience
+
 	for lamp: Light3D in get_tree().get_nodes_in_group("lamps"):
 		lamp.visible = preset.lamps_on
 

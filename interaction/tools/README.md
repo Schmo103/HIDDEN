@@ -6,7 +6,7 @@ What takes which tool. Nothing here is code to change: open a file in `jobs/` an
 | --- | --- |
 | `Tool.Kind` | The kinds of tool: screwdriver, crowbar, hammer, wrench, axe, saw, knife and bare hands |
 | `ToolJob` | One file in `jobs/`: all the ways to do something, best one first |
-| `ToolWay` | One of those ways: the tool, the word in the prompt, how long it takes and how much survives |
+| `ToolWay` | One of those ways: the tool, the word in the prompt, how long it takes, how much survives and what it sounds like |
 | `ToolTask` | Base of everything that takes a tool. Finds the tool in the hands, or takes it out of a bag |
 | `Breakable` | Breaks down for parts. See `inventory/README.md` |
 | `Fastening` | Keeps an `Openable` shut: the screws of a grate, the weight of a manhole, boards on a door |

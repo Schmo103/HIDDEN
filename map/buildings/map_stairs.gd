@@ -58,6 +58,7 @@ func area() -> Rect2:
 
 
 func _build(builder: SolidBuilder) -> void:
+	physics_material_override = finish.surface if finish else null
 	var count := step_count()
 	if not turns_back:
 		_build_flight(builder, Transform3D.IDENTITY, count)

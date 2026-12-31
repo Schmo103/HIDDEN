@@ -1,11 +1,13 @@
 [gd_scene format=3]
 
 [ext_resource type="ArrayMesh" path="res://samples/city/kit/floors/meshes/floor_floorboards_8x5.res" id="1_yv4k5"]
+[ext_resource type="PhysicsMaterial" path="res://sound/surfaces/wood.tres" id="surface"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mh0h4"]
 size = Vector3(8, 0.05, 5)
 
 [node name="FloorFloorboards8x5" type="StaticBody3D" unique_id=1618454852]
+physics_material_override = ExtResource("surface")
 
 [node name="Model" type="MeshInstance3D" parent="." unique_id=1585013390]
 visibility_range_end = 85.0
