@@ -25,6 +25,8 @@ signal closed
 @export_range(0.05, 10.0, 0.05, "suffix:s") var seconds_to_open := 0.7
 ## What it sounds like. Leave empty for something silent.
 @export var sounds: OpeningSounds
+## Aliens burst through it unless it is locked. Leave off for anything that hides a secret route.
+@export var aliens_can_open := false
 
 const CHARACTER_LAYER := 2
 const PROP_LAYER := 4
@@ -120,6 +122,11 @@ func ram(by: Node3D) -> void:
 		part.add_collision_exception_with(_rammer)
 	if not is_open():
 		open(by)
+
+
+## The doors, lids or grates themselves, without the frame.
+func panels() -> Array[PhysicsBody3D]:
+	return _parts
 
 
 ## The bodies that move.

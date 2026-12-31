@@ -13,12 +13,23 @@
 [ext_resource type="Script" path="res://samples/aliens/listener/spider_leg.gd" id="11_q06o7"]
 [ext_resource type="ArrayMesh" path="res://samples/aliens/listener/thigh.res" id="12_sukul"]
 [ext_resource type="ArrayMesh" path="res://samples/aliens/listener/shin.res" id="13_k5v23"]
+[ext_resource type="Script" path="res://aliens/alien_brain.gd" id="brain"]
+[ext_resource type="Script" path="res://aliens/alien_senses.gd" id="senses"]
+[ext_resource type="Script" path="res://aliens/alien_sounds.gd" id="sounds"]
+[ext_resource type="Script" path="res://aliens/alien_label.gd" id="label"]
+[ext_resource type="Script" path="res://aliens/behaviours/hunt.gd" id="hunt"]
+[ext_resource type="Script" path="res://aliens/behaviours/investigate.gd" id="investigate"]
+[ext_resource type="Script" path="res://aliens/behaviours/roam.gd" id="roam"]
+[ext_resource type="Resource" path="res://survival/wounds/cut.tres" id="cut"]
+[ext_resource type="Resource" path="res://survival/wounds/deep_wound.tres" id="deep"]
+[ext_resource type="Resource" path="res://sound/library/breaking/cloth.tres" id="strike"]
+[ext_resource type="Resource" path="res://sound/library/details/creak.tres" id="notice"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gga57"]
 radius = 0.4
 height = 3.5
 
-[node name="Listener" type="Node3D" unique_id=490128548]
+[node name="Listener" type="Node3D" groups=["aliens"] unique_id=490128548]
 script = ExtResource("1_j3ddo")
 
 [node name="Body" type="Node3D" parent="." unique_id=1462789723]
@@ -189,3 +200,53 @@ sync_to_physics = false
 [node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=1796311770]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.77, 0)
 shape = SubResource("CapsuleShape3D_gga57")
+
+[node name="Navigation" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.7
+target_desired_distance = 0.7
+path_height_offset = 0.3
+path_max_distance = 2.0
+avoidance_enabled = true
+radius = 0.6
+neighbor_distance = 6.0
+max_neighbors = 4
+max_speed = 6.0
+
+[node name="Senses" type="Node" parent="." node_paths=PackedStringArray("alien")]
+script = ExtResource("senses")
+alien = NodePath("..")
+
+[node name="Brain" type="Node" parent="." node_paths=PackedStringArray("alien", "senses", "navigation")]
+script = ExtResource("brain")
+alien = NodePath("..")
+senses = NodePath("../Senses")
+navigation = NodePath("../Navigation")
+
+[node name="Hunt" type="Node" parent="Brain"]
+script = ExtResource("hunt")
+wounds = Array[Resource]([ExtResource("cut"), ExtResource("cut"), ExtResource("deep")])
+
+[node name="Investigate" type="Node" parent="Brain"]
+script = ExtResource("investigate")
+
+[node name="Roam" type="Node" parent="Brain"]
+script = ExtResource("roam")
+
+[node name="Sounds" type="Node" parent="." node_paths=PackedStringArray("alien", "brain")]
+script = ExtResource("sounds")
+alien = NodePath("..")
+brain = NodePath("../Brain")
+notice = ExtResource("notice")
+strike = ExtResource("strike")
+
+[node name="DebugLabel" type="Label3D" parent="." node_paths=PackedStringArray("brain")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+visible = false
+billboard = 1
+no_depth_test = true
+fixed_size = true
+pixel_size = 0.0008
+font_size = 36
+outline_size = 10
+script = ExtResource("label")
+brain = NodePath("../Brain")

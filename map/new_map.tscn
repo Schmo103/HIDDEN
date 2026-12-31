@@ -7,6 +7,7 @@
 [ext_resource type="Terrain3DAssets" path="res://map/land/surfaces.tres" id="5_tmk6m"]
 [ext_resource type="Script" path="res://map/player_start.gd" id="6_rtyq4"]
 [ext_resource type="PackedScene" path="res://samples/player/player.tscn" id="7_5dgqs"]
+[ext_resource type="Script" path="res://aliens/alien_territory.gd" id="alien_territory"]
 
 [sub_resource type="Sky" id="Sky_pcktp"]
 radiance_size = 2
@@ -59,6 +60,9 @@ displacement_sharpness = 0.5
 [node name="Tunnels" type="Node3D" parent="." unique_id=1321760008]
 
 [node name="Props" type="Node3D" parent="." unique_id=1119488799]
+
+[node name="AlienTerritory" type="NavigationRegion3D" parent="."]
+script = ExtResource("alien_territory")
 
 [node name="PlayerStart" type="Marker3D" parent="." unique_id=1025938323]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)

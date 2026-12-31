@@ -45,6 +45,7 @@
 [ext_resource type="PackedScene" path="res://samples/city/routes/sewer_main.tscn" id="x_sewer_main"]
 [ext_resource type="PackedScene" path="res://samples/city/street_24m/street_24m_manhole.tscn" id="x_street_24m_manhole"]
 [ext_resource type="PackedScene" path="res://samples/city/vents/vent_louvre.tscn" id="x_vent_louvre"]
+[ext_resource type="Script" path="res://aliens/alien_territory.gd" id="alien_territory"]
 
 [sub_resource type="Sky" id="Sky_nrx10"]
 sky_material = ExtResource("4_p2kru")
@@ -89,22 +90,6 @@ size = Vector3(29.5, 1, 79)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_q4ea8"]
 size = Vector3(29.5, 1, 79)
-
-[sub_resource type="Curve3D" id="Curve3D_meadow"]
-closed = true
-_data = {
-"points": PackedVector3Array(-1, 0.031817727, -3, 1, -0.031817727, 3, 30.5, -0.05904837, 4, 0.25, -0.010903084, -1.3333334, -0.25, 0.010903084, 1.3333334, 31.6, -0.046035703, 9, 0.9333334, 0.036619876, 0.33333334, -0.9333334, -0.036619876, -0.33333334, 29, 0.006370133, 12, 0.9333334, 0.050329927, 2.6666667, -0.9333334, -0.050329927, -2.6666667, 26, -0.26575497, 7, 1.3333334, -0.021563826, 3.8333333, -1.3333334, 0.021563826, -3.8333333, 23.4, -0.29560944, -4, 0.46666655, -0.016985578, 2.5, -0.46666655, 0.016985578, -2.5, 18, -0.13637201, -16, -1.2666668, -0.046873778, -1.1666666, 1.2666668, 0.046873778, 1.1666666, 20.6, -0.19369598, -19, -1.65, -0.022441268, -3.8333333, 1.65, 0.022441268, 3.8333333, 25.6, 0.14487065, -9),
-"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
-}
-point_count = 8
-
-[sub_resource type="Curve3D" id="Curve3D_street"]
-closed = true
-_data = {
-"points": PackedVector3Array(0.25, 0, -3.6666667, -0.25, 0, 3.6666667, -1.4, 0, -34, -0.03333332, 0, -5.8333335, 0.03333332, 0, 5.8333335, -1.5, 0, -16, -0.35, 0, -3.1666667, 0.35, 0, 3.1666667, -1.2, 0, 1, -0.4666667, 0, 0.16666667, 0.4666667, 0, -0.16666667, 0.6, 0, 3, -0.14999999, 0, 3.5, 0.14999999, 0, -3.5, 1.6, 0, 0, 0.033333343, 0, 6, -0.033333343, 0, -6, 1.5, 0, -18, 0.25, 0, 3.3333333, -0.25, 0, -3.3333333, 1.4, 0, -36, 0.46666667, 0, -0.33333334, -0.46666667, 0, 0.33333334, 0, 0, -38),
-"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
-}
-point_count = 8
 
 [sub_resource type="QuadMesh" id="QuadMesh_eps8r"]
 material = ExtResource("228_f1oi6")
@@ -373,21 +358,11 @@ transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90
 
 [node name="Aliens" type="Node3D" parent="Props" unique_id=1491868216]
 
-[node name="ListenerInMeadow" parent="Props/Aliens" unique_id=1791408362 node_paths=PackedStringArray("route", "target") instance=ExtResource("17_hc8lw")]
+[node name="ListenerInMeadow" parent="Props/Aliens" unique_id=1791408362 instance=ExtResource("17_hc8lw")]
 transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 30.5, -0.05904837, 4)
-route = NodePath("../MeadowRoute")
-target = NodePath("../../../Player")
 
-[node name="ListenerInStreet" parent="Props/Aliens" unique_id=1535850959 node_paths=PackedStringArray("route", "target") instance=ExtResource("17_hc8lw")]
+[node name="ListenerInStreet" parent="Props/Aliens" unique_id=1535850959 instance=ExtResource("17_hc8lw")]
 transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -1.4, 0, -34)
-route = NodePath("../StreetRoute")
-target = NodePath("../../../Player")
-
-[node name="MeadowRoute" type="Path3D" parent="Props/Aliens" unique_id=485516637]
-curve = SubResource("Curve3D_meadow")
-
-[node name="StreetRoute" type="Path3D" parent="Props/Aliens" unique_id=1437734394]
-curve = SubResource("Curve3D_street")
 
 [node name="StartingGear" parent="Props" unique_id=751219065 instance=ExtResource("230_gear")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.15, 8)
@@ -513,6 +488,10 @@ far = 900.0
 transform = Transform3D(-0.4472133, 0.12807815, -0.8852097, 0, 0.9896943, 0.1431957, 0.8944273, 0.06403902, -0.44260448, -13.6, 6.3, -17.3)
 fov = 72.0
 far = 900.0
+
+[node name="AlienTerritory" type="NavigationRegion3D" parent="."]
+script = ExtResource("alien_territory")
+centre = Vector2(0, -40)
 
 [node name="Player" parent="." unique_id=1508587142 instance=ExtResource("224_iej5m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0.05, 12)
