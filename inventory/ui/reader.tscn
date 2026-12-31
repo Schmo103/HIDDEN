@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://inventory/ui/theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://inventory/ui/reader.gd" id="2_reader"]
+
+[node name="Reader" type="CenterContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_reader")
+
+[node name="Page" type="PanelContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Rows" type="VBoxContainer" parent="Page"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Page/Rows"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"ItemName"
+text = "Title"
+
+[node name="Text" type="Label" parent="Page/Rows"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(520, 0)
+layout_mode = 2
+text = "Text"
+autowrap_mode = 3
+
+[node name="Keys" type="Label" parent="Page/Rows"]
+layout_mode = 2
+theme_type_variation = &"Quiet"
+text = "Click or E to put it down"

@@ -13,3 +13,4 @@ XXX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(25, -20, 0)
 scene = "res://samples/props/diner/beer_crate.tscn"
+two_handed = true

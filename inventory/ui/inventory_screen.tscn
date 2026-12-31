@@ -4,6 +4,7 @@
 [ext_resource type="Script" path="res://inventory/ui/inventory_screen.gd" id="2_screen"]
 [ext_resource type="PackedScene" path="res://inventory/ui/grid_view.tscn" id="3_grid"]
 [ext_resource type="PackedScene" path="res://inventory/ui/item_view.tscn" id="4_item"]
+[ext_resource type="Script" path="res://inventory/ui/hand_view.gd" id="5_hand"]
 
 [node name="InventoryScreen" type="Control"]
 anchors_preset = 15
@@ -89,6 +90,38 @@ custom_minimum_size = Vector2(270, 0)
 mouse_filter = 2
 theme_override_constants/separation = 8
 
+[node name="HandsTitle" type="Label" parent="Center/Panel/Rows/Columns/Side"]
+theme_type_variation = &"Heading"
+text = "Left and right hand"
+
+[node name="Hands" type="HBoxContainer" parent="Center/Panel/Rows/Columns/Side"]
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Left" type="Control" parent="Center/Panel/Rows/Columns/Side/Hands"]
+custom_minimum_size = Vector2(130, 130)
+mouse_filter = 2
+
+[node name="LeftView" type="Control" parent="Center/Panel/Rows/Columns/Side/Hands/Left"]
+unique_name_in_owner = true
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+script = ExtResource("5_hand")
+
+[node name="Right" type="Control" parent="Center/Panel/Rows/Columns/Side/Hands"]
+custom_minimum_size = Vector2(130, 130)
+mouse_filter = 2
+
+[node name="RightView" type="Control" parent="Center/Panel/Rows/Columns/Side/Hands/Right"]
+unique_name_in_owner = true
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+script = ExtResource("5_hand")
+
+[node name="HandsGap" type="Control" parent="Center/Panel/Rows/Columns/Side"]
+custom_minimum_size = Vector2(0, 8)
+mouse_filter = 2
+
 [node name="WeightTitle" type="Label" parent="Center/Panel/Rows/Columns/Side"]
 theme_type_variation = &"Heading"
 text = "Weight"
@@ -111,7 +144,7 @@ theme_type_variation = &"Quiet"
 text = "Not slowed down"
 
 [node name="Gap" type="Control" parent="Center/Panel/Rows/Columns/Side"]
-custom_minimum_size = Vector2(0, 20)
+custom_minimum_size = Vector2(0, 8)
 mouse_filter = 2
 
 [node name="Details" type="VBoxContainer" parent="Center/Panel/Rows/Columns/Side"]
@@ -136,9 +169,16 @@ custom_minimum_size = Vector2(270, 0)
 text = "Description"
 autowrap_mode = 3
 
+[node name="DetailsHandling" type="Label" parent="Center/Panel/Rows/Columns/Side/Details"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(270, 0)
+theme_type_variation = &"Quiet"
+text = "One hand."
+autowrap_mode = 3
+
 [node name="Keys" type="Label" parent="Center/Panel/Rows"]
 theme_type_variation = &"Quiet"
-text = "Drag to move   R turn   Right drag takes half   Shift click to the other bag   Q or drag out to drop   Tab close"
+text = "Drag to move   R turn   1 / 2 to left / right hand   Right drag takes half   Shift click to the other bag   Q drop   Tab close"
 
 [node name="HeldView" parent="." instance=ExtResource("4_item")]
 unique_name_in_owner = true

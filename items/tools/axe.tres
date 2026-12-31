@@ -16,3 +16,7 @@ shape = "XX
 icon = ExtResource("2_icon")
 icon_angle = Vector3(0, 0, 0)
 scene = "res://samples/props/tools/axe.tscn"
+two_handed = true
+tools = Array[int]([5])
+grip = Vector3(0.5, 0.35, 0.5)
+hold_angle = Vector3(-30, -55, 20)

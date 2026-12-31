@@ -9,6 +9,7 @@
 [ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
 [ext_resource type="Resource" path="res://items/supplies/canned_food.tres" id="part_canned_food"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6gbmm"]
 size = Vector3(1.2, 1.9, 0.8)
@@ -25,13 +26,16 @@ shape = SubResource("BoxShape3D_6gbmm")
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "fridge"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_scrap_metal"): 12,
 ExtResource("part_rubber"): 3,
 ExtResource("part_wire"): 4,
 ExtResource("part_electronics"): 2,
-ExtResource("part_screws"): 20,
+ExtResource("part_screws"): 20
+})
+contents = Dictionary[ExtResource("item"), int]({
 ExtResource("part_canned_food"): 4
 })
 hold_seconds = 6.0

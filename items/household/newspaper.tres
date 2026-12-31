@@ -2,6 +2,17 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/household/newspaper.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/read_use.gd" id="use"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+title = "Valley Courier"
+text = "NO REASON TO WORRY, SAYS MAYOR
+
+The lights above the ridge are part of an exercise, according to the town hall. Residents are asked not to photograph them.
+
+Weather: clear nights all week."
+verb = "Read"
 
 [resource]
 script = ExtResource("1_data")
@@ -13,3 +24,5 @@ shape = "XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(65, 0, 0)
 scene = "res://samples/props/decor/newspaper.tscn"
+use = SubResource("use")
+hold_angle = Vector3(50, 0, 0)

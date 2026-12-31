@@ -2,6 +2,14 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/equipment/paint_cans.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/paint_use.gd" id="use"]
+[ext_resource type="PackedScene" path="res://items/effects/paint_mark.tscn" id="use_mark"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+mark = ExtResource("use_mark")
+verb = "Paint a mark"
+seconds = 1.0
 
 [resource]
 script = ExtResource("1_data")
@@ -14,3 +22,5 @@ XXX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(15, 0, 0)
 scene = "res://samples/props/shop/paint_cans.tscn"
+two_handed = true
+use = SubResource("use")

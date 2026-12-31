@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://inventory/uses/hanging_rope.gd" id="1_rope"]
+[ext_resource type="Script" path="res://inventory/collectable.gd" id="2_collect"]
+[ext_resource type="Resource" path="res://items/supplies/rope.tres" id="3_item"]
+[ext_resource type="Material" path="res://samples/materials/interior/cardboard.tres" id="4_look"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_climb"]
+resource_local_to_scene = true
+size = Vector3(0.7, 10.5, 0.7)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_strand"]
+resource_local_to_scene = true
+material = ExtResource("4_look")
+top_radius = 0.018
+bottom_radius = 0.018
+height = 10.0
+radial_segments = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_knot"]
+material = ExtResource("4_look")
+top_radius = 0.035
+bottom_radius = 0.035
+height = 0.08
+radial_segments = 8
+
+[node name="HangingRope" type="Area3D"]
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("1_rope")
+
+[node name="Model" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, -0.32)
+visibility_range_end = 60.0
+mesh = SubResource("CylinderMesh_strand")
+
+[node name="Knot" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.32)
+visibility_range_end = 40.0
+mesh = SubResource("CylinderMesh_knot")
+
+[node name="Shape" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.75, 0)
+shape = SubResource("BoxShape3D_climb")
+
+[node name="Collectable" type="Node" parent="."]
+script = ExtResource("2_collect")
+item = ExtResource("3_item")

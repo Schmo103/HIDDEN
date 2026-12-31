@@ -5,6 +5,7 @@
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="item"]
 [ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_prpqq"]
 size = Vector3(0.48, 1.02, 0.4751143)
@@ -31,6 +32,7 @@ omni_attenuation = 0.8
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "lamp"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_scrap_metal"): 1,

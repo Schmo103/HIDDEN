@@ -14,3 +14,5 @@ XX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(70, 0, 0)
 scene = "res://items/parts/glass.tscn"
+tools = Array[int]([7])
+tool_speed = 0.5

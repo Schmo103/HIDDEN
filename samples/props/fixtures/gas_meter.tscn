@@ -6,6 +6,7 @@
 [ext_resource type="Resource" path="res://items/parts/scrap_metal.tres" id="part_scrap_metal"]
 [ext_resource type="Resource" path="res://items/parts/metal_pipe.tres" id="part_metal_pipe"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/plumbing.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kuv1u"]
 size = Vector3(0.3, 0.96000004, 0.18151)
@@ -22,6 +23,7 @@ shape = SubResource("BoxShape3D_kuv1u")
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "gas meter"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_scrap_metal"): 2,

@@ -2,6 +2,15 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/equipment/field_radio.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/read_use.gd" id="use"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+title = "Field radio, 41.5 MHz"
+text = "\"...all units, all units. Pull back to the ring road. Do not use your lights. Do not use this channel after dark.\"
+
+\"They come to the signal. I repeat, they come to the si...\""
+verb = "Listen"
 
 [resource]
 script = ExtResource("1_data")
@@ -15,3 +24,5 @@ XXX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(5, -18, 0)
 scene = "res://samples/props/field_radio/field_radio.tscn"
+two_handed = true
+use = SubResource("use")

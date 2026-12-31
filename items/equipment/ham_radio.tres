@@ -2,6 +2,15 @@
 
 [ext_resource type="Script" path="res://inventory/item_data.gd" id="1_data"]
 [ext_resource type="Texture2D" path="res://items/equipment/ham_radio.png" id="2_icon"]
+[ext_resource type="Script" path="res://inventory/uses/read_use.gd" id="use"]
+
+[sub_resource type="Resource" id="use"]
+script = ExtResource("use")
+title = "Ham radio, 14.2 MHz"
+text = "Static, and under it a voice that reads out numbers.
+
+\"...seven. Seven people at the reservoir. We have water. We have no medicine. If you can hear this, do not answer. Come on foot.\""
+verb = "Listen"
 
 [resource]
 script = ExtResource("1_data")
@@ -13,3 +22,5 @@ XXXX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(12, -12, 0)
 scene = "res://samples/props/decor/ham_radio.tscn"
+two_handed = true
+use = SubResource("use")

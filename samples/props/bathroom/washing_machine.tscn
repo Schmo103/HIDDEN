@@ -8,6 +8,7 @@
 [ext_resource type="Resource" path="res://items/parts/wire.tres" id="part_wire"]
 [ext_resource type="Resource" path="res://items/parts/electronics.tres" id="part_electronics"]
 [ext_resource type="Resource" path="res://items/parts/screws.tres" id="part_screws"]
+[ext_resource type="Resource" path="res://interaction/tools/jobs/machine.tres" id="job"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_61467"]
 size = Vector3(0.62, 0.895, 0.635)
@@ -24,6 +25,7 @@ shape = SubResource("BoxShape3D_61467")
 
 [node name="Breakable" type="Node" parent="."]
 script = ExtResource("break")
+job = ExtResource("job")
 label = "washing machine"
 parts = Dictionary[ExtResource("item"), int]({
 ExtResource("part_scrap_metal"): 5,

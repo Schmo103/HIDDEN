@@ -15,3 +15,6 @@ X"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(0, 0, 0)
 scene = "res://samples/props/tools/hand_saw.tscn"
+tools = Array[int]([6])
+grip = Vector3(0.5, 0.85, 0.5)
+hold_angle = Vector3(130, 0, 75)

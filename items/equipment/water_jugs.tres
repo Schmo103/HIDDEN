@@ -14,3 +14,4 @@ XXXX"
 icon = ExtResource("2_icon")
 icon_angle = Vector3(12, -10, 0)
 scene = "res://samples/props/storage/water_jugs.tscn"
+two_handed = true

@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://inventory/ui/theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://inventory/hands/hands_hud.gd" id="2_hud"]
+[ext_resource type="PackedScene" path="res://inventory/hands/hand_panel.tscn" id="3_panel"]
+
+[node name="HandsHud" type="VBoxContainer"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme = ExtResource("1_theme")
+theme_override_constants/separation = 2
+script = ExtResource("2_hud")
+
+[node name="Name" type="Label" parent="."]
+layout_mode = 2
+theme_type_variation = &"ItemName"
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+horizontal_alignment = 1
+
+[node name="Slots" type="HBoxContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Left" parent="Slots" instance=ExtResource("3_panel")]
+layout_mode = 2
+
+[node name="Right" parent="Slots" instance=ExtResource("3_panel")]
+layout_mode = 2
+
+[node name="Key" parent="Slots/Right" index="1"]
+text = "2"
+
+[node name="Keys" type="Label" parent="."]
+layout_mode = 2
+theme_type_variation = &"Quiet"
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+horizontal_alignment = 1
+
+[editable path="Slots/Right"]
