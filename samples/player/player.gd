@@ -4,6 +4,9 @@ extends CharacterBody3D
 ## What it does with the items it holds is in Hands.
 ## The keys are actions in Project Settings > Input Map.
 
+## Hit the ground at this many metres per second.
+signal landed(speed: float)
+
 @export_group("Movement")
 @export var walk_speed := 3.4
 @export var sprint_speed := 6.5
@@ -35,10 +38,12 @@ extends CharacterBody3D
 @onready var headroom: ShapeCast3D = $Headroom
 @onready var pusher: BodyPusher = $BodyPusher
 @onready var inventory: Inventory = $Inventory
+@onready var body: Body = $Body
 @onready var hands: Hands = $Hands
 @onready var interactor: Interactor = $Head/Camera/Interactor
 @onready var hud: CanvasLayer = $Hud
 @onready var inventory_screen: InventoryScreen = $Hud/InventoryScreen
+@onready var health_screen: HealthScreen = $Hud/HealthScreen
 @onready var spawn_point := global_transform
 
 ## Looking further down than this turns climbing up into climbing down.
@@ -61,7 +66,10 @@ func _physics_process(delta: float) -> void:
 		_walk(direction, delta)
 
 	var velocity_before := velocity
+	var was_in_air := not is_on_floor()
 	move_and_slide()
+	if was_in_air and is_on_floor() and velocity_before.y < 0.0:
+		landed.emit(-velocity_before.y)
 	if pusher.push(velocity_before, direction * _current_speed()):
 		velocity = velocity_before
 
@@ -83,11 +91,10 @@ func _unhandled_input(event: InputEvent) -> void:
 
 ## Turns the character on or off, for example while another camera is in use.
 func set_active(active: bool) -> void:
-	set_physics_process(active)
-	set_process_unhandled_input(active)
-	interactor.set_process_unhandled_input(active)
-	hands.set_process_unhandled_input(active)
+	_set_in_control(active and not body.is_dead)
 	inventory_screen.close()
+	health_screen.close()
+	body.set_physics_process(active)
 	hud.visible = active
 	hud.process_mode = PROCESS_MODE_INHERIT if active else PROCESS_MODE_DISABLED
 	velocity = Vector3.ZERO
@@ -98,9 +105,38 @@ func set_active(active: bool) -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 
+func _set_in_control(in_control: bool) -> void:
+	set_physics_process(in_control)
+	set_process_unhandled_input(in_control)
+	interactor.set_process_unhandled_input(in_control)
+	hands.set_process_unhandled_input(in_control)
+
+
 func respawn() -> void:
 	global_transform = spawn_point
 	velocity = Vector3.ZERO
+
+
+## Only one screen is open at a time.
+func _on_inventory_screen_toggled() -> void:
+	if inventory_screen.visible and health_screen.visible:
+		health_screen.close()
+
+
+func _on_health_screen_toggled() -> void:
+	if health_screen.visible and inventory_screen.visible:
+		inventory_screen.close()
+
+
+func _on_died() -> void:
+	inventory_screen.close()
+	health_screen.close()
+	_set_in_control(false)
+
+
+func _on_revived() -> void:
+	respawn()
+	_set_in_control(true)
 
 
 func is_crouching() -> bool:
@@ -118,6 +154,8 @@ func _walk(direction: Vector3, delta: float) -> void:
 	var weight := 1.0 - exp(-acceleration * delta)
 	velocity.x = lerpf(velocity.x, target.x, weight)
 	velocity.z = lerpf(velocity.z, target.z, weight)
+	if _is_sprinting() and direction and is_on_floor():
+		body.sprint()
 
 
 ## Standing at the foot of a ladder, only walking into it starts a climb.
@@ -165,9 +203,9 @@ func _line_up_with(ladder: Ladder) -> void:
 	velocity = Vector3(steering.x, velocity.y, steering.y)
 
 
-## Slower when carrying a lot.
+## Slower when carrying a lot or with hurt legs.
 func _current_speed() -> float:
-	return _stance_speed() * inventory.speed_factor()
+	return _stance_speed() * inventory.speed_factor() * body.speed_factor()
 
 
 func _stance_speed() -> float:
@@ -175,14 +213,22 @@ func _stance_speed() -> float:
 		return crawl_speed
 	if is_crouching():
 		return crouch_speed
-	return sprint_speed if Input.is_action_pressed("sprint") else walk_speed
+	return sprint_speed if _is_sprinting() else walk_speed
+
+
+func _is_sprinting() -> bool:
+	return Input.is_action_pressed("sprint") and body.can_sprint() and not is_crouching()
 
 
 func _apply_gravity_and_jump(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-	elif Input.is_action_just_pressed("jump") and not is_crouching():
+	elif _wants_to_jump() and body.spend_stamina(body.jump_cost):
 		velocity.y = sqrt(2.0 * get_gravity().length() * jump_height)
+
+
+func _wants_to_jump() -> bool:
+	return Input.is_action_just_pressed("jump") and not is_crouching()
 
 
 func _update_height(delta: float) -> void:

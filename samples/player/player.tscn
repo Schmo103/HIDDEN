@@ -12,6 +12,12 @@
 [ext_resource type="Script" path="res://interaction/hold_bar.gd" id="11_bar"]
 [ext_resource type="PackedScene" path="res://inventory/hands/hands_hud.tscn" id="12_hud"]
 [ext_resource type="PackedScene" path="res://inventory/ui/reader.tscn" id="14_reader"]
+[ext_resource type="PackedScene" path="res://survival/body.tscn" id="body"]
+[ext_resource type="PackedScene" path="res://survival/fall_damage.tscn" id="fall_damage"]
+[ext_resource type="PackedScene" path="res://survival/ui/health_screen.tscn" id="health_screen"]
+[ext_resource type="PackedScene" path="res://survival/ui/survival_hud.tscn" id="survival_hud"]
+[ext_resource type="PackedScene" path="res://survival/ui/death_screen.tscn" id="death_screen"]
+[ext_resource type="Script" path="res://survival/ui/hurt_vignette.gd" id="hurt_vignette"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jwt7a"]
 radius = 0.32
@@ -31,6 +37,18 @@ corner_radius_top_left = 3
 corner_radius_top_right = 3
 corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
+
+[sub_resource type="Gradient" id="Gradient_hurt"]
+offsets = PackedFloat32Array(0.45, 1)
+colors = PackedColorArray(0.55, 0.05, 0.07, 0, 0.55, 0.05, 0.07, 0.85)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hurt"]
+gradient = SubResource("Gradient_hurt")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 1)
 
 [node name="Player" type="CharacterBody3D" unique_id=1508587142]
 collision_layer = 2
@@ -65,6 +83,12 @@ interactor = NodePath("../Head/Camera/Interactor")
 hold_bar = NodePath("../Hud/HoldBar")
 reader = NodePath("../Hud/Reader")
 
+[node name="Body" parent="." node_paths=PackedStringArray("inventory") instance=ExtResource("body")]
+inventory = NodePath("../Inventory")
+
+[node name="FallDamage" parent="." node_paths=PackedStringArray("body") instance=ExtResource("fall_damage")]
+body = NodePath("../Body")
+
 [node name="Head" type="Node3D" parent="." unique_id=1516815569]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0)
 
@@ -96,6 +120,19 @@ hold_bar = NodePath("../../../Hud/HoldBar")
 torch = NodePath("../Torch")
 
 [node name="Hud" type="CanvasLayer" parent="."]
+
+[node name="HurtVignette" type="TextureRect" parent="Hud" node_paths=PackedStringArray("body")]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_hurt")
+expand_mode = 1
+script = ExtResource("hurt_vignette")
+body = NodePath("../../Body")
 
 [node name="Crosshair" type="Panel" parent="Hud"]
 anchors_preset = 8
@@ -165,3 +202,21 @@ inventory = NodePath("../../Inventory")
 
 [node name="Reader" parent="Hud" instance=ExtResource("14_reader")]
 visible = false
+
+[node name="SurvivalHud" parent="Hud" node_paths=PackedStringArray("body") instance=ExtResource("survival_hud")]
+body = NodePath("../../Body")
+
+[node name="HealthScreen" parent="Hud" node_paths=PackedStringArray("body") instance=ExtResource("health_screen")]
+visible = false
+body = NodePath("../../Body")
+
+[node name="DeathScreen" parent="Hud" node_paths=PackedStringArray("body") instance=ExtResource("death_screen")]
+visible = false
+body = NodePath("../../Body")
+
+[connection signal="landed" from="." to="FallDamage" method="land"]
+[connection signal="died" from="Body" to="." method="_on_died"]
+[connection signal="felt" from="Body" to="Hud/Notices" method="add"]
+[connection signal="revived" from="Body" to="." method="_on_revived"]
+[connection signal="visibility_changed" from="Hud/InventoryScreen" to="." method="_on_inventory_screen_toggled"]
+[connection signal="visibility_changed" from="Hud/HealthScreen" to="." method="_on_health_screen_toggled"]

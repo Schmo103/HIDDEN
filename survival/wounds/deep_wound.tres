@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WoundKind" format=3]
+
+[ext_resource type="Script" path="res://survival/wound_kind.gd" id="1_kind"]
+
+[resource]
+script = ExtResource("1_kind")
+name = "Deep wound"
+damage = 20.0
+bleeding = 16.0
+needs = 7
+healing_minutes = 15.0
+hindrance = 0.25

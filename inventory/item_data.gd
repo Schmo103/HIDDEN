@@ -35,6 +35,12 @@ extends Resource
 ## How the model is turned in the hand.
 @export_custom(PROPERTY_HINT_NONE, "suffix:°") var hold_angle := Vector3.ZERO
 
+@export_group("Survival")
+## What it does to the body when it is eaten or applied. Empty for most items.
+@export var effect: BodyEffect
+## How often one of these can be used before it is gone.
+@export_range(1, 100) var uses := 1
+
 var _cells: Array[Vector2i] = [Vector2i.ZERO]
 
 

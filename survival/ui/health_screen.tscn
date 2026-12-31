@@ -1,0 +1,158 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://inventory/ui/theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://survival/ui/health_screen.gd" id="2_screen"]
+[ext_resource type="PackedScene" path="res://survival/ui/stat_bars.tscn" id="3_bars"]
+[ext_resource type="PackedScene" path="res://survival/ui/body_figure.tscn" id="4_figure"]
+[ext_resource type="PackedScene" path="res://survival/ui/wound_row.tscn" id="5_row"]
+[ext_resource type="PackedScene" path="res://survival/ui/care_button.tscn" id="6_button"]
+
+[node name="HealthScreen" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_screen")
+row_scene = ExtResource("5_row")
+button_scene = ExtResource("6_button")
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.02, 0.03, 0.05, 0.45)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Center"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Rows" type="VBoxContainer" parent="Center/Panel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Columns" type="HBoxContainer" parent="Center/Panel/Rows"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 40
+
+[node name="State" type="VBoxContainer" parent="Center/Panel/Rows/Columns"]
+custom_minimum_size = Vector2(290, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Center/Panel/Rows/Columns/State"]
+layout_mode = 2
+theme_type_variation = &"Heading"
+text = "Condition"
+
+[node name="Bars" parent="Center/Panel/Rows/Columns/State" instance=ExtResource("3_bars")]
+unique_name_in_owner = true
+layout_mode = 2
+show_captions = true
+
+[node name="Gap" type="Control" parent="Center/Panel/Rows/Columns/State"]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Condition" type="Label" parent="Center/Panel/Rows/Columns/State"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(290, 0)
+layout_mode = 2
+text = "You feel fine"
+autowrap_mode = 3
+
+[node name="Figure" parent="Center/Panel/Rows/Columns" instance=ExtResource("4_figure")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Care" type="VBoxContainer" parent="Center/Panel/Rows/Columns"]
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="WoundsTitle" type="Label" parent="Center/Panel/Rows/Columns/Care"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Heading"
+text = "Injuries"
+
+[node name="NoWounds" type="Label" parent="Center/Panel/Rows/Columns/Care"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Quiet"
+text = "Nothing hurts here."
+
+[node name="Scroll" type="ScrollContainer" parent="Center/Panel/Rows/Columns/Care"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Rows" type="VBoxContainer" parent="Center/Panel/Rows/Columns/Care/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="FoodTitle" type="Label" parent="Center/Panel/Rows/Columns/Care"]
+layout_mode = 2
+theme_type_variation = &"Heading"
+text = "Eat, drink and swallow"
+
+[node name="NoFood" type="Label" parent="Center/Panel/Rows/Columns/Care"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Quiet"
+text = "You carry nothing for this."
+
+[node name="Food" type="HFlowContainer" parent="Center/Panel/Rows/Columns/Care"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+
+[node name="TaskBar" type="ProgressBar" parent="Center/Panel/Rows"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="Footer" type="HBoxContainer" parent="Center/Panel/Rows"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Keys" type="Label" parent="Center/Panel/Rows/Footer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Quiet"
+text = "Click a body part to see only that part   H close"
+
+[node name="TaskName" type="Label" parent="Center/Panel/Rows/Footer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Bandage with bandage"

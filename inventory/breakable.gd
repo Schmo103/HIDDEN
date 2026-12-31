@@ -12,6 +12,9 @@ extends ToolTask
 ## The node to remove. Leave empty for the body this is a child of.
 @export var prop: Node3D
 
+## Stamina that the work takes.
+const EFFORT := 12.0
+
 
 func _ready() -> void:
 	prompt = "Break down %s" % label
@@ -35,6 +38,9 @@ func _on_used(by: Node3D) -> void:
 	if inventory == null or prop.is_queued_for_deletion():
 		return
 	var way := way_for(by)
+	var body := Body.of(by)
+	if body:
+		body.spend_stamina(EFFORT)
 	LooseProp.wake_props_on(get_parent())
 	prop.queue_free()
 	inventory.take_parts(contents, 1.0, prop.global_position)

@@ -16,6 +16,8 @@ extends Node
 ## The weight at which a throw is only half as fast.
 @export_range(0.1, 50.0, 0.1, "suffix:kg") var heavy_throw := 4.0
 
+## Stamina that a throw takes.
+const THROW_EFFORT := 5.0
 const REACH := 2.4
 const SOLID_LAYERS := 0b10101
 ## Only things that lie on something flatter than this are put down upright.
@@ -107,6 +109,7 @@ func _throw(stack: ItemStack) -> void:
 	var speed := throw_speed * heavy_throw / (heavy_throw + prop.mass)
 	prop.linear_velocity = user.velocity - view.global_basis.z * speed + Vector3.UP
 	prop.angular_velocity = view.global_basis.x * -speed
+	Body.of(user).spend_stamina(THROW_EFFORT)
 
 
 ## Sets it upright on the floor or table that the player looks at, facing them.

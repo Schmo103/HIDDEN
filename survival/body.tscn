@@ -1,0 +1,79 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://survival/body.gd" id="1_body"]
+[ext_resource type="Script" path="res://survival/body_part.gd" id="2_part"]
+
+[node name="Body" type="Node"]
+script = ExtResource("1_body")
+
+[node name="Head" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Head"
+
+[node name="Chest" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Chest"
+
+[node name="Belly" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Belly"
+
+[node name="LeftUpperArm" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Left upper arm"
+limb = 1
+
+[node name="LeftForearm" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Left forearm"
+limb = 1
+
+[node name="LeftHand" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Left hand"
+limb = 1
+
+[node name="LeftThigh" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Left thigh"
+limb = 2
+
+[node name="LeftShin" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Left shin"
+limb = 2
+
+[node name="LeftFoot" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Left foot"
+limb = 2
+
+[node name="RightUpperArm" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Right upper arm"
+limb = 1
+
+[node name="RightForearm" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Right forearm"
+limb = 1
+
+[node name="RightHand" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Right hand"
+limb = 1
+
+[node name="RightThigh" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Right thigh"
+limb = 2
+
+[node name="RightShin" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Right shin"
+limb = 2
+
+[node name="RightFoot" type="Node" parent="."]
+script = ExtResource("2_part")
+label = "Right foot"
+limb = 2
